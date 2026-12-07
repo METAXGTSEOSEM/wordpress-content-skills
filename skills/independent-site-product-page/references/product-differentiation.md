@@ -1,0 +1,11 @@
+# Product differentiation and evidence
+
+Grade claims A (explicit user/engineering documentation, scoped and checked), B (directly visible observation only), C (inference requiring confirmation), D (unsupported). Only A and B can support publishable facts within their scope. A user-stated load does not by itself establish certified rated capacity or SWL; confirm unit and rating. Conflicting evidence blocks the affected claim. Record provenance and evidence IDs for technical claims. Verify brand relationship, ownership or permission for watermarked/third-party imagery before publication. Do not expose confidential evidence publicly.
+
+Classify applications: verified actual use; supported suitability based on engineering evidence; potential requiring evaluation (clearly qualified); unsupported (omit). Do not present potential use as a delivered project. Features must convey real engineering facts and buyer value; remove interchangeable filler and use fewer features if necessary.
+
+Compare the product against sibling descriptions, feature topics, actual structure, workpiece, drive, capacity and installation. Do not create independent pages from mere synonym or capacity swaps without distinct value. Record the reason to keep separate, consolidate, show variants or use a case page. Treat the content ledger and ownership map as private project records; blank templates ship with the Skill. If unavailable, build a provisional inventory from actual checked URLs and report coverage.
+
+Use three keyword layers: core equipment entity, commercial intent and verified technical/application differentiator. Primary keyword choice follows actual page intent and ownership plus measured demand where available, not automatic long-tail selection. Record GSC, SERP, DataForSEO or owner source, checked date, market and measured metrics only if retrieved. Distinguish measured keywords, observed buyer terms and unverified hypotheses. Use search demand, business fit and overlap together; shared terms do not prove cannibalization. Never invent volumes or fabricate an audit.
+
+Classify images as hero, gallery, detail, application, drawing, factory or decorative; match ALT to visible information and flag watermark/rights issues. Track every image by original filename and upload order.
