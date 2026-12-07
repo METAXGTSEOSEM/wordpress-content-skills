@@ -155,43 +155,209 @@ It does not replace product, legal or engineering review. It does not invent
 missing product facts, guarantee rankings or AI citations, or guarantee a
 particular AI-detector result.
 
-Topic-cluster strategy is not yet a separate module. The current workflow helps
-define one article's role and verify its internal links; it does not claim to
-produce a complete site-wide cluster plan.
+Site-wide topic-cluster strategy is available through the standalone
+`cluster-architecture` module. The article workflow focuses on the role
+and internal links of an individual article.
 
 ## Quickstart
 
-1. Install the complete `skills/independent-site-article/` folder and the
-   required Language Editor listed below.
-2. Copy the [example brief](examples/project-management-tool-article/brief.md) or write
-   your own.
-3. Ask the agent:
+Install the complete Skill folder in a compatible agent host before use.
+Copy the relevant prompt below and fill in your project information.
+
+The `$skill-name` syntax is intended for hosts that support explicit Skill
+invocation. On other compatible hosts, use the Skill name directly.
+
+### 1. Article Writing & Optimization
+
+**Skill:** `independent-site-article`
+
+**Version:** `1.3.0`
+
+**Use when:** Creating a new article or optimizing an existing WordPress article.
 
 ```text
-Use independent-site-article.
+Use $independent-site-article to create or optimize a WordPress article.
 
-Brief: [paste or link your brief]
-Market: [country]
-Audience role/decision authority: [procurement, owner, engineer, operator, end user]
-Business model: [B2B or B2C]
-Content type: [if known, or ask the Skill to infer one]
-Competitor URL/brand: [optional reference, not a template to copy]
-Existing cluster/pages: [sitemap or relevant URLs]
-Keyword assets: [list/file or none]
-Keyword data: [owner list / DataForSEO / AI hypotheses only]
-Image assets: [product, factory, structure, detail, application, none]
-Goal: [what the reader should understand or do]
-Evidence: [datasheets, first-party material, sources]
+Brand:
+Target website:
+Article topic or existing URL:
+Target market:
+Target audience and decision authority:
+Business model: B2B / B2C
+Content type:
+Primary keyword:
+Supporting keywords:
+Existing cluster and relevant URLs:
+Keyword data source:
+Competitor references:
+Product information and evidence:
+Available image assets:
+Content goal:
+Content language: US English
+Analysis and review language: English
 
-Write in English. Research before drafting.
-Mark missing product evidence as missing; do not invent it.
-Check keyword cannibalization before assigning the focus keyword.
-Recommend article length and image count with a reason.
-Use humanizer for language editing, then an independent final reviewer.
-Deliver the article, cluster map, keyword plan, SEO/GEO sheet, image plan,
-source and claim records, review report, and WordPress fields.
-Do not upload or publish.
+Research the topic and existing website before drafting.
+Identify search intent, audience needs, topic clusters,
+keyword ownership, content gaps and internal-link opportunities.
+
+Deliver an evidence-based article, SEO and GEO delivery sheet,
+cluster map, keyword plan, image plan, WordPress publishing fields,
+source and claim records, and final quality review.
+
+Determine article length and image count based on search intent
+and available evidence. Explain the recommendations.
+
+Apply the required Humanizer for the selected language,
+followed by an independent final quality review.
+
+Avoid keyword cannibalization, repetitive content, unsupported
+claims, fabricated sources and unverified search metrics.
+
+Do not upload or publish without explicit authorization.
 ```
+
+Read the [Article Skill](skills/independent-site-article/SKILL.md)
+or explore the
+[complete article example](examples/project-management-tool-article/README.md).
+
+### 2. Topic Cluster & Site Architecture
+
+**Skill:** `cluster-architecture`
+
+**Version:** `0.1.0 preview`
+
+**Use when:** Planning site architecture, topic clusters, content priorities
+or internal links before producing individual pages.
+
+```text
+Use $cluster-architecture to audit and optimize my website's
+content architecture.
+
+Brand:
+Target website:
+Sitemap URL or URL inventory:
+Target markets:
+Target languages:
+Business model: B2B / B2C
+Priority products or services:
+Existing keyword data:
+Available analytics and search data:
+URL normalization policy:
+Excluded URL patterns:
+Known redirects and noindex pages:
+Analysis and review language: English
+
+Audit the existing website, identify canonical and indexable
+URLs, evaluate page roles and map pages into topic clusters.
+
+Analyze keyword ownership, search intent, cannibalization,
+content gaps, duplicate content, orphan pages and internal links.
+
+Deliver a site inventory, cluster map, pillar and supporting
+page structure, keyword ownership plan, internal-link plan,
+prioritized content roadmap and architecture review.
+
+Provide evidence-based recommendations for pages to create,
+optimize, merge, redirect or retire.
+
+Distinguish verified findings from proposed architecture
+and unverified keyword hypotheses.
+
+Hand off the next prioritized article to
+$independent-site-article when appropriate.
+
+Do not invent URLs, search metrics, rankings or traffic data.
+Do not write the article manuscript or modify the live website.
+```
+
+Read the [Cluster Architecture Skill](skills/cluster-architecture/SKILL.md)
+or explore the
+[synthetic cluster example](examples/cluster-architecture-small-site/README.md).
+
+### 3. Product Page Creation & Optimization
+
+**Skill:** `independent-site-product-page`
+
+**Version:** `0.2.0 preview`
+
+**Workflow:** `V3.1 Universal`
+
+**Use when:** Creating or optimizing product pages using actual product
+images, specifications and engineering evidence.
+
+```text
+Use $independent-site-product-page to execute
+Product Page Workflow V3.1.
+
+Brand:
+Target website:
+Product name or existing product URL:
+Execution mode: Standard
+Content language: US industrial English
+Analysis and review language: English
+
+Based on the product images and technical documentation
+I provide, perform product identification, website auditing,
+keyword ownership analysis, differentiated product naming
+and product-specific content optimization.
+
+Deliver all seven product page modules:
+
+1. Product Title
+2. Short Description
+3. Product Features
+4. Technical Specifications
+5. Applications
+6. Product Detail Images
+7. Frequently Asked Questions
+
+Complete SEO, GEO, AEO, CRO, Rank Math SEO settings,
+keyword placement, image filenames and individual ALT text
+for all supplied images.
+
+Reference the eight benchmark websites included in the Skill.
+
+Prioritize verified technical information, concise product
+descriptions, genuine engineering differentiation and
+buyer-oriented content.
+
+Apply the required English Humanizer, followed by an
+independent final quality review.
+
+Strictly preserve technical facts, avoid keyword cannibalization
+and cross-product content duplication, and never invent
+specifications, certifications or engineering capabilities.
+
+Report missing evidence and unavailable review capabilities.
+Do not upload or publish without explicit authorization.
+```
+
+The product workflow supports three execution modes:
+
+| Mode | Recommended use |
+| --- | --- |
+| Fast | Routine product content with an established site context and sufficient evidence. |
+| Standard | Default product research, content creation, SEO and review. |
+| Deep | Complex equipment, new product lines or high-priority commercial pages. |
+
+The brand and target website are supplied at runtime.
+Benchmark websites are research references, not default project identities.
+Project data and private keyword records must remain outside the distributed Skill.
+
+Read the
+[Product Page Skill](skills/independent-site-product-page/SKILL.md)
+for the complete workflow and quality requirements.
+
+### Shared requirements
+
+- Replace blank fields with your own project information.
+- Choose the publication and analysis languages independently.
+- Install the complete Skill folder and required dependencies.
+- Use current, verified sources and user-authorized keyword data.
+- Report unavailable tools, missing evidence and review limitations.
+- Never describe self-review as independent final review.
+- Keep private project data outside the public Skill repository.
+- Obtain separate authorization before uploading or publishing.
 
 No specific model, paid research provider or CMS connection is required.
 Missing capabilities limit what can be verified.
@@ -243,7 +409,7 @@ underlying files.
 | :--- | :--- | :--- | :--- |
 | **Articles** | **Available · v1.3.0** | [`independent-site-article`](skills/independent-site-article/SKILL.md) | Type-aware articles with audience calibration, cluster and keyword planning, cannibalization checks, SEO / GEO delivery, image planning, evidence checks, language editing, and final review. |
 | **Cluster architecture** | **Available · v0.1.0 preview** | [`cluster-architecture`](skills/cluster-architecture/SKILL.md) | Site inventory, topic clusters, pillar roles, cannibalization, content gaps, priorities and internal-link plans. |
-| **Product pages** | **Available · v0.2.0 preview** | [`independent-site-product-page`](skills/independent-site-product-page/SKILL.md) | Product naming, SEO, GEO, AEO, CRO, Rank Math, image ALT, Humanizer and independent quality review. |
+| **Product pages** | **Available · v0.2.0 preview** | [`independent-site-product-page`](skills/independent-site-product-page/SKILL.md) | Universal project initialization, product naming, adaptive descriptions, FAQ, SEO, GEO, AEO, CRO, Rank Math, image ALT, keyword ownership, Humanizer and independent quality review. |
 | **Case studies** | Planned | Not released | Customer permission, project evidence, measured outcomes, narrative, and attribution review. |
 | **UI/UX improvements** | Planned | Not released | Existing-site audit, page structure, design handoff, responsive behavior, and implementation QA. |
 
@@ -260,14 +426,17 @@ https://github.com/METAXGTSEOSEM/wordpress-content-skills
 ```
 
 1. Download the release ZIP or use a host-supported repository installer.
-2. Select `skills/independent-site-article/` for article production and/or
-   `skills/cluster-architecture/` for site-level cluster planning.
+2. Select the Skill folders required for your project:
+   - `skills/independent-site-article/` for article production.
+   - `skills/cluster-architecture/` for site-level cluster planning.
+   - `skills/independent-site-product-page/` for product page creation and optimization.
+   Preview modules are available on `main` and may not be included in the latest tagged release.
 3. Keep the complete folder, including `SKILL.md`, `references/`, `assets/` and
    `agents/`. Copying only `SKILL.md` leaves required instructions and templates behind.
-4. For article production, install the required language editor listed below
+4. For article and English product content production, install the required language editor listed below
    and make the Skills available to the coordinating assistant.
 5. Confirm the host can load the Skill and its supporting files before starting
-   an article or architecture audit.
+   an article, product page or architecture audit.
 
 For discovery and installation, use only entries marked `available` in
 [catalog.json](catalog.json). Planned modules have no installation path.
@@ -372,6 +541,12 @@ skills/
     agents/openai.yaml
     references/                   Architecture method
     assets/                       Brief, inventory, cluster map, link plan and report templates
+  independent-site-product-page/  Universal product page workflow V3.1
+    SKILL.md
+    agents/openai.yaml
+    references/                   Product naming, descriptions, FAQ, project setup and review
+    assets/                       Product evidence, keyword ownership, image SEO and delivery
+    tests/                        Behavior test scenarios
 examples/
   project-management-tool-article/  Complete synthetic article package
   audience-rewrite/                  Training-manual vs decision-led opening
