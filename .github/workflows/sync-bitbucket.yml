@@ -1,0 +1,85 @@
+name: Sync to Bitbucket
+
+on:
+  push:
+    branches:
+      - main
+    tags:
+      - '**'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: bitbucket-repository-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    name: Sync main and tags
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Clone GitHub repository
+        run: |
+          git clone --branch main \
+            https://github.com/METAXGTSEOSEM/wordpress-content-skills.git \
+            repository
+
+      - name: Synchronize Bitbucket repository
+        working-directory: repository
+        env:
+          BITBUCKET_API_TOKEN: ${{ secrets.BITBUCKET_API_TOKEN }}
+          GIT_TERMINAL_PROMPT: "0"
+        shell: bash
+        run: |
+          set -euo pipefail
+
+          if [ -z "$BITBUCKET_API_TOKEN" ]; then
+            echo "ERROR: BITBUCKET_API_TOKEN is missing"
+            exit 1
+          fi
+
+          ASKPASS="$(mktemp)"
+          trap 'rm -f "$ASKPASS"' EXIT
+
+          cat > "$ASKPASS" <<'EOF'
+          #!/bin/sh
+          printf '%s\n' "$BITBUCKET_API_TOKEN"
+          EOF
+
+          chmod 700 "$ASKPASS"
+          export GIT_ASKPASS="$ASKPASS"
+
+          git remote add bitbucket \
+            https://x-bitbucket-api-token-auth@bitbucket.org/aimaxstudiosdeveloperments/wordpress-content-skills.git
+
+          git fetch origin main --tags
+
+          echo "Synchronizing main branch..."
+          git push bitbucket \
+            refs/remotes/origin/main:refs/heads/main
+
+          echo "Synchronizing tags..."
+          git push bitbucket --tags
+
+          echo "Verifying remote main branch..."
+          GITHUB_SHA="$(git rev-parse origin/main)"
+          BITBUCKET_SHA="$(git ls-remote bitbucket refs/heads/main | cut -f1)"
+
+          if [ "$GITHUB_SHA" != "$BITBUCKET_SHA" ]; then
+            echo "ERROR: Repository commit mismatch"
+            exit 1
+          fi
+
+          echo "SUCCESS: GitHub and Bitbucket main are identical"
+          echo "Commit: $GITHUB_SHA"
+
+          echo "Verifying remote tags..."
+          diff \
+            <(git ls-remote --tags origin | sort) \
+            <(git ls-remote --tags bitbucket | sort)
+
+          echo "SUCCESS: All version tags are identical"
