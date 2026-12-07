@@ -22,12 +22,12 @@
       "scope": "Site inventory, topic clusters, pillar roles, cannibalization, content gaps, priorities and internal-link plans before article production."
     },
     {
-      "id": "independent-site-product-page",
-      "title": "Product pages",
-      "status": "planned",
-      "version": null,
-      "path": null,
-      "scope": "Evidence-based product-page writing and conversion review."
+  "id": "independent-site-product-page",
+  "title": "Product pages",
+  "status": "available",
+  "version": "0.1.0",
+  "path": "skills/independent-site-product-page",
+  "scope": "Evidence-based product pages, SEO, GEO, AEO, CRO, Rank Math, image ALT and Humanizer review."
     },
     {
       "id": "independent-site-case-study",

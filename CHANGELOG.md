@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+- Add the standalone independent-site-product-page Skill (v0.1.0), based on Product Page Workflow V3.0.
+- Support SEO, GEO, AEO, CRO, Rank Math, product naming, keyword mapping and image ALT optimization.
+- Add Humanizer review, technical evidence protection and independent final quality assurance.
+- Preserve all existing article and cluster architecture Skills without modification.
+
 - Complete the worked example with cluster map, keyword plan, image plan and SEO/GEO delivery sheet.
 - Add a synthetic training-manual versus decision-led opening example.
 - Validate example completeness, CSV template headers and README role-table consistency.
