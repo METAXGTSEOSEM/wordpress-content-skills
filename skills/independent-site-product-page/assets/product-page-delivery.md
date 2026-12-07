@@ -1,18 +1,18 @@
-# Product page delivery
+# Product page delivery (five blocks)
 
-## Analysis and audit
+## 1. Analysis and audit (private working summary)
 
-Active brand / canonical target website:
-Publication language / target market:
-Site / mode / checked date:
-Confirmed facts and differences:
-Missing evidence:
-Category and similar URLs:
-Benchmark and naming rationale:
-Primary intent and owner:
-Conflicts (URL, keyword, intent, evidence, risk, action):
+Active brand / canonical website / project ID:
+Product ID / revision / page type / task / buyer / business model:
+Market / publication and analysis languages / mode / checked date:
+Available capabilities and access limits:
+Confirmed facts, rating basis, evidence IDs / missing or conflicting evidence:
+Relevant category and sibling URLs / meaningful differentiation:
+Benchmark and primary keyword rationale / candidate alternatives:
+Ownership conflicts (URL, intent, evidence, scope, risk, action):
+Relevant policy source IDs, checked dates and verification status:
 
-## WordPress content
+## 2. WordPress content (publication language)
 
 ### Product Title
 
@@ -38,36 +38,43 @@ Conflicts (URL, keyword, intent, evidence, risk, action):
 
 Answer:
 
-Repeat only for useful, supported questions.
+Repeat only for useful, supported questions. Omit unsupported claims or sections and report gaps privately rather than inserting internal notes in public copy.
 
-## Rank Math SEO
+## 3. SEO fields, mapping and buyer path
 
 SEO Title:
-URL Slug:
+Permalink / URL Slug (existing and proposed, preserve by default):
 Meta Description:
-Primary Keyword:
-Secondary Keywords:
-Supporting Keywords:
-Copyable Rank Math Focus Keywords:
+Primary Focus Keyword:
+Additional Focus Keywords (optional):
+Copy-ready Rank Math Focus Keywords (primary first):
+Supporting Keywords (copy only unless selected above):
 
-| Keyword | Keyword Type | Placement |
-|---|---|---|
-
-## All image SEO
-
-| Image No. | Original File Name | Recommended File Name | ALT Text |
+| Keyword | Type | Placement | Intent / Owner |
 |---|---|---|---|
 
-## Final review
+| Source / Placement | Anchor | Target URL or Unknown | Verification / Rationale |
+|---|---|---|---|
 
-Editorial decision:
-Technical verification:
-Humanizer and independent review status:
-SEO / GEO / AEO / CRO:
-Keyword overlap:
-Evidence consistency:
-Image completeness:
-Missing information and publishing recommendation:
-Existing page changes (original, recommended, reason):
+Buyer route / CTA / relevant quote or purchase inputs:
+Applicable structured data and technical recommendations (not implemented):
 
-Keep audit and final review concise. Record evidence grade, application status, image role and rights in the working ledgers; report material blockers without repeating tables. Include the proposed private ledger updates separately when needed.
+## 4. All image SEO
+
+| Image No. | Original File Name | Recommended File Name | Role | ALT Text |
+|---|---|---|---|---|
+
+Mark genuinely empty ALT explicitly in working records; never confuse missing and intentionally empty. Record rights, asset comparison scope and existing URL protection in private ledger.
+
+## 5. Final review (private)
+
+Editorial decision / evidence decision:
+Policy verification / technical live status / index and citation observation:
+Language editing method, version and actual status / independent reviewer:
+SEO/GEO/AEO/CRO findings and ownership scope:
+Evidence consistency / units / image completeness / FAQ / information gain:
+Missing information, unresolved findings and publishing recommendation:
+Existing page changes (original, proposed, reason):
+Private ledger update proposal or verified authorized save:
+
+Keep audit and final review concise; detailed records stay in private workspace. No separate public review text, fabricated checks or implied publishing permission.

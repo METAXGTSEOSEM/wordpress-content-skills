@@ -2,6 +2,14 @@
 
 ## Unreleased
 
+- Upgrade independent-site-product-page to v0.3.0 preview (Workflow V3.2 Universal).
+- Add page classification, buyer roles, technical parameter and explicit unit rules, and evidence-aware conversion strategy.
+- Strengthen keyword selection, ownership and overlap decisions, Rank Math handoff, internal links and information gain.
+- Add official search and AI policy registry, freshness checks, structured data eligibility and corrected Google FAQ rich-result guidance.
+- Extend image accessibility and asset checks, multilingual language review, private project continuity, capability detection and authorized feedback.
+- Add optional offline Python checks and synthetic test fixtures; real host behavior and independent review tests remain pending.
+- Preserve the other Skills, existing library release and synchronization workflows.
+
 - Upgrade independent-site-product-page to v0.2.0 (Workflow V3.1).
 - Refine product naming and adaptive short descriptions.
 - Add product-specific FAQ generation and review.

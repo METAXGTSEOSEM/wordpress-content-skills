@@ -55,7 +55,7 @@ Case studies and UI/UX improvements remain planned as separate modules.
 **Current release:** `1.5.0` · **Available modules:** `3` · **License:** MIT
 
 The `cluster-architecture` module is available on `main` as a `0.1.0` preview.
-The `independent-site-product-page` module is available on `main` as a `0.2.0` preview, based on Product Page Workflow V3.1.
+The `independent-site-product-page` module is available on `main` as a `0.3.0` preview, based on Product Page Workflow V3.2.
 The latest tagged release is still `v1.5.0`.
 
 **Repository:** [METAXGTSEOSEM/wordpress-content-skills](https://github.com/METAXGTSEOSEM/wordpress-content-skills).
@@ -278,75 +278,72 @@ or explore the
 
 **Skill:** `independent-site-product-page`
 
-**Version:** `0.2.0 preview`
+**Version:** `0.3.0 preview`
 
-**Workflow:** `V3.1 Universal`
+**Workflow:** `V3.2 Universal`
 
-**Use when:** Creating or optimizing product pages using actual product
-images, specifications and engineering evidence.
+**Use when:** Creating or optimizing industrial product pages using actual
+product images, specifications and engineering evidence.
 
 ```text
 Use $independent-site-product-page to execute
-Product Page Workflow V3.1.
+Product Page Workflow V3.2.
 
 Brand:
 Target website:
 Product name or existing product URL:
+Page type (if known):
+Target market and buyer role:
+Business model: B2B / B2C / mixed
 Execution mode: Standard
 Content language: US industrial English
 Analysis and review language: English
 
-Based on the product images and technical documentation
-I provide, perform product identification, website auditing,
-keyword ownership analysis, differentiated product naming
-and product-specific content optimization.
+Use my product images, technical documentation and verified site context.
+Identify the product and page type, validate specifications and units,
+audit relevant pages, and determine keyword intent and ownership.
+Use applicable current official SEO and AI search policies and the
+Skill's eight industry benchmark websites as separate reference sources.
 
-Deliver all seven product page modules:
+Deliver seven product modules: Product Title, Short Description,
+Product Features, Technical Specifications, Applications,
+Product Detail Images, and Frequently Asked Questions.
 
-1. Product Title
-2. Short Description
-3. Product Features
-4. Technical Specifications
-5. Applications
-6. Product Detail Images
-7. Frequently Asked Questions
+Provide copy-ready Rank Math fields, keyword placement, verified internal
+links, appropriate structured data recommendations, buyer-fit and inquiry
+or purchase guidance, and individual filenames and ALT for supplied images.
+Preserve existing URLs and media URLs unless a migration is justified.
 
-Complete SEO, GEO, AEO, CRO, Rank Math SEO settings,
-keyword placement, image filenames and individual ALT text
-for all supplied images.
+Use the required language editor for the publication language and a real
+independent final reviewer when available. Report unavailable capabilities,
+policy freshness, missing evidence and review limitations. Preserve
+technical facts and qualifications; avoid keyword cannibalization,
+near-duplicate pages, fabricated specifications and search metrics.
 
-Reference the eight benchmark websites included in the Skill.
-
-Prioritize verified technical information, concise product
-descriptions, genuine engineering differentiation and
-buyer-oriented content.
-
-Apply the required English Humanizer, followed by an
-independent final quality review.
-
-Strictly preserve technical facts, avoid keyword cannibalization
-and cross-product content duplication, and never invent
-specifications, certifications or engineering capabilities.
-
-Report missing evidence and unavailable review capabilities.
-Do not upload or publish without explicit authorization.
+Use matching private project records only with authorization; propose
+ledger updates if persistent storage is unavailable. Do not upload,
+publish, or modify live settings without explicit authorization.
 ```
 
 The product workflow supports three execution modes:
 
 | Mode | Recommended use |
 | --- | --- |
-| Fast | Routine product content with an established site context and sufficient evidence. |
-| Standard | Default product research, content creation, SEO and review. |
-| Deep | Complex equipment, new product lines or high-priority commercial pages. |
+| Fast | Familiar equipment with current verified project records and sufficient evidence. |
+| Standard | Default targeted product audit, keyword decisions, content, SEO and review. |
+| Deep | New lines, ambiguous intent, complex equipment or high-priority commercial pages. |
 
-The brand and target website are supplied at runtime.
-Benchmark websites are research references, not default project identities.
-Project data and private keyword records must remain outside the distributed Skill.
+All modes retain evidence, language and independent review requirements.
+Brand and target website are supplied at runtime; benchmark sites are
+research references, not project identities or technical evidence.
+Official policies are checked as relevant, and private project records stay
+outside the distributed Skill.
 
-Read the
-[Product Page Skill](skills/independent-site-product-page/SKILL.md)
-for the complete workflow and quality requirements.
+Read the [Product Page Skill](skills/independent-site-product-page/SKILL.md)
+and the [official policy registry](skills/independent-site-product-page/assets/policy-source-registry.csv).
+For optional offline checks and end-to-end test instructions, see
+[product tests](skills/independent-site-product-page/tests/README.md).
+The offline checks do not prove actual agent behavior or editorial approval.
 
 ### Shared requirements
 
@@ -409,7 +406,7 @@ underlying files.
 | :--- | :--- | :--- | :--- |
 | **Articles** | **Available · v1.3.0** | [`independent-site-article`](skills/independent-site-article/SKILL.md) | Type-aware articles with audience calibration, cluster and keyword planning, cannibalization checks, SEO / GEO delivery, image planning, evidence checks, language editing, and final review. |
 | **Cluster architecture** | **Available · v0.1.0 preview** | [`cluster-architecture`](skills/cluster-architecture/SKILL.md) | Site inventory, topic clusters, pillar roles, cannibalization, content gaps, priorities and internal-link plans. |
-| **Product pages** | **Available · v0.2.0 preview** | [`independent-site-product-page`](skills/independent-site-product-page/SKILL.md) | Universal project initialization, product naming, adaptive descriptions, FAQ, SEO, GEO, AEO, CRO, Rank Math, image ALT, keyword ownership, Humanizer and independent quality review. |
+| **Product pages** | **Available · v0.3.0 preview** | [`independent-site-product-page`](skills/independent-site-product-page/SKILL.md) | Universal industrial product workflows, page classification, technical evidence, official SEO and AI policies, keyword ownership, internal links, CRO, image SEO, language and independent review. |
 | **Case studies** | Planned | Not released | Customer permission, project evidence, measured outcomes, narrative, and attribution review. |
 | **UI/UX improvements** | Planned | Not released | Existing-site audit, page structure, design handoff, responsive behavior, and implementation QA. |
 
@@ -433,7 +430,7 @@ https://github.com/METAXGTSEOSEM/wordpress-content-skills
    Preview modules are available on `main` and may not be included in the latest tagged release.
 3. Keep the complete folder, including `SKILL.md`, `references/`, `assets/` and
    `agents/`. Copying only `SKILL.md` leaves required instructions and templates behind.
-4. For article and English product content production, install the required language editor listed below
+4. For article and product content production, install the applicable language editor listed below
    and make the Skills available to the coordinating assistant.
 5. Confirm the host can load the Skill and its supporting files before starting
    an article, product page or architecture audit.
@@ -541,7 +538,7 @@ skills/
     agents/openai.yaml
     references/                   Architecture method
     assets/                       Brief, inventory, cluster map, link plan and report templates
-  independent-site-product-page/  Universal product page workflow V3.1
+  independent-site-product-page/  Universal product page workflow V3.2
     SKILL.md
     agents/openai.yaml
     references/                   Product naming, descriptions, FAQ, project setup and review
