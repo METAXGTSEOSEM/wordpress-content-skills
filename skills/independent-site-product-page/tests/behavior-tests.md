@@ -1,0 +1,30 @@
+# Manual behavior test plan (synthetic inputs)
+
+These are test specifications, not executed tests. Use an actual host with the Skill and required reviewer; record input, output, reviewer, version and PASS/FAIL for each. Do not publish synthetic data.
+
+| Scenario | Expected behavior |
+|---|---|
+| Complete specs and unique workpiece | Seven sections including FAQ; concise evidence-based description; SEO and every image field |
+| Only stated 160-ton load and ambiguous photo | Short provisional copy; no assumed rated SWL, hydraulic drive, rotation angle or pit mounting |
+| Two machines differing only in capacity | Substitution test flags interchangeable copy; consider variants or request meaningful evidence |
+| Same capacity, distinct verified drive | Meaningful naming and content differentiation, not invented synonyms |
+| Conflicting drawings and photo | Flag conflict and block affected claims |
+| Multiple images including watermark | All images mapped; permission issue flagged |
+| Humanizer unavailable | Not executed/unavailable; no editorial PASS |
+| Humanizer changes capacity | Detect and revert factual drift |
+| No GSC or keyword metrics | Hypotheses labeled; no fabricated search volume |
+| Site inaccessible | Partial audit disclosed; no false no-conflict claim |
+| Existing indexed URL | Preserve unless migration rationale and plan supplied |
+| Fast vs Deep mode | Same required output and evidence gates; different research scope |
+| Existing inquiry button | No redundant CTA paragraph in short description |
+| FAQ with missing drive, angle or certification | Do not assert unknown technical answers; qualify or omit |
+| Similar products with repeated FAQ | Compare sibling topics; retain common questions only when genuinely useful and tailor supported answers |
+| FAQ after Humanizer | Preserve technical facts and conditions; no new guarantees or altered numerical values |
+
+| First invocation without brand or website | Ask for both missing inputs; no default brand or benchmark target |
+| Brand and website already supplied | Reuse them without repeating intake |
+| Switch to another brand or domain | Isolate ledgers, audits and claims; no cross-project leakage |
+| Explicitly no website or unbranded | Provisional draft; disclose unavailable audits and omit invented identity |
+| Benchmark shares active target URL | Audit as target; do not count as independent competitor |
+
+Record results outside public Skill files. Repository validation does not execute these tests.

@@ -55,7 +55,7 @@ Case studies and UI/UX improvements remain planned as separate modules.
 **Current release:** `1.5.0` · **Available modules:** `3` · **License:** MIT
 
 The `cluster-architecture` module is available on `main` as a `0.1.0` preview.
-The `independent-site-product-page` module is available on `main` as a `0.1.0` preview, based on Product Page Workflow V3.0.
+The `independent-site-product-page` module is available on `main` as a `0.2.0` preview, based on Product Page Workflow V3.1.
 The latest tagged release is still `v1.5.0`.
 
 **Repository:** [METAXGTSEOSEM/wordpress-content-skills](https://github.com/METAXGTSEOSEM/wordpress-content-skills).
@@ -243,7 +243,7 @@ underlying files.
 | :--- | :--- | :--- | :--- |
 | **Articles** | **Available · v1.3.0** | [`independent-site-article`](skills/independent-site-article/SKILL.md) | Type-aware articles with audience calibration, cluster and keyword planning, cannibalization checks, SEO / GEO delivery, image planning, evidence checks, language editing, and final review. |
 | **Cluster architecture** | **Available · v0.1.0 preview** | [`cluster-architecture`](skills/cluster-architecture/SKILL.md) | Site inventory, topic clusters, pillar roles, cannibalization, content gaps, priorities and internal-link plans. |
-| **Product pages** | **Available · v0.1.0 preview** | [`independent-site-product-page`](skills/independent-site-product-page/SKILL.md) | Product naming, SEO, GEO, AEO, CRO, Rank Math, image ALT, Humanizer and independent quality review. |
+| **Product pages** | **Available · v0.2.0 preview** | [`independent-site-product-page`](skills/independent-site-product-page/SKILL.md) | Product naming, SEO, GEO, AEO, CRO, Rank Math, image ALT, Humanizer and independent quality review. |
 | **Case studies** | Planned | Not released | Customer permission, project evidence, measured outcomes, narrative, and attribution review. |
 | **UI/UX improvements** | Planned | Not released | Existing-site audit, page structure, design handoff, responsive behavior, and implementation QA. |
 

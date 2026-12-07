@@ -2,6 +2,15 @@
 
 ## Unreleased
 
+- Upgrade independent-site-product-page to v0.2.0 (Workflow V3.1).
+- Refine product naming and adaptive short descriptions.
+- Add product-specific FAQ generation and review.
+- Introduce universal brand and website initialization.
+- Preserve all eight benchmark websites as research references.
+- Strengthen evidence grading, keyword ownership, product differentiation, and Humanizer review.
+- Add execution modes, image role classification, and behavior test scenarios.
+- Preserve all other Skills without modification.
+
 - Add the standalone independent-site-product-page Skill (v0.1.0), based on Product Page Workflow V3.0.
 - Support SEO, GEO, AEO, CRO, Rank Math, product naming, keyword mapping and image ALT optimization.
 - Add Humanizer review, technical evidence protection and independent final quality assurance.

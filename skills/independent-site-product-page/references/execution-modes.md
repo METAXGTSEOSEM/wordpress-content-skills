@@ -1,0 +1,5 @@
+# Execution modes
+
+All modes first establish the active project using [project intake](project-profile.md). Reuse matching project inputs; never substitute benchmark sites or other brands.
+
+Standard (default): audit relevant live site pages and sibling records, check ownership and buyer terms, consult relevant benchmarks, draft all seven sections, including FAQ and SEO/image fields, run required language and final review. Fast: for familiar equipment with sufficient evidence, reuse recent verified inventory and benchmark research, check relevant sibling URLs and conflicts; produce the same deliverables with concise audit. Deep: for new lines, high-value core pages or ambiguous overlap, expand inventory, SERP and authorized GSC/DataForSEO research; document sources, market and dates. Escalate when evidence or ownership conflicts require it. All modes retain evidence, URL protection, image completeness, Humanizer and independent review requirements; speed does not waive them. If tools are unavailable disclose limitations and deliver a provisional draft, never a false PASS.
