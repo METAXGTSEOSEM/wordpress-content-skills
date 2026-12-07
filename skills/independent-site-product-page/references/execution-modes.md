@@ -1,5 +1,11 @@
 # Execution modes
 
-All modes first establish the active project using [project intake](project-profile.md). Reuse matching project inputs; never substitute benchmark sites or other brands.
+All modes first establish project identity, page type, buyer, evidence, capability and permission scope. Use [runtime](runtime.md), [project intake](project-profile.md) and [source governance](official-search-policies.md). Default Standard. Do not silently escalate expensive or account-level tool access.
 
-Standard (default): audit relevant live site pages and sibling records, check ownership and buyer terms, consult relevant benchmarks, draft all seven sections, including FAQ and SEO/image fields, run required language and final review. Fast: for familiar equipment with sufficient evidence, reuse recent verified inventory and benchmark research, check relevant sibling URLs and conflicts; produce the same deliverables with concise audit. Deep: for new lines, high-value core pages or ambiguous overlap, expand inventory, SERP and authorized GSC/DataForSEO research; document sources, market and dates. Escalate when evidence or ownership conflicts require it. All modes retain evidence, URL protection, image completeness, Humanizer and independent review requirements; speed does not waive them. If tools are unavailable disclose limitations and deliver a provisional draft, never a false PASS.
+| Mode | Research scope | Typical use |
+|---|---|---|
+| Fast | Reuse matching verified recent site inventory, keyword and benchmark notes; check material changes and relevant siblings; relevant cached policies | Familiar equipment with adequate evidence and no unresolved ownership conflict |
+| Standard | Audit relevant live pages and sibling records; check candidate buyer terms, ownership and relevant benchmarks; verify applicable policies | Normal new or existing product page |
+| Deep | Expand relevant inventory, SERP, authorized data and policy checks; examine ambiguous overlaps, technical/market variants and conversion issues | Core commercial pages, new lines, high-risk ambiguity |
+
+All modes keep the same evidence, URL protection, seven modules (unless unsupported), five delivery blocks, image completeness, language/independent review and safety gates. They differ in research depth, not factual standards. Do not require a complete site-wide audit for every product. Reuse current scope-matched evidence only; stale, conflicting, newly changed or high-impact sources need recheck. If missing tools, disclose partial scope and deliver provisional copy where safe. Escalate scope only when necessary; no fabricated PASS. Review-only mode is a task type, not a fourth execution mode.

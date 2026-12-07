@@ -1,0 +1,56 @@
+{
+  "project_id": "synthetic-project-a",
+  "existing_url": "https://example.invalid/products/machine-a/",
+  "proposed_url": "https://example.invalid/products/machine-a/",
+  "protected_facts_before": {
+    "rotation_angle": "90 deg",
+    "load": "160 metric_tonne"
+  },
+  "protected_facts_after": {
+    "rotation_angle": "90 deg",
+    "load": "160 metric_tonne"
+  },
+  "expected_image_count": 2,
+  "images": [
+    {
+      "image_id": "1",
+      "alt": "Steel support frame"
+    },
+    {
+      "image_id": "2",
+      "alt": "",
+      "alt_status": "INTENTIONALLY_EMPTY",
+      "alt_reason": "Decorative border"
+    }
+  ],
+  "claims": [
+    {
+      "grade": "A",
+      "source": "synthetic test drawing",
+      "publishable_fact": true,
+      "conflict": false
+    }
+  ],
+  "links": [
+    {
+      "publishable": true,
+      "verification_status": "VERIFIED",
+      "target_url": "https://example.invalid/products/"
+    }
+  ],
+  "owners": [
+    {
+      "project_id": "synthetic-project-a",
+      "market": "US",
+      "language": "en",
+      "keyword": "industrial upender",
+      "intent": "commercial",
+      "status": "PUBLISHED",
+      "owner_url": "https://example.invalid/products/machine-a/"
+    }
+  ],
+  "editorial_decision": "REWORK",
+  "language_status": "NOT_EXECUTED",
+  "independent_review_status": "NOT_EXECUTED",
+  "critical_evidence_gap": false
+}

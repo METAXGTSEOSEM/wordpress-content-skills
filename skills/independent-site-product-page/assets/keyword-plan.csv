@@ -1,1 +1,1 @@
-keyword,keyword_type,primary_intent,owner_url,placement,source,checked_date,overlap_risk,notes
+keyword,keyword_type,primary_intent,owner_url,placement,source,checked_date,overlap_risk,notes,project_id,product_id,revision_id,market,language,candidate_relevance,intent_fit,business_fit,ownership_status,demand_status,decision,decision_reason

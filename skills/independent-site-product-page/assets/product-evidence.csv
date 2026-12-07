@@ -1,1 +1,1 @@
-claim_id,field,value,unit,source,evidence_status,evidence_grade,scope,notes
+claim_id,field,value,unit,source,evidence_status,evidence_grade,scope,notes,project_id,product_id,revision_id,source_locator,quantity,rating_basis,parameter_status,original_value,original_unit,display_value,display_unit,conversion_method,checked_date,conditions,conflict_status

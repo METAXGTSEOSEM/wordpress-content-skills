@@ -1,25 +1,23 @@
-# Final review
+# Final review record
 
+Project / product / revision / market / language / page type / mode:
 Editorial decision (PASS / REWORK / BLOCKED):
-Technical verification (verified / partial / not checked / failed):
-Active project identity and isolation:
-Evidence scope and missing facts:
-Humanizer version and actual status:
-Independent reviewer and actual status:
-Before/after fact and keyword comparison:
-SEO / GEO / AEO / CRO findings:
-Cannibalization URLs, risk and actions:
-Image count and ALT completeness:
-Existing URL protection:
-Unresolved issues:
-Publishing recommendation:
-
-Mode and scope:
-Short description substitution test:
-Buyer vocabulary and keyword data provenance:
-Sibling differentiation and ledger update:
-Application evidence and image rights:
+Evidence decision and scope / critical gaps:
+Policy status / relevant source IDs / verified dates / limits:
+Technical verification (VERIFIED / PARTIAL / NOT_CHECKED / FAILED), individual checks:
+Index observation / citation observation / publication status:
+Active project isolation / available capabilities / authorization scope:
+Specification and unit basis / conversion method / before-after claim comparison:
+Language editor identity/version/method/status / coverage:
+Independent reviewer identity/status / exact reviewed revision / issue closure:
+Keyword choice and alternatives / source provenance / ownership conflicts / risk:
+Original vs proposed SEO fields / existing URL and image URL protection:
+Verified internal links or pending targets:
+SEO / GEO / AEO / CRO findings and buyer route:
+Sibling differentiation / substitution test / actual information gain:
+Image count, per-image ALT, decorative reasons, rights and duplicate scope:
+FAQ buyer relevance, evidence, qualification and schema recommendation:
+Private ledger delta or verified save / revision and conflict notes:
 Behavior test status (if applicable):
-
-FAQ buyer relevance, evidence, duplication and Humanizer status:
-FAQ schema recommendation (if applicable):
+Unresolved issues and next action:
+Publishing recommendation and authorization (separate):

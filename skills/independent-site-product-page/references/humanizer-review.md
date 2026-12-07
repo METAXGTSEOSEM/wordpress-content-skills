@@ -1,13 +1,15 @@
-# Language review dependency
+# Language editing and independent review
 
-English Humanizer: https://github.com/blader/humanizer . Use an actual installed or explicitly authorized version; record version or commit and execution status. Do not silently install or execute external code. Ordinary rewriting is not a Humanizer pass.
+Use the publication language for H1, descriptions, features, specification labels, applications, detail titles/descriptions, FAQ, metadata and contextual ALT; keep technical identifiers, model names and source units intact. Analysis/review language is independently configurable and defaults to the user's language. Filenames may use safe ASCII transliteration where useful; do not translate an existing asset URL automatically.
 
-Review Short Description, Product Features, Applications, detail descriptions, FAQ answers and Meta Description. Review H1, SEO Title and ALT only for naturalness and accuracy. Protect specifications, numbers, units, models, certifications, primary keyword, keyword ownership, existing URLs, technical terms and verified claims. Do not invent anecdotes or introduce intentional mistakes. Do not promise AI detector evasion.
+| Publication language | Required editing method |
+|---|---|
+| English (default) | Actual installed or explicitly authorized `humanizer` from https://github.com/blader/humanizer |
+| Chinese, explicitly requested | Actual installed or explicitly authorized `humanizer-zh` from https://github.com/op7418/Humanizer-zh |
+| Other languages | Appropriate competent language-specific review, using an authorized compatible editor if available; disclose exact method and do not falsely label it Humanizer |
 
-If unavailable, provide ordinary editing if useful and mark Humanizer unavailable. After editing compare before and after against evidence and keyword plan. Use an independent reviewer when available; otherwise disclose that only a self-review occurred. Do not claim an independent review without actual independent execution.
+Check dependency provenance and capability; do not silently install or execute external code or upload private material to another service. If required English/Chinese editor unavailable, ordinary editing may be useful but mark UNAVAILABLE / NOT_EXECUTED, no editorial PASS. For other languages, actual suitable language review may satisfy the language stage; if none is available mark pending. Bilingual deliverables require separate editing and review per language. Never promise AI detector evasion.
 
-## Review sequence
+Retain draft V1 and edited V2 in private workspace when authorized; otherwise compare within the task. Record editor identity, version/hash if available, method, scope and actual status. Compare all substantive claims, conditions, numbers, units, model, certifications, URLs, keyword ownership and qualifiers against evidence. Review H1/SEO title/ALT for accuracy and readability, not forced rewrites. Preserve FAQ answer scope; never introduce anecdotes, intentional mistakes or unconditional suitability. Revert unsupported changes. A deterministic structured record comparison can support review but does not prove prose integrity.
 
-Retain draft V1 and edited V2 in the private workspace when possible. Record actual dependency version or commit, execution method and status (executed, unavailable, not executed); compare V1 and V2 claims, units, terms, metadata, URL and ownership. Revert unsupported changes. Request an independent review when available; otherwise record SELF-REVIEW ONLY. Neither reading rules nor ordinary editing proves separate execution. Do not waive required review in Fast mode.
-
-Keep FAQ questions natural and preserve the scope, qualification, numerical values and direct answer after language editing. Do not turn conditional suitability into a confirmed capability.
+Have an independent reviewer inspect the exact final edited copy, prior version and evidence. Independent means a genuinely separate reviewer/delegated execution, not two self-prompts in the same generation. Record identity or role, actual execution, findings and closure. If unavailable mark SELF_REVIEW_ONLY or NOT_EXECUTED; no independent PASS. Substantive changes after review invalidate prior approval until rechecked. No mode waives these gates.

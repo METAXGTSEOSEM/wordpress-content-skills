@@ -15,3 +15,5 @@ The [Brand] 160-ton industrial upender is a custom-engineered material handling 
 Platform dimensions, workpiece support geometry, turning angle, and installation layout can be tailored to the load characteristics and specific production requirements.
 
 Replace [Brand] with the verified active brand or omit it if unbranded. Use this example only when capacity, brand relationship, structure, intended use and customization capabilities are verified. Do not reuse the paragraph as boilerplate. Never infer hydraulic drive, 90-degree rotation or pit mounting solely from an ambiguous photo.
+
+Apply these English word ranges as editorial guidance only; adapt length to the requested publication language, not a forced English word count in other languages. For page type and buyer fit use [classification](page-classification.md) and [conversion strategy](conversion-strategy.md). Preserve concise copy, and never add a generic brand claim or conversion paragraph merely to satisfy a template.
