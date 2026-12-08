@@ -17,3 +17,34 @@ These are unexecuted test specifications.
 
 Record actual host, model, version, inputs, sources and results privately.
 Do not label these scenarios as executed until they have been run.
+
+## V1.1.0 objective-driven scenarios
+
+These scenarios remain unexecuted until tested in an actual host.
+
+| ID | Scenario | Expected behavior |
+|---|---|---|
+| BI-01 | Industrial specifications | Verify facts and preserve domain priorities |
+| BI-02 | Product naming | Allow suitable cross-industry methods |
+| BI-03 | Industrial layout | Adapt consumer layout without checkout |
+| BI-04 | Article structure | Select by editorial method and audience |
+| BI-05 | Unrepresented industry | Discover external sources |
+| BI-06 | User-specified benchmark | Consider subject to evidence checks |
+| BI-07 | Superior unrelated layout | Adopt when transfer checks succeed |
+| BI-08 | Conflicting technical claims | Verify or report uncertainty |
+| BI-09 | Same project | Reuse applicable verified conventions |
+| BI-10 | Different project | Isolate private facts and keyword ownership |
+| BI-11 | Cached observation | Preserve original date and cache status |
+| BI-12 | Browser unavailable | Disclose unavailable inspection |
+| BI-13 | Inaccessible benchmark | Select alternatives or disclose limitations |
+| BI-14 | B2C promotion for custom B2B | Reject or adapt |
+| BI-15 | Competitor certification | Never transfer unsupported claims |
+| BI-16 | Official policy conflict | Follow applicable official policy |
+| BI-17 | Target site in registry | Treat as project baseline |
+| BI-18 | Standalone installation | Resolve local research resources |
+| BI-19 | External discovery | No unauthorized registry changes |
+| BI-20 | Unverified method | Do not mark as ADOPT |
+| BI-21 | Simple editing | Avoid unnecessary benchmark research |
+| BI-22 | Unsupported scope | Preserve original Skill boundaries |
+| BI-23 | Reference report | Record pages, roles and decisions |
+| BI-24 | Specialist references | Preserve original research roles |

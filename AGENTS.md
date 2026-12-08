@@ -15,3 +15,16 @@ run the benchmark synchronization utility with --write, then --check.
 
 Never commit private project observations or treat candidate benchmark
 classifications as independently verified facts.
+
+## Objective-driven benchmark intelligence
+
+Use shared/benchmarks/objective-driven-routing.md.
+
+Allow transferable cross-industry and cross-model methods.
+The registry is not a closed search universe.
+
+Preserve specialist reference roles and original quality gates.
+
+Require evidence-aware method transfer and reference reporting.
+
+Never transfer unrelated business facts or commit private research.

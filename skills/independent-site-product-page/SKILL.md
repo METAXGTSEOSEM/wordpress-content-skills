@@ -3,7 +3,7 @@ name: independent-site-product-page
 description: Create and optimize evidence-based industrial product pages with WordPress, Rank Math, SEO, AI search, buyer-focused content, keyword ownership, and image SEO. Use for new pages or existing product page audits and revisions.
 license: MIT
 metadata:
-  version: "0.4.0"
+  version: "0.5.0"
   workflow_version: "3.2"
   policy_baseline_checked_on: "2026-12-07"
 ---
@@ -74,3 +74,28 @@ Candidate membership does not prove SEO or conversion performance.
 
 The shared library does not change this Skill's original scope,
 evidence rules, required deliverables, review or publishing gates.
+
+## Objective-driven benchmark intelligence
+
+For benchmark-dependent work, follow
+[objective-driven routing](references/shared-benchmarks/objective-driven-routing.md).
+
+Select references separately for each research objective.
+
+Preserve original specialist roles for domain research.
+
+Allow relevant cross-industry and cross-business-model research
+for naming, editorial structure, layout and transferable methods.
+
+Discover relevant sources beyond the shared registry.
+
+Apply [method transfer validation](references/shared-benchmarks/method-transfer-validation.md)
+before adopting material benchmark methods.
+
+Include the [benchmark selection report](references/shared-benchmarks/benchmark-selection-report.md)
+inside the existing analysis or review deliverable.
+
+Disclose unavailable research without inventing evidence.
+
+Preserve all original scope boundaries, technical requirements,
+specialist references, deliverables and quality gates.
