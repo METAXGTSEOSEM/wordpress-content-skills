@@ -4,7 +4,19 @@ These stages are editorial conventions, not a Google ranking formula. See `polic
 
 ## Assignment
 
-Create a project directory for each article. Keep the brief, cluster map, keyword plan, research, source and claim records, image plan, draft versions, reviews, final manuscript, and publishing record there. Do not store customer or unpublished product material in the installed Skill.
+Maintain separate working records for each article.
+
+Create or update a private project directory only when
+authorized and supported by the host. Keep the brief,
+cluster map, keyword plan, research, source and claim
+records, image plan, drafts, reviews and publishing
+records there when available.
+
+Otherwise keep working records in the current task
+and disclose the persistence limitation.
+
+Do not store customer or unpublished product material
+in the installed Skill.
 
 Choose the requested mode:
 
@@ -13,7 +25,8 @@ Choose the requested mode:
 - Review only: report findings without rewriting unless requested.
 - Outline only: deliver an outline and evidence, not a full manuscript.
 
-Select one primary content type from `content-types.md` and record it in the brief. The type determines the reader's job, required sections, evidence and CTA. Do not use a fixed word count as the framework.
+Select one primary content type from `content-types.md` and record it in the brief. The type determines the reader's job, required content
+coverage, evidence and appropriate next step, not a fixed outline. Do not use a fixed word count as the framework.
 
 Confirm the primary reader role and decision authority, competitor URL or brand if supplied, existing pages or sitemap, keyword assets, and image assets. Read `audience-and-voice.md` and `cluster-and-keywords.md`.
 
@@ -24,16 +37,33 @@ English is the default for content and working documents. An explicit language r
 Before the outline:
 
 1. Build the cluster map with page roles, parent pillar, sibling pages and internal-link direction.
-2. Ask whether the owner has a keyword list. If yes, use it and preserve source and date.
+2. Reuse available authorized keyword records and preserve
+   source and date. Ask about missing assets only when necessary.
 3. If no list exists, offer DataForSEO or another authorized source. AI-generated candidates must be labeled unverified; never invent volume, difficulty or rankings.
 4. Assign one primary intent and one focus keyword to the URL.
 5. Check existing titles, H1s, URLs, meta descriptions and intents for cannibalization.
 6. Record the action: merge, differentiate, canonical, link, noindex, retire, or keep with evidence.
-7. If a recent-article style ledger is supplied, read the last five to ten rows and record the planned differences and one signature detail.
+7. Inspect relevant recent articles and available authorized
+   style records. Record planned differences and a supported
+   distinctive contribution where available. Do not invent
+   comparison results or signature details.
 
 Use `cluster-map.csv` and `keyword-plan.csv`. A competitor URL is a research reference, not a template to copy.
 
 ## Research and outline
+
+Apply [research intelligence](research-intelligence.md)
+and [editorial originality](editorial-originality.md).
+
+Separate intent research, authoritative evidence and
+editorial benchmark research.
+
+Inspect relevant actual sources or suitable verified
+observations. Record material reference methods and
+their intended article applications.
+
+Identify the article's credible original contribution
+before drafting.
 
 1. Check relevant official guidance and document updates. Record the date and any access limits.
 2. Read the website and existing content. Decide whether to update, consolidate, or create a page. Check its cluster role and cannibalization status.
@@ -41,12 +71,18 @@ Use `cluster-map.csv` and `keyword-plan.csv`. A competitor URL is a research ref
 4. Distinguish exact SERP data from general search samples. Missing volume, difficulty, or rank data stays missing.
 5. Read representative results and primary sources. Government, standards, forum, and video results may explain intent; do not exclude them mechanically.
 6. Identify reader questions and the additional help this article can credibly provide.
-7. Match the opening to the reader's decision and avoid a training-manual structure.
-8. Record the anti-template difference from two or three sibling pages and from recent published articles in the style ledger.
+7. Select the opening according to the actual reader,
+   article type, evidence and primary question. Avoid fixed
+   decision-risk formulas and inappropriate textbook structures.
+8. Compare relevant actual sibling and recent articles,
+   using authorized style records where available. Record
+   comparison scope, meaningful differences and limitations.
 
 Record what each source supports, when it was read, and its scope. Internal material needs a provider, version, and permission to disclose.
 
-The outline connects each section to a reader question, evidence, and a useful conclusion. Apply the selected type's required sections and evidence priorities, the primary reader's decision, and the cluster role. Verify internal-link targets. Do not prescribe fixed word counts, keyword density, paragraph length, or FAQ counts.
+The outline connects each section to a reader question, evidence, and a useful conclusion. Apply the selected type's required content coverage and
+evidence priorities, the actual reader question and the cluster
+role without imposing fixed headings or section order. Verify internal-link targets. Do not prescribe fixed word counts, keyword density, paragraph length, or FAQ counts.
 
 After the outline, set a provisional content-length range and image-count plan before Draft v1. Use English words for English output and Chinese characters only for Chinese output. Record the basis. Do not set the range after drafting to fit the finished article.
 
@@ -54,11 +90,23 @@ After the outline, set a provisional content-length range and image-count plan b
 
 The writer uses the brief, content type, audience notes, cluster map, keyword plan, outline, and evidence. Put important figures, specifications, standards, comparisons, cases, captions, and commercial claims in the claim record. Match the CTA to the type, reader authority and business model.
 
-Answer the main question before adding conditions, reasoning, and next steps. Preserve technical terms that matter to the reader.
+Provide meaningful reader value early. Organize answers,
+conditions, reasoning and next steps according to the topic,
+without a mandatory opening or paragraph formula. Preserve technical terms that matter to the reader.
 
 Remove unsupported nonessential claims or narrow them to what the evidence supports. Missing evidence for a central conclusion blocks that conclusion. Do not invent first-hand experience, credentials, measurements, or customer stories.
 
-Keep citations useful and accessible. Internal review notes do not belong in publishable prose.
+Keep citations useful and accessible.
+
+Place necessary public citations near the claims they support
+and provide the source summary under
+[research intelligence](research-intelligence.md).
+
+Avoid unnecessary direct-competitor promotion without
+concealing necessary attribution or substituting unrelated sources.
+
+Keep internal benchmark notes and confidential evidence out
+of publishable prose unless appropriate and authorized.
 
 Use the provisional length range as a writing budget. Complete the SEO/GEO delivery sheet and image plan. Record the actual length and explain material variance; do not use a universal word quota or "one image every N words."
 
@@ -76,6 +124,13 @@ Record changes by issue ID: fixed, not adopted with evidence, or awaiting inform
 
 ## Language editing v3
 
+Review and correct material template-like writing before
+language editing. Use
+[editorial originality](editorial-originality.md).
+
+A language editor must preserve useful original information,
+factual evidence and source attribution.
+
 Read and execute `humanizer` for English. Use `humanizer-zh` only for explicitly requested Chinese output. The project links are in the Skill entry.
 
 If the required editor is missing, report it. Do not call an ordinary rewrite a completed Humanizer pass.
@@ -92,13 +147,24 @@ Verify:
 
 - The reader's task is answered and the promised value is present.
 - The selected content type's gate is met; a generic article is not substituted for the chosen type.
-- The primary reader sees a decision-led opening, not a training manual.
+- The opening serves the actual reader and article type
+  without a fixed decision-led formula.
+- Actual benchmark methods and their article applications
+  are recorded.
+- Material factual claims have appropriate citations and
+  the public source summary is accurate.
+- Original contribution is supported by evidence and
+  relevant to the reader.
+- Originality is rechecked after language editing.
 - The anti-template fingerprint is recorded and the page is not a near-duplicate of a sibling.
 - The cluster role, cannibalization decision and internal links are consistent.
 - The keyword plan and SEO/GEO fields use one focus keyword and unique title/H1/URL/meta.
 - The image plan has purpose, caption, alt text and rights status.
 - The length range was set before drafting; actual length and any variance are recorded.
-- The recent-article ledger comparison and signature detail show that the page is not a product-name swap.
+- Available historical content comparisons and the
+  article's supported contribution establish meaningful
+  differentiation within the reviewed scope. Disclose
+  unavailable comparison material.
 - Editing did not change figures, conditions, certainty, negation, or attribution.
 - Titles, metadata, captions, tables, and CTA match the manuscript.
 - The specified editor was actually used and coverage limits are disclosed.
@@ -118,9 +184,15 @@ Deliver the manuscript, cluster map, keyword plan, SEO/GEO delivery sheet, image
 
 Include a length rationale, actual length, variance note, recent-article differentiation note, and an image-count/placement rationale for the specific article.
 
-After publication, append the article to the project's `article-style-ledger.csv`
-and update `similar_to` and `review_note`. Keep the ledger outside the installed
-Skill.
+After publication, propose an article-style ledger update.
+
+Write to the project's private `article-style-ledger.csv` only
+when authorized and available. Update `similar_to` and
+`review_note` using actual observations.
+
+Otherwise return the proposed record without claiming persistence.
+
+Keep the ledger outside the installed Skill.
 
 Editorial status: `PASS`, `REWORK`, or `BLOCKED`.
 

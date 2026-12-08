@@ -19,17 +19,36 @@ If the brief names more than one role, choose the primary reader and define what
 the secondary reader needs in a clearly labeled section. Do not alternate
 between audiences paragraph by paragraph.
 
-## Opening contract
+## Adaptive opening direction
 
-The first two or three short paragraphs should answer:
+Follow [editorial originality](editorial-originality.md).
 
-1. What decision is this page helping the reader make?
-2. Why is that decision difficult or costly if handled badly?
-3. What should the reader do next?
+Choose the opening according to the actual reader,
+article type, primary question and available evidence.
 
-Do not open with a definition dump, company history, a long list of standards,
-or a generic "if you are..." sentence that could fit any topic. A technical term
-belongs in the opening only when it changes the reader's decision.
+Establish the subject and useful reader value early.
+
+A direct answer, definition, technical relationship,
+observed finding, comparison, misconception, scenario
+or decision problem may provide the strongest opening.
+
+Do not require a fixed paragraph count or a universal
+decision-risk-next-step sequence.
+
+For procurement and selection articles, explain material
+decisions and risks where relevant.
+
+For technical education, explain the actual concept or
+mechanism without inventing commercial urgency.
+
+For B2C articles, prioritize the real consumer question,
+product fit, use, trade-offs and decision context.
+
+Avoid generic company history, unnecessary definitions,
+repeated promotional openings and unsupported problems.
+
+Do not force originality through unusual synonyms
+or unnatural sentence constructions.
 
 ## Avoid the training-manual tone
 
@@ -37,11 +56,13 @@ belongs in the opening only when it changes the reader's decision.
   before making a decision.
 - Do not stack regulations, standards and definitions before explaining the
   business decision they affect.
-- Put compliance details in a "what to verify" or "responsibility" section after
-  the reader understands the commercial context.
-- Tie each technical point to a decision, risk, document request or question for
-  the supplier.
-- Prefer short decision-led paragraphs over a lecture with many headings.
+- Place compliance details where they help the actual reader.
+  For compliance-focused articles, jurisdiction, scope or
+  responsibility may need to appear early.
+- Connect technical material to the reader's actual question,
+  understanding, decision or verification need.
+- Use paragraph length and heading depth appropriate to the
+  topic. Avoid unnecessary lecture-style organization.
 - If a term is useful only for internal training, move it to a glossary or omit it.
 
 Compliance content is not legal advice. State the jurisdiction, the source date
@@ -63,9 +84,16 @@ first-person experience, factory visits, customer stories or expert credentials.
 
 ## Anti-template fingerprint
 
-Before final review, compare this article with two or three existing pages in the
-same cluster and with the recent published articles in
-`assets/article-style-ledger.csv` when one is supplied. Record:
+Before drafting and final review, compare relevant actual
+published pages and available authorized project records.
+
+Use recent related articles and the existing style ledger
+when available. Do not depend exclusively on a supplied ledger.
+
+Select a sufficient comparison scope according to the task.
+When access is incomplete, disclose actual coverage.
+
+Record:
 
 | Dimension | This article | Existing page(s) | Difference or reason to keep the same pattern |
 | --- | --- | --- | --- |
@@ -87,9 +115,13 @@ genuinely requires it; a complete template fingerprint is not.
 ## Review gate
 
 - The primary reader is named and visible in the opening.
-- The opening addresses a decision, not a syllabus.
-- Technical and compliance material appears where it affects a decision.
+- The opening serves the actual reader question, not a
+  fixed decision formula or a generic syllabus.
+- Technical and compliance material appears where it
+  supports understanding, verification or a relevant decision.
 - The CTA fits the reader's authority and business model.
 - The article is not a near-duplicate of a sibling page.
-- Recent-article differences and one signature detail are recorded.
+- Record meaningful differences and supported distinctive
+  information where available. Disclose absent historical
+  material instead of inventing comparisons or unique details.
 - No first-hand experience or credential is invented for voice.

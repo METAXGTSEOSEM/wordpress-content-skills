@@ -34,6 +34,18 @@
 - Internal-link targets in and out:
 - Known cannibalization or duplicate pages:
 
+## Research and original contribution
+
+- Topic opportunity and business relevance:
+- Actual reader questions and intent evidence:
+- Authoritative evidence needs:
+- Benchmark research objectives and actual inspected URLs:
+- Observed methods and intended editorial applications:
+- Source and citation limitations:
+- Proposed original contribution:
+- Title alternatives and selection rationale:
+- Evidence-driven opening and article organization:
+
 ## Recent-article differentiation
 
 - Recent style ledger reviewed (article IDs or URLs):

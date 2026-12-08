@@ -2,6 +2,25 @@
 
 ## Unreleased
 
+### Article Skill v1.6.0
+
+- Integrate actual editorial benchmark research into the primary article workflow.
+- Separate search intent, authoritative evidence and editorial reference research.
+- Strengthen topic opportunity and business relevance assessment.
+- Map observed reference methods to actual article decisions.
+- Improve contextual citations and public source summaries.
+- Avoid unnecessary direct-competitor promotion while preserving attribution.
+- Add adaptive title, opening and article architecture guidance.
+- Strengthen historical article comparison and anti-template review.
+- Require supported information gain rather than superficial paraphrasing.
+- Preserve the eight article types without imposing fixed manuscript skeletons.
+- Improve B2B, B2C and mixed-business-model adaptation.
+- Review originality before and after language editing.
+- Preserve existing keyword ownership, factual evidence and independent review gates.
+- Reuse existing authorized project context without redundant intake.
+- Preserve Product Skill, Cluster Skill and shared benchmark resources.
+- Actual host behavior and comparative article quality remain unverified.
+
 ### Product Page Skill v0.6.0 / Workflow V3.3
 
 - Integrate benchmark research into the primary product workflow.
