@@ -3,7 +3,7 @@ name: independent-site-product-page
 description: Create and optimize evidence-based industrial product pages with WordPress, Rank Math, SEO, AI search, buyer-focused content, keyword ownership, and image SEO. Use for new pages or existing product page audits and revisions.
 license: MIT
 metadata:
-  version: "0.3.0"
+  version: "0.4.0"
   workflow_version: "3.2"
   policy_baseline_checked_on: "2026-12-07"
 ---
@@ -51,3 +51,26 @@ Use [language review](references/humanizer-review.md), [quality gates](reference
 ## 8. Continuity and authorized follow-up
 
 Record proposed ledger updates and distinguish draft, approved and published records; commit to private workspace only with authorization. Reuse verified data for the same project and market only. Apply [post-publish review](references/post-publish-review.md) only to published pages with requested, authorized evidence. Do not set recurring tasks or change CMS implicitly. Continue unfinished steps when asked; start a new product record for each machine. No claim of indexing, AI citation, ranking, conversion or publishing success without observed evidence.
+
+## Shared benchmark research
+
+For benchmark-dependent work, read the
+[shared benchmark library](references/shared-benchmarks/README.md).
+Select references according to the current business model, industry,
+page type, buyer intent and research objective.
+
+Preserve all existing Skill-specific reference sites and specialist
+research priorities. Shared references supplement, never replace them.
+
+Prioritize B2B standard references for standard-product tasks,
+B2B custom references for custom-product tasks, and B2C ecommerce
+references for consumer ecommerce tasks.
+
+For heavy industrial equipment, retain the existing specialist
+reference strategy and supplement it with relevant custom references.
+
+Inspect relevant actual pages and record evidence limitations.
+Candidate membership does not prove SEO or conversion performance.
+
+The shared library does not change this Skill's original scope,
+evidence rules, required deliverables, review or publishing gates.

@@ -54,13 +54,13 @@ Case studies and UI/UX improvements remain planned as separate modules.
 
 **Current release:** `1.5.0` · **Available modules:** `3` · **License:** MIT
 
-The `cluster-architecture` module is available on `main` as a `0.1.0` preview.
-The `independent-site-product-page` module is available on `main` as a `0.3.0` preview, based on Product Page Workflow V3.2.
+The `cluster-architecture` module is available on `main` as a `0.2.0` preview.
+The `independent-site-product-page` module is available on `main` as a `0.4.0` preview, based on Product Page Workflow V3.2.
 The latest tagged release is still `v1.5.0`.
 
 **Repository:** [METAXGTSEOSEM/wordpress-content-skills](https://github.com/METAXGTSEOSEM/wordpress-content-skills).
 The article Skill keeps its existing ID, `independent-site-article`, and is now
-version `1.3.0`.
+version `1.4.0`.
 
 The workflow produces a manuscript, cluster and keyword plans, an SEO/GEO
 delivery sheet, an image plan and WordPress publishing fields. It runs in a
@@ -171,7 +171,7 @@ invocation. On other compatible hosts, use the Skill name directly.
 
 **Skill:** `independent-site-article`
 
-**Version:** `1.3.0`
+**Version:** `1.4.0`
 
 **Use when:** Creating a new article or optimizing an existing WordPress article.
 
@@ -224,7 +224,7 @@ or explore the
 
 **Skill:** `cluster-architecture`
 
-**Version:** `0.1.0 preview`
+**Version:** `0.2.0 preview`
 
 **Use when:** Planning site architecture, topic clusters, content priorities
 or internal links before producing individual pages.
@@ -278,7 +278,7 @@ or explore the
 
 **Skill:** `independent-site-product-page`
 
-**Version:** `0.3.0 preview`
+**Version:** `0.4.0 preview`
 
 **Workflow:** `V3.2 Universal`
 
@@ -404,9 +404,9 @@ underlying files.
 
 | Workflow | Status | Installable Skill | Scope |
 | :--- | :--- | :--- | :--- |
-| **Articles** | **Available · v1.3.0** | [`independent-site-article`](skills/independent-site-article/SKILL.md) | Type-aware articles with audience calibration, cluster and keyword planning, cannibalization checks, SEO / GEO delivery, image planning, evidence checks, language editing, and final review. |
-| **Cluster architecture** | **Available · v0.1.0 preview** | [`cluster-architecture`](skills/cluster-architecture/SKILL.md) | Site inventory, topic clusters, pillar roles, cannibalization, content gaps, priorities and internal-link plans. |
-| **Product pages** | **Available · v0.3.0 preview** | [`independent-site-product-page`](skills/independent-site-product-page/SKILL.md) | Universal industrial product workflows, page classification, technical evidence, official SEO and AI policies, keyword ownership, internal links, CRO, image SEO, language and independent review. |
+| **Articles** | **Available · v1.4.0** | [`independent-site-article`](skills/independent-site-article/SKILL.md) | Type-aware articles with audience calibration, cluster and keyword planning, cannibalization checks, SEO / GEO delivery, image planning, evidence checks, language editing, and final review. |
+| **Cluster architecture** | **Available · v0.2.0 preview** | [`cluster-architecture`](skills/cluster-architecture/SKILL.md) | Site inventory, topic clusters, pillar roles, cannibalization, content gaps, priorities and internal-link plans. |
+| **Product pages** | **Available · v0.4.0 preview** | [`independent-site-product-page`](skills/independent-site-product-page/SKILL.md) | Universal industrial product workflows, page classification, technical evidence, official SEO and AI policies, keyword ownership, internal links, CRO, image SEO, language and independent review. |
 | **Case studies** | Planned | Not released | Customer permission, project evidence, measured outcomes, narrative, and attribution review. |
 | **UI/UX improvements** | Planned | Not released | Existing-site audit, page structure, design handoff, responsive behavior, and implementation QA. |
 
@@ -596,3 +596,28 @@ The editorial process draws on evidence-based review and revision practices.
 Search guidance is checked against primary documentation, and language editing
 uses the specified external projects. See [THIRD_PARTY.md](THIRD_PARTY.md) for
 sources and [LICENSE](LICENSE) for the license covering this repository.
+
+
+## Global Benchmark Library
+
+The [shared benchmark library](shared/benchmarks/README.md) provides
+business-adaptive research for all available and future content Skills.
+
+The initial registry includes 91 distinct supplied URL entries:
+20 standard-product, 25 custom-product, 40 consumer ecommerce and
+eight specialist industrial memberships, with two overlapping entries.
+
+All existing specialist reference websites remain unchanged.
+
+Select relevant references according to the current business model,
+industry, page type, research objective and verified evidence.
+
+The central library is synchronized into standalone Skill packages:
+
+```bash
+python3 scripts/sync_benchmarks.py --write
+python3 scripts/sync_benchmarks.py --check
+```
+
+Candidate registration is not a verified website audit or proof of
+search ranking, traffic, conversion or AI citation performance.
