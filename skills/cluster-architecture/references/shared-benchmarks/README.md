@@ -2,6 +2,8 @@
 
 Version: 1.0.0
 
+**[Browse all benchmark websites](BENCHMARK-WEBSITES.md)** | [CSV registry](benchmark-registry.csv)
+
 A shared research library for all current and future content Skills.
 
 The canonical registry contains 91 distinct supplied URL entries.
