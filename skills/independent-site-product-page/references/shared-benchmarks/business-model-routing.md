@@ -26,3 +26,12 @@ such as accessibility, navigation, UX or information architecture.
 Do not assume candidate classifications are independently verified.
 Do not infer the user's manufacturer identity, target domain or product
 facts from any benchmark.
+
+## Cross-industry and cross-model methods
+
+Business-model routing is a starting point, not a whitelist.
+
+Apply [objective-driven routing](objective-driven-routing.md).
+
+Allow transferable cross-industry and cross-model research while
+preserving actual buyer intent and conversion paths.

@@ -7,7 +7,7 @@ description: >
   to independent-site-article.
 license: MIT
 metadata:
-  version: "0.2.0"
+  version: "0.3.0"
   policy_baseline_checked_on: "2026-11-21"
 ---
 
@@ -204,3 +204,28 @@ Candidate membership does not prove SEO or conversion performance.
 
 The shared library does not change this Skill's original scope,
 evidence rules, required deliverables, review or publishing gates.
+
+## Objective-driven benchmark intelligence
+
+For benchmark-dependent work, follow
+[objective-driven routing](references/shared-benchmarks/objective-driven-routing.md).
+
+Select references separately for each research objective.
+
+Preserve original specialist roles for domain research.
+
+Allow relevant cross-industry and cross-business-model research
+for naming, editorial structure, layout and transferable methods.
+
+Discover relevant sources beyond the shared registry.
+
+Apply [method transfer validation](references/shared-benchmarks/method-transfer-validation.md)
+before adopting material benchmark methods.
+
+Include the [benchmark selection report](references/shared-benchmarks/benchmark-selection-report.md)
+inside the existing analysis or review deliverable.
+
+Disclose unavailable research without inventing evidence.
+
+Preserve all original scope boundaries, technical requirements,
+specialist references, deliverables and quality gates.

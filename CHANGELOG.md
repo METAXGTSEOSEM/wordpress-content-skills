@@ -2,6 +2,20 @@
 
 ## Unreleased
 
+- Upgrade Article Skill to v1.5.0.
+- Upgrade Cluster Architecture Skill to v0.3.0.
+- Upgrade Product Page Skill to v0.5.0.
+- Preserve Product Workflow V3.2 and existing quality gates.
+
+- Upgrade Global Benchmark Library to v1.1.0.
+- Add objective-driven domain and transferable-method research.
+- Enable cross-industry, cross-model and open discovery.
+- Add reference priority and evidence-aware method transfer.
+- Add project continuity, observation reuse and source reporting.
+- Add 24 unexecuted host behavior scenarios.
+- Preserve the registry and all original specialist rules.
+
+
 - Introduce Global Benchmark Library v1.0.0.
 - Register 91 distinct candidate URLs across four reference groups.
 - Add business-model routing and 32 research dimensions.

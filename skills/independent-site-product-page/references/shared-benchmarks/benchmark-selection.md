@@ -32,3 +32,13 @@ Exclude the active target site from independent competitor evidence.
 Record selected URLs, inspected page URLs, reasons for selection,
 observed implementation, applicable dimensions and limitations.
 Never report a candidate as inspected without actual inspection.
+
+## Objective-specific precedence
+
+The selection factors above are not a fixed universal ranking.
+
+For naming, editorial structure, layout and transferable methods,
+objective relevance may outweigh industry membership.
+
+Apply [adaptive weighting](adaptive-weighting.md) and
+[objective-driven routing](objective-driven-routing.md).

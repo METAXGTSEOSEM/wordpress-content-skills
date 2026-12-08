@@ -1,6 +1,6 @@
 # Global Benchmark Library
 
-Version: 1.0.0
+Version: 1.1.0
 
 **[Browse all benchmark websites](BENCHMARK-WEBSITES.md)** | [CSV registry](benchmark-registry.csv)
 
@@ -29,3 +29,26 @@ Use the observation template only in an authorized private workspace.
 
 The bundled Skill copies are distribution snapshots. Maintain the
 canonical library and synchronize its copies before distributing Skills.
+
+## Objective-driven benchmark intelligence
+
+Start benchmark-dependent work with
+[objective-driven routing](objective-driven-routing.md).
+
+Use domain research for professional accuracy and method research
+for transferable naming, editorial, layout and experience patterns.
+
+The registry is an initial resource pool, not a closed whitelist.
+
+- [Benchmark priority](benchmark-priority.md)
+- [Industry taxonomy](industry-taxonomy.md)
+- [Cross-industry research](cross-industry-research.md)
+- [Open discovery](open-discovery.md)
+- [Adaptive weighting](adaptive-weighting.md)
+- [Method transfer validation](method-transfer-validation.md)
+- [Conflict resolution](conflict-resolution.md)
+- [Project benchmark profile](project-benchmark-profile.md)
+- [Benchmark cache](benchmark-cache.md)
+- [Benchmark selection report](benchmark-selection-report.md)
+
+Preserve all original specialist references and Skill requirements.
