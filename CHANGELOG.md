@@ -2,6 +2,26 @@
 
 ## Unreleased
 
+### Cluster Architecture v0.4.0
+
+- Add website and business entity intelligence before architecture planning.
+- Distinguish business taxonomy, navigation, URL hierarchy, content relationships and conversion paths.
+- Integrate actual objective-driven benchmark architecture research.
+- Support suitable cross-industry architecture methods and open discovery.
+- Build adaptive clusters from reader needs, business relationships and evidence.
+- Reject mechanically repeated keyword groups and topic-cluster templates.
+- Identify product, category, application, educational, evidence, conversion and internal-link gaps.
+- Evaluate existing-page improvement before proposing new URLs.
+- Strengthen search intent analysis and keyword ownership.
+- Distinguish shared terminology, potential overlap and confirmed harmful competition.
+- Correct orphan-page diagnostics and distinguish contextual-link gaps.
+- Improve commercial prioritization and dependency reasoning.
+- Strengthen market, language and business-model adaptation.
+- Add supported Article Skill and industrial Product Skill handoffs.
+- Preserve existing CSV fields, controlled values and factual evidence requirements.
+- Preserve other Skills and shared benchmark resources.
+- Actual host behavior, architecture quality and cross-Skill execution remain unverified.
+
 ### Article Skill v1.6.0
 
 - Integrate actual editorial benchmark research into the primary article workflow.

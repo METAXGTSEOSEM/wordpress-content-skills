@@ -57,7 +57,7 @@ Case studies and UI/UX improvements remain planned as separate modules.
 **Global Benchmark Library:** [Browse all benchmark websites](shared/benchmarks/BENCHMARK-WEBSITES.md) | [CSV registry](shared/benchmarks/benchmark-registry.csv)
 
 
-The `cluster-architecture` module is available on `main` as a `0.3.2` preview.
+The `cluster-architecture` module is available on `main` as a `0.4.0` preview.
 The `independent-site-product-page` module is available on `main` as a `0.6.0` preview, based on Product Page Workflow V3.3.
 The latest tagged release is still `v1.5.0`.
 
@@ -227,7 +227,7 @@ or explore the
 
 **Skill:** `cluster-architecture`
 
-**Version:** `0.3.2 preview`
+**Version:** `0.4.0 preview`
 
 **Use when:** Planning site architecture, topic clusters, content priorities
 or internal links before producing individual pages.
@@ -408,7 +408,7 @@ underlying files.
 | Workflow | Status | Installable Skill | Scope |
 | :--- | :--- | :--- | :--- |
 | **Articles** | **Available · v1.6.0** | [`independent-site-article`](skills/independent-site-article/SKILL.md) | Type-aware articles with audience calibration, cluster and keyword planning, cannibalization checks, SEO / GEO delivery, image planning, evidence checks, language editing, and final review. |
-| **Cluster architecture** | **Available · v0.3.2 preview** | [`cluster-architecture`](skills/cluster-architecture/SKILL.md) | Site inventory, topic clusters, pillar roles, cannibalization, content gaps, priorities and internal-link plans. |
+| **Cluster architecture** | **Available · v0.4.0 preview** | [`cluster-architecture`](skills/cluster-architecture/SKILL.md) | Site inventory, topic clusters, pillar roles, cannibalization, content gaps, priorities and internal-link plans. |
 | **Product pages** | **Available · v0.6.0 preview** | [`independent-site-product-page`](skills/independent-site-product-page/SKILL.md) | Industrial product research, evidence-driven naming, benchmark application, editorial originality, product-specific information gain, SEO and AI search, keyword ownership, CRO, image SEO and independent review. |
 | **Case studies** | Planned | Not released | Customer permission, project evidence, measured outcomes, narrative, and attribution review. |
 | **UI/UX improvements** | Planned | Not released | Existing-site audit, page structure, design handoff, responsive behavior, and implementation QA. |
