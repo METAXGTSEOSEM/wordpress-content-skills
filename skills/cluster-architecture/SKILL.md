@@ -7,7 +7,7 @@ description: >
   to independent-site-article.
 license: MIT
 metadata:
-  version: "0.3.1"
+  version: "0.3.2"
   policy_baseline_checked_on: "2026-11-21"
 ---
 

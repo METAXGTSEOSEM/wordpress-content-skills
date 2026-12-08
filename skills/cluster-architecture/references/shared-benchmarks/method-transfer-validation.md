@@ -30,3 +30,12 @@ Record method, application, adaptation, decision and limitations.
 
 Use [method transfer record](method-transfer-record.csv)
 only in an authorized private workspace.
+
+## Structured research records
+
+Follow the [research record schema](research-record-schema.md).
+
+ADOPT and ADAPT decisions require a traceable inspected
+observation. Preserve original inspection metadata.
+
+A suitable method does not establish target-project facts.

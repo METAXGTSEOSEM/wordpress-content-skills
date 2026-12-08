@@ -57,13 +57,13 @@ Case studies and UI/UX improvements remain planned as separate modules.
 **Global Benchmark Library:** [Browse all benchmark websites](shared/benchmarks/BENCHMARK-WEBSITES.md) | [CSV registry](shared/benchmarks/benchmark-registry.csv)
 
 
-The `cluster-architecture` module is available on `main` as a `0.3.1` preview.
-The `independent-site-product-page` module is available on `main` as a `0.5.1` preview, based on Product Page Workflow V3.2.
+The `cluster-architecture` module is available on `main` as a `0.3.2` preview.
+The `independent-site-product-page` module is available on `main` as a `0.5.2` preview, based on Product Page Workflow V3.2.
 The latest tagged release is still `v1.5.0`.
 
 **Repository:** [METAXGTSEOSEM/wordpress-content-skills](https://github.com/METAXGTSEOSEM/wordpress-content-skills).
 The article Skill keeps its existing ID, `independent-site-article`, and is now
-version `1.5.1`.
+version `1.5.2`.
 
 The workflow produces a manuscript, cluster and keyword plans, an SEO/GEO
 delivery sheet, an image plan and WordPress publishing fields. It runs in a
@@ -174,7 +174,7 @@ invocation. On other compatible hosts, use the Skill name directly.
 
 **Skill:** `independent-site-article`
 
-**Version:** `1.5.1`
+**Version:** `1.5.2`
 
 **Use when:** Creating a new article or optimizing an existing WordPress article.
 
@@ -227,7 +227,7 @@ or explore the
 
 **Skill:** `cluster-architecture`
 
-**Version:** `0.3.1 preview`
+**Version:** `0.3.2 preview`
 
 **Use when:** Planning site architecture, topic clusters, content priorities
 or internal links before producing individual pages.
@@ -281,7 +281,7 @@ or explore the
 
 **Skill:** `independent-site-product-page`
 
-**Version:** `0.5.1 preview`
+**Version:** `0.5.2 preview`
 
 **Workflow:** `V3.2 Universal`
 
@@ -407,9 +407,9 @@ underlying files.
 
 | Workflow | Status | Installable Skill | Scope |
 | :--- | :--- | :--- | :--- |
-| **Articles** | **Available · v1.5.1** | [`independent-site-article`](skills/independent-site-article/SKILL.md) | Type-aware articles with audience calibration, cluster and keyword planning, cannibalization checks, SEO / GEO delivery, image planning, evidence checks, language editing, and final review. |
-| **Cluster architecture** | **Available · v0.3.1 preview** | [`cluster-architecture`](skills/cluster-architecture/SKILL.md) | Site inventory, topic clusters, pillar roles, cannibalization, content gaps, priorities and internal-link plans. |
-| **Product pages** | **Available · v0.5.1 preview** | [`independent-site-product-page`](skills/independent-site-product-page/SKILL.md) | Universal industrial product workflows, page classification, technical evidence, official SEO and AI policies, keyword ownership, internal links, CRO, image SEO, language and independent review. |
+| **Articles** | **Available · v1.5.2** | [`independent-site-article`](skills/independent-site-article/SKILL.md) | Type-aware articles with audience calibration, cluster and keyword planning, cannibalization checks, SEO / GEO delivery, image planning, evidence checks, language editing, and final review. |
+| **Cluster architecture** | **Available · v0.3.2 preview** | [`cluster-architecture`](skills/cluster-architecture/SKILL.md) | Site inventory, topic clusters, pillar roles, cannibalization, content gaps, priorities and internal-link plans. |
+| **Product pages** | **Available · v0.5.2 preview** | [`independent-site-product-page`](skills/independent-site-product-page/SKILL.md) | Universal industrial product workflows, page classification, technical evidence, official SEO and AI policies, keyword ownership, internal links, CRO, image SEO, language and independent review. |
 | **Case studies** | Planned | Not released | Customer permission, project evidence, measured outcomes, narrative, and attribution review. |
 | **UI/UX improvements** | Planned | Not released | Existing-site audit, page structure, design handoff, responsive behavior, and implementation QA. |
 
@@ -604,7 +604,7 @@ sources and [LICENSE](LICENSE) for the license covering this repository.
 ## Global Benchmark Library
 
 
-**Benchmark Intelligence v1.1.1**
+**Benchmark Intelligence v1.2.0**
 
 [Objective-driven research](shared/benchmarks/objective-driven-routing.md)
 supports domain research, cross-industry methods, open discovery

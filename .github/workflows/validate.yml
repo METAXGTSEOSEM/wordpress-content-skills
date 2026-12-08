@@ -28,6 +28,20 @@ jobs:
         run: python scripts/validate.py
       - name: Validate benchmark registry and snapshots
         run: python scripts/sync_benchmarks.py --check
+      - name: Validate public research templates
+        run: python scripts/validate_research_records.py --templates
+      - name: Run benchmark regression tests
+        run: |
+          python -B -m unittest discover \
+            -s scripts/tests \
+            -p 'test_*.py' -v
+      - name: Run optimized benchmark validation
+        run: |
+          python -O scripts/sync_benchmarks.py --check
+          python -O scripts/validate_research_records.py --templates
+          python -O -B -m unittest discover \
+            -s scripts/tests \
+            -p 'test_*.py'
       - name: Run product regression tests
         run: |
           python -m unittest discover \

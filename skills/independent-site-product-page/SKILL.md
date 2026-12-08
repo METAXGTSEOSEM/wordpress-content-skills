@@ -3,7 +3,7 @@ name: independent-site-product-page
 description: Create and optimize evidence-based industrial product pages with WordPress, Rank Math, SEO, AI search, buyer-focused content, keyword ownership, and image SEO. Use for new pages or existing product page audits and revisions.
 license: MIT
 metadata:
-  version: "0.5.1"
+  version: "0.5.2"
   workflow_version: "3.2"
   policy_baseline_checked_on: "2026-12-07"
 ---
