@@ -15,3 +15,23 @@ Classify images as hero, gallery, detail, application, drawing, factory or decor
 Compare titles, opening and sentence patterns, short descriptions, feature topics, parameter facts, applications, FAQ answers and metadata against relevant siblings within the matching project and language. Apply the substitution test to meaningful sections, not just H1. Shared accurate terms/specifications and genuinely common FAQs are allowed. Optional text similarity or exact comparison is a diagnostic, not a threshold for SEO or proof of duplication. Record actual comparison scope; if records/tools are unavailable mark partial. For no distinct independent information propose a variant, family page or consolidation review, never fabricate differences. Check [page classification](page-classification.md), [technical rules](technical-specification-rules.md), [keyword decisions](keyword-decision.md) and [project state](project-state.md).
 
 Use original documented engineering information, verified tests/experience and applicable qualifications as trust signals. No invented engineer, author, awards, testimonials, E-E-A-T score or customer outcomes. Ask what new buyer-relevant information the page adds and whether it warrants a separate URL. If critical facts conflict, omit/block affected claims and retain the evidence conflict for resolution.
+
+## Cross-module information gain
+
+Apply [content information gain](content-information-gain.md)
+to the complete product page.
+
+Compare substantive descriptions, feature topics,
+applications, detail explanations and FAQ answers.
+
+Changing only a product name, capacity or model is not
+sufficient differentiation when the remaining copy is
+interchangeable and adds no buyer value.
+
+Preserve legitimate shared technical facts.
+
+Where verified differentiation is limited, shorten the
+content or evaluate whether a separate page is justified.
+
+Do not manufacture distinct applications, performance
+benefits or specifications.

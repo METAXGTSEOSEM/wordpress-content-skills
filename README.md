@@ -58,7 +58,7 @@ Case studies and UI/UX improvements remain planned as separate modules.
 
 
 The `cluster-architecture` module is available on `main` as a `0.3.2` preview.
-The `independent-site-product-page` module is available on `main` as a `0.5.2` preview, based on Product Page Workflow V3.2.
+The `independent-site-product-page` module is available on `main` as a `0.6.0` preview, based on Product Page Workflow V3.3.
 The latest tagged release is still `v1.5.0`.
 
 **Repository:** [METAXGTSEOSEM/wordpress-content-skills](https://github.com/METAXGTSEOSEM/wordpress-content-skills).
@@ -281,16 +281,16 @@ or explore the
 
 **Skill:** `independent-site-product-page`
 
-**Version:** `0.5.2 preview`
+**Version:** `0.6.0 preview`
 
-**Workflow:** `V3.2 Universal`
+**Workflow:** `V3.3 Universal`
 
 **Use when:** Creating or optimizing industrial product pages using actual
 product images, specifications and engineering evidence.
 
 ```text
 Use $independent-site-product-page to execute
-Product Page Workflow V3.2.
+Product Page Workflow V3.3.
 
 Brand:
 Target website:
@@ -409,7 +409,7 @@ underlying files.
 | :--- | :--- | :--- | :--- |
 | **Articles** | **Available · v1.5.2** | [`independent-site-article`](skills/independent-site-article/SKILL.md) | Type-aware articles with audience calibration, cluster and keyword planning, cannibalization checks, SEO / GEO delivery, image planning, evidence checks, language editing, and final review. |
 | **Cluster architecture** | **Available · v0.3.2 preview** | [`cluster-architecture`](skills/cluster-architecture/SKILL.md) | Site inventory, topic clusters, pillar roles, cannibalization, content gaps, priorities and internal-link plans. |
-| **Product pages** | **Available · v0.5.2 preview** | [`independent-site-product-page`](skills/independent-site-product-page/SKILL.md) | Universal industrial product workflows, page classification, technical evidence, official SEO and AI policies, keyword ownership, internal links, CRO, image SEO, language and independent review. |
+| **Product pages** | **Available · v0.6.0 preview** | [`independent-site-product-page`](skills/independent-site-product-page/SKILL.md) | Industrial product research, evidence-driven naming, benchmark application, editorial originality, product-specific information gain, SEO and AI search, keyword ownership, CRO, image SEO and independent review. |
 | **Case studies** | Planned | Not released | Customer permission, project evidence, measured outcomes, narrative, and attribution review. |
 | **UI/UX improvements** | Planned | Not released | Existing-site audit, page structure, design handoff, responsive behavior, and implementation QA. |
 
@@ -541,7 +541,7 @@ skills/
     agents/openai.yaml
     references/                   Architecture method
     assets/                       Brief, inventory, cluster map, link plan and report templates
-  independent-site-product-page/  Universal product page workflow V3.2
+  independent-site-product-page/  Universal product page workflow V3.3
     SKILL.md
     agents/openai.yaml
     references/                   Product naming, descriptions, FAQ, project setup and review
