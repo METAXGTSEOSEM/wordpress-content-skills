@@ -26,3 +26,13 @@ No universal cache duration guarantees validity.
 Never reuse another project's confidential facts.
 
 Keep actual records in an authorized private workspace.
+
+## Structured research records
+
+Apply the [research record schema](research-record-schema.md).
+
+Retain observation_id, project_id, original inspection date,
+inspection method and evidence reference.
+
+Record cache reuse through a separate transfer decision.
+Never change the original observation date to the reuse date.

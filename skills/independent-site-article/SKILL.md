@@ -9,7 +9,7 @@ description: >
   separate workflows.
 license: MIT
 metadata:
-  version: "1.5.1"
+  version: "1.5.2"
   policy_baseline_checked_on: "2026-11-17"
 ---
 

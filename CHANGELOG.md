@@ -2,6 +2,22 @@
 
 ## Unreleased
 
+- Upgrade Benchmark Intelligence to v1.2.0.
+- Introduce research record schema v1.0.0.
+- Add structured observation and method transfer identifiers.
+- Validate project isolation, evidence links and cache metadata.
+- Protect public research templates against populated records.
+- Harden benchmark synchronization with explicit runtime checks.
+- Reject unsafe symbolic links and unknown snapshot entries.
+- Preserve unchanged snapshot files during synchronization.
+- Add 16 synchronization and 32 research record regression tests.
+- Integrate benchmark regression tests into repository CI.
+- Retain 23 existing product regression tests.
+- Upgrade Article to v1.5.2, Cluster to v0.3.2 and Product to v0.5.2.
+- Preserve the 91 benchmark URLs and original specialist roles.
+- Preserve Product Workflow V3.2 and repository release v1.5.0.
+- Keep actual host behavior testing pending.
+
 - Upgrade Benchmark Intelligence to v1.1.1.
 - Establish one canonical objective-driven benchmark routing entry.
 - Remove ambiguous universal industry-first reference ordering.

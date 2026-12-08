@@ -1,6 +1,6 @@
 # Global Benchmark Library
 
-Version: 1.1.1
+Version: 1.2.0
 
 **[Browse all benchmark websites](BENCHMARK-WEBSITES.md)** | [CSV registry](benchmark-registry.csv)
 
@@ -58,3 +58,30 @@ The registry is an initial resource pool, not a closed whitelist.
 - [Benchmark selection report](benchmark-selection-report.md)
 
 Preserve all original specialist references and Skill requirements.
+
+## Structured research records
+
+Use the [research record schema](research-record-schema.md)
+for observations, transfer decisions and cached evidence.
+
+The public CSV files are empty distribution templates.
+
+- [Observation template](benchmark-observations.csv)
+- [Method transfer template](method-transfer-record.csv)
+
+Actual research records belong in authorized private storage.
+
+## Research record validation
+
+Use the research record schema for structured private research.
+
+The repository provides an offline Python validator for public
+templates and authorized private observation and transfer files.
+
+Public templates must remain header-only.
+
+Structural validation does not establish evidence authenticity
+or prove that a host performed an actual website inspection.
+
+Host behavior tests remain unexecuted until actual host runs
+have been independently reviewed.
