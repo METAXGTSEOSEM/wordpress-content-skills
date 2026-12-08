@@ -14,6 +14,9 @@ Keyword choice and alternatives / source provenance / ownership conflicts / risk
 Original vs proposed SEO fields / existing URL and image URL protection:
 Verified internal links or pending targets:
 SEO / GEO / AEO / CRO findings and buyer route:
+Required reference list / inspection evidence / completion decision:
+Observed method applications / supported rejection reasons:
+Unmet reference requirements / approved exceptions:
 Sibling differentiation / substitution test / actual information gain:
 Image count and complete per-image mapping:
 Original filename or unknown / recommended filename:

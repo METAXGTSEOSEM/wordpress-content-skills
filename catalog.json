@@ -9,7 +9,7 @@
       "id": "independent-site-article",
       "title": "Articles",
       "status": "available",
-      "version": "1.6.1",
+      "version": "1.6.2",
       "path": "skills/independent-site-article",
       "scope": "Blog articles, buying guides, educational content, and existing-article review."
     },
@@ -17,7 +17,7 @@
       "id": "cluster-architecture",
       "title": "Cluster architecture",
       "status": "available",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "path": "skills/cluster-architecture",
       "scope": "Business-aware site architecture, benchmark research, adaptive topic clusters, intent ownership, cannibalization, content gaps, commercial priorities, internal links and article or industrial product workflow handoffs."
     },
@@ -25,7 +25,7 @@
       "id": "independent-site-product-page",
       "title": "Product pages",
       "status": "available",
-      "version": "0.6.1",
+      "version": "0.6.2",
       "path": "skills/independent-site-product-page",
       "scope": "Evidence-based industrial product pages, official search and AI policies, keyword ownership, technical specifications, buyer conversion, internal links, image SEO and language review."
     },

@@ -9,7 +9,7 @@ description: >
   separate workflows.
 license: MIT
 metadata:
-  version: "1.6.1"
+  version: "1.6.2"
   policy_baseline_checked_on: "2026-11-17"
 ---
 
@@ -109,6 +109,22 @@ original contribution and remaining limitations.
 
 Do not fabricate research, demand or historical comparisons.
 
+Distinguish explicitly required user references from
+optional candidates and additional discovered sources.
+
+Attempt relevant actual page inspection for each
+explicitly required reference before finalizing
+the article outline.
+
+Use relevant references from the supplied benchmark
+library for substantive editorial research when available.
+
+Apply the required reference acceptance rules in
+[research intelligence](references/research-intelligence.md).
+
+Do not report full editorial PASS while an explicitly
+required reference assignment remains unmet.
+
 ## 3. Assign work and preserve evidence
 
 Read the relevant section of [roles](references/roles.md) and give each delegate
@@ -179,9 +195,22 @@ Skill:
 | --- | --- | --- |
 | English, the default | `humanizer` | https://github.com/blader/humanizer |
 | Chinese, explicitly requested | `humanizer-zh` | https://github.com/op7418/Humanizer-zh |
+| Other requested languages | Appropriate competent language-specific editing | Actual authorized method; record its identity and scope |
 
 Record the actual Skill path, version or available hash, and whether the pass
-covered the full manuscript. A missing editor blocks this stage. Do not label an
+covered the full manuscript. For English and Chinese, a missing required editor
+blocks this stage unless an explicit substitute exception
+is approved.
+
+For other languages, perform an appropriate competent
+language-specific editing pass using a suitable available
+method.
+
+Do not require an English or Chinese editor to process
+an unrelated language.
+
+If no suitable language review is available, retain
+the actual limitation and do not grant full editorial PASS. Do not label an
 ordinary rewrite as a completed Humanizer pass. If the user explicitly accepts a
 substitute, record that exception.
 

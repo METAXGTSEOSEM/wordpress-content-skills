@@ -42,7 +42,11 @@ Before the outline:
 3. If no list exists, offer DataForSEO or another authorized source. AI-generated candidates must be labeled unverified; never invent volume, difficulty or rankings.
 4. Assign one primary intent and one focus keyword to the URL.
 5. Check existing titles, H1s, URLs, meta descriptions and intents for cannibalization.
-6. Record the action: merge, differentiate, canonical, link, noindex, retire, or keep with evidence.
+6. Record the least destructive supported action under
+   cluster-and-keywords.md. Distinguish shared vocabulary,
+   potential overlap and confirmed harmful competition.
+   Treat canonicalization, noindex, retirement, merges
+   and URL migration as separately justified proposals.
 7. Inspect relevant recent articles and available authorized
    style records. Record planned differences and a supported
    distinctive contribution where available. Do not invent
@@ -131,7 +135,21 @@ language editing. Use
 A language editor must preserve useful original information,
 factual evidence and source attribution.
 
-Read and execute `humanizer` for English. Use `humanizer-zh` only for explicitly requested Chinese output. The project links are in the Skill entry.
+Read and execute `humanizer` for English.
+Use `humanizer-zh` for explicitly requested Chinese output.
+The project links are in the Skill entry.
+
+For other requested languages, use an appropriate
+competent language-specific editing method.
+
+Record the actual method, available identity, version
+where applicable, language suitability and coverage.
+
+Never label an unrelated language review as an
+executed Humanizer pass.
+
+If no suitable editing method is available, report
+the limitation and retain pending full editorial approval.
 
 If the required editor is missing, report it. Do not call an ordinary rewrite a completed Humanizer pass.
 
@@ -151,6 +169,11 @@ Verify:
   without a fixed decision-led formula.
 - Actual benchmark methods and their article applications
   are recorded.
+- Every explicitly required user reference has actual
+  inspection evidence, permitted verified reuse or
+  a recorded user-approved exception.
+- Unmet reference requirements prevent full editorial
+  approval under research-intelligence.md.
 - Material factual claims have appropriate citations and
   the public source summary is accurate.
 - Original contribution is supported by evidence and
@@ -261,3 +284,36 @@ unless separately authorized.
 
 Do not imply that a planned image has already
 been created, inspected or uploaded.
+
+### Image plan record compatibility
+
+Use the current image-plan.csv template with
+original_filename and recommended_filename fields.
+
+Preserve all earlier image-plan fields and their order.
+
+For legacy private records without filename fields,
+retain their existing content and treat missing filename
+information as unknown or pending.
+
+Do not silently overwrite or migrate private records.
+
+Propose an authorized record update where appropriate.
+
+For newly created image plans, include a recommended
+filename for every supplied or planned image.
+
+Use a filename stem and an explicit extension limitation
+when the actual file format is not known.
+
+The final review must compare the user-facing image plan
+against the actual supplied or planned image inventory.
+
+A missing recommended filename or applicable ALT entry
+requires REWORK for the affected image deliverable.
+
+An intentionally empty ALT requires a documented
+decorative or redundant-image rationale.
+
+A planned image must not be described as already
+inspected, created or uploaded.

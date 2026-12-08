@@ -55,3 +55,39 @@ original date, evidence context and target project.
 Domain-specific observations require compatible equipment
 and technical scope. General editorial methods may transfer
 across product types after contextual validation.
+
+## Specialist reference access fallback
+
+Preserve the original specialist reference identities
+and registered URLs.
+
+If https://gradinmach.com/ cannot be accessed, try
+https://www.gradinmach.com/ as a possible alternate
+destination.
+
+Verify that the alternate destination represents the same
+reference identity before treating its content as evidence.
+
+Record the actual final URL, access method, inspection
+date and observed page content.
+
+Do not assume that www and non-www hosts are equivalent
+without verification.
+
+Apply the same evidence-aware approach to redirects,
+alternate hosts and migrated reference pages.
+
+A successful homepage response does not establish that
+the required product or application page was inspected.
+
+An HTTP success response alone does not prove useful
+content access.
+
+Distinguish actual page content from challenge pages,
+login requirements, soft errors and unrelated redirects.
+
+Do not bypass access controls or treat an unavailable
+source as inspected.
+
+Keep the original registry and specialist reference
+roles unchanged.

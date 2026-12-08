@@ -30,14 +30,41 @@ Potential cannibalization exists when two or more pages target the same:
 - reader decision;
 - page role and CTA.
 
-Choose one action and record it:
+Distinguish possible intent overlap from confirmed
+harmful competition.
 
-- merge the pages;
-- differentiate the intent or page role;
-- make one page the canonical target;
-- link the weaker page to the stronger page;
-- noindex or retire a thin page;
-- keep both only with evidence that the intents are genuinely different.
+Shared terminology, related keywords or overlapping
+impressions alone do not establish adverse competition.
+
+Use actual page purpose, independent reader value,
+market, language and available query-to-URL evidence.
+
+Confirmed harmful competition requires evidence of
+material adverse impact and a plausible mechanism.
+
+Select the least destructive supported action:
+
+- keep useful differentiated pages;
+- clarify the primary intent or page role;
+- improve relevant internal links;
+- evaluate consolidation when pages lack independent value;
+- evaluate canonicalization only for supported duplicate
+  or equivalent URLs;
+- evaluate noindex or retirement only when independently
+  justified by the page's purpose and evidence.
+
+Thin content alone does not justify noindex or retirement.
+
+Preserve useful existing URLs by default.
+
+Do not confuse a preferred keyword owner with an HTML
+canonical target.
+
+Canonicalization is not a general remedy for shared
+keywords or distinct search intents.
+
+Record the affected URLs, evidence scope, owner,
+market, language, proposed action and limitations.
 
 Do not solve cannibalization by adding more keywords to both pages.
 

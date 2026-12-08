@@ -10,6 +10,10 @@ Confirmed facts, rating basis, evidence IDs / missing or conflicting evidence:
 Relevant category and sibling URLs / meaningful differentiation:
 Benchmark and primary keyword rationale / candidate alternatives:
 Benchmark research status / actual inspected pages or verified cache:
+Required user references / attempted URLs / actual inspection status:
+Supplied benchmark library coverage / selection reasons / limitations:
+Required reference applications or supported rejection reasons:
+Unmet reference requirements / explicit approved exceptions:
 Material method-to-module applications / adaptation rationale:
 Naming decision / evidence-driven editorial direction:
 Relevant sibling comparison scope / product-specific information gain:
