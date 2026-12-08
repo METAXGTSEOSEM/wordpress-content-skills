@@ -2,6 +2,45 @@
 
 ## Unreleased
 
+### Three-Skill reliability maintenance
+
+- Upgrade Product Page Skill to v0.6.2.
+- Upgrade Article Skill to v1.6.2.
+- Upgrade Cluster Architecture to v0.4.1.
+- Require accountability for explicitly required user
+  references across all three workflows.
+- Inspect relevant actual pages or use permitted suitable
+  verified observations before material content decisions.
+- Preserve the supplied benchmark library as an active
+  research resource rather than a decorative reference list.
+- Record actual reference inspection attempts, observed
+  methods, applications, rejections and limitations.
+- Prevent full approval when explicitly required research
+  remains unmet without an approved exception.
+- Preserve useful provisional delivery when evidence permits.
+- Add original and recommended filenames to Article image
+  records while preserving existing field order.
+- Update the synthetic public image-plan example.
+- Preserve legacy private records without automatic migration.
+- Distinguish shared terminology from harmful competition.
+- Restrict Article canonicalization and index-control
+  recommendations to evidence-supported cases.
+- Add suitable language-specific editing for other requested
+  article languages without weakening English and Chinese
+  editor requirements.
+- Remove the migrated Google AI Features documentation
+  reference from the Article policy baseline.
+- Add verified alternate-destination handling for specialist
+  reference access.
+- Distinguish planned Cluster links from verified live links
+  without introducing new controlled CSV statuses.
+- Preserve Product Workflow V3.3, all 91 benchmark URLs,
+  shared benchmark resources, research record schema,
+  existing automation and repository release v1.5.0.
+- Actual host behavior testing remains NOT_RUN.
+- External reference availability is not guaranteed.
+
+
 ### Product Page Skill v0.6.1 and Article Skill v1.6.1
 
 - Require individual recommended SEO filenames alongside

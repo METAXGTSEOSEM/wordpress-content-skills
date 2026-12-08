@@ -244,3 +244,65 @@ explicit conditions, accurate terminology and understandable
 answers without rigid passage or keyword formulas.
 
 No particular structure guarantees ranking or AI citation.
+
+## Required user reference accountability
+
+Distinguish explicitly required current-assignment
+references, optional user suggestions, specialist roles,
+candidate registry entries and newly discovered sources.
+
+For substantive new articles and revisions, inspect
+relevant actual pages from the supplied benchmark
+library when suitable access is available.
+
+Attempt relevant actual page inspection for every
+reference explicitly required by the user before
+finalizing the outline.
+
+Reuse verified observations only when the actual
+evidence, original date, current objective and requested
+inspection scope permit reuse.
+
+Do not silently replace a required source with a
+different source.
+
+When access fails, try verified alternative destinations
+or other permitted relevant pages from the same source.
+
+Record attempted URLs, actual dates, methods, statuses
+and access limitations.
+
+Do not bypass authentication or access restrictions.
+
+For each inspected required reference, document its
+observed method and concrete article application,
+or explain why the observed method is unsuitable.
+
+A required reference does not establish factual authority
+or justify copying a competitor's article.
+
+Keep private editorial references separate from public
+factual citations.
+
+Use suitable primary evidence for material factual claims.
+
+Do not require all 91 candidate websites for every article.
+
+If no suitable supplied-library reference can be
+inspected or reused, explain the actual limitation.
+
+Use REWORK when a required reference is skipped despite
+available permitted access.
+
+Full editorial approval remains BLOCKED when required
+reference research is unavailable and no explicit
+exception has been approved.
+
+A useful provisional manuscript may still be delivered.
+
+An explicit user-approved exception must identify
+the waived requirement without inventing inspection.
+
+The final reviewer must verify the actual reference
+requirements and completion evidence, not merely the
+presence of a source list.

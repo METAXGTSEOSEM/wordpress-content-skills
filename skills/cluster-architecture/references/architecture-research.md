@@ -121,3 +121,54 @@ and limitations in the existing architecture report.
 
 Do not claim that benchmark research proves ranking,
 conversion improvement or complete architecture quality.
+
+## Required user reference accountability
+
+Distinguish explicitly required user references,
+optional suggestions, relevant specialist sources,
+candidate registry entries and open discovery.
+
+For substantive architecture planning, inspect
+relevant actual pages from the supplied benchmark
+library when suitable access is available.
+
+Attempt relevant page inspection for each explicitly
+required user reference before finalizing material
+architecture decisions.
+
+Use verified observations only when their original date,
+actual scope and the requested research method permit.
+
+Do not silently replace required sources with unrelated
+websites.
+
+When access fails, try verified alternative destinations
+or permitted relevant pages from the same source.
+
+Record actual attempted or inspected URLs, dates,
+methods, statuses and limitations.
+
+Do not bypass access controls.
+
+For each inspected required reference, identify an
+observed architecture method and its intended application,
+or an evidence-based reason for rejecting the method.
+
+Do not copy complete competitor architectures.
+
+Do not require all 91 candidate websites for each plan.
+
+If no suitable supplied-library reference is accessible,
+report the actual limitation and any alternative evidence.
+
+Use REWORK when a required reference was skipped despite
+available permitted access.
+
+Use BLOCKED for full approval when required reference
+evidence remains unavailable without an approved exception.
+
+A clearly labeled provisional architecture may still
+be delivered when supported by the available evidence.
+
+Record any explicit user-approved reference exception
+without claiming that the source was inspected.

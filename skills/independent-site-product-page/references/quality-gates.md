@@ -86,3 +86,33 @@ necessary technical language or genuinely shared facts.
 
 Record material information gain and unresolved limitations
 within the existing final review.
+
+## Required reference acceptance
+
+Verify the explicitly required reference list against
+the actual inspection and research application records.
+
+A required reference must have an actual relevant
+inspection, a permitted suitable verified observation,
+or an explicit user-approved exception.
+
+For an inspected reference, verify a concrete supported
+application or an evidence-based reason for rejection.
+
+Use REWORK when a required reference was skipped despite
+available permitted access.
+
+Use BLOCKED for full approval when required reference
+evidence cannot be obtained and no exception was approved.
+
+Safe provisional content may still be delivered with
+its actual limitations.
+
+Do not convert inaccessible, uninspected or candidate
+sources into completed research.
+
+Do not grant full editorial PASS by narrowing the
+reported scope to hide an unmet user requirement.
+
+Preserve independent review, factual evidence and
+original publication gates.

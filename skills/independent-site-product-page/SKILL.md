@@ -3,7 +3,7 @@ name: independent-site-product-page
 description: Create and optimize evidence-based industrial product pages with WordPress, Rank Math, SEO, AI search, buyer-focused content, keyword ownership, and image SEO. Use for new pages or existing product page audits and revisions.
 license: MIT
 metadata:
-  version: "0.6.1"
+  version: "0.6.2"
   workflow_version: "3.3"
   policy_baseline_checked_on: "2026-12-07"
 ---
@@ -35,6 +35,22 @@ Record research status, actual sources and intended applications.
 Use cross-industry and open discovery when materially useful.
 If research is unnecessary or unavailable, disclose the reason.
 Never fabricate inspection or competitor-derived product facts.
+
+For substantive product tasks, distinguish explicitly
+required user references from optional benchmark candidates.
+
+Attempt relevant actual page inspection for each reference
+the user explicitly requires for the current assignment.
+
+Use the existing specialist roles and supplied benchmark
+library to select relevant methods.
+
+Do not silently replace a required user reference with
+another website.
+
+Follow the reference completion and acceptance rules in
+[benchmark research execution](references/benchmark-research-execution.md)
+and [quality gates](references/quality-gates.md).
 
 ## 3. Audit site, policies and buyer terminology
 

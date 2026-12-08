@@ -7,7 +7,7 @@ description: >
   assignments to the appropriate article or industrial product workflow.
 license: MIT
 metadata:
-  version: "0.4.0"
+  version: "0.4.1"
   policy_baseline_checked_on: "2026-11-21"
 ---
 
@@ -100,6 +100,19 @@ Record observed methods and their proposed applications.
 
 Do not copy competitor architectures or claim that
 benchmark inspection proves search or conversion performance.
+
+Attempt relevant actual page inspection for each
+reference explicitly required by the user.
+
+For substantive architecture work, use suitable
+references from the supplied benchmark library
+when actual access or verified observations permit.
+
+Do not silently replace required references or
+report uninspected candidates as completed research.
+
+Apply the required reference acceptance rules in
+[architecture research](references/architecture-research.md).
 
 ## 3. Group pages into clusters
 
@@ -245,8 +258,29 @@ Use [link-plan.csv](assets/link-plan.csv) to record:
 - case studies to relevant application and product pages;
 - product pages to the education pages readers need.
 
-Use descriptive anchors and verify that the destination exists and is not a
-draft. Do not create links just to increase link counts.
+Use descriptive anchors and verify actual existing
+destinations before recording links as live.
+
+For planned or draft pages, record proposed link
+relationships without claiming live implementation.
+
+Use the existing controlled link_status and
+target_status values from the architecture method.
+
+A planned link may have link_status proposed and
+target_status proposed or draft, as appropriate.
+
+Pending is a reporting description, not a new
+controlled CSV status.
+
+When actual destination verification is unavailable,
+retain the appropriate unknown status and explain
+the evidence limitation.
+
+Do not treat missing, broken, redirected or unverified
+targets as verified direct live links.
+
+Do not create links just to increase link counts.
 
 Distinguish actual orphan findings from missing contextual
 links, weak cluster connectivity and excessive link depth.
@@ -275,6 +309,11 @@ Review gate:
   are supported or explicitly marked unknown.
 - Material benchmark research and method applications
   are recorded with their actual limitations.
+- Every explicitly required user reference has actual
+  inspection evidence, permitted verified reuse or
+  a recorded user-approved exception.
+- Unmet required reference research prevents full
+  architecture approval.
 - Proposed clusters reflect reader needs and business
   relationships rather than mechanical keyword grouping.
 - Content gaps have appropriate actions and a reason
@@ -299,11 +338,23 @@ Review gate:
 
 Decision:
 
-- `PASS`: the architecture plan is complete for the supplied scope and evidence.
-- `REWORK`: the plan is fixable but a role, intent, duplicate, priority reason or
-  link decision is missing.
+- `PASS`: the architecture plan is complete for the
+  requested scope and applicable evidence requirements,
+  including required reference accountability.
+- `REWORK`: the plan is fixable but a role, intent,
+  duplicate, priority reason or link decision is missing,
+  or a required reference was skipped despite available
+  permitted access.
 - `BLOCKED`: essential evidence or authorization needed
-  for the requested decision is missing.
+  for the requested decision is missing, including
+  unavailable required reference research without an
+  explicit user-approved exception.
+
+A useful provisional architecture may still be delivered
+with its actual limitations.
+
+Do not narrow the reported scope merely to hide an unmet
+user requirement.
 
 Missing optional keyword metrics do not automatically
 block an evidence-based provisional architecture.

@@ -122,3 +122,70 @@ conversion performance or evidence authenticity by itself.
 
 Include a compact application mapping in the existing
 analysis or review block, not in public product copy.
+
+## Required user references and research accountability
+
+Distinguish:
+
+- Explicitly required references for the current assignment.
+- Optional references suggested by the user.
+- The existing specialist benchmark library.
+- The wider candidate registry.
+- Additional discovered sources.
+
+For a substantive new product or revision, inspect
+relevant actual pages from the supplied benchmark library
+when suitable access is available.
+
+For each explicitly required reference, attempt inspection
+of relevant actual pages before finalizing product naming,
+keywords or editorial structure.
+
+A verified cached observation may satisfy the requirement
+only when its scope, freshness and the user's requested
+inspection method permit reuse.
+
+When direct access fails, try a verified alternative
+destination, relevant accessible page or permitted method.
+
+Do not bypass access controls.
+
+Do not silently substitute a different website for a
+required reference.
+
+Record each required reference, actual attempted or
+inspected URL, date, method, status and limitation.
+
+For inspected references, record the observed method
+and its concrete application or reason for rejection.
+
+A required reference does not require copying its content
+or adopting an unsuitable method.
+
+Do not require all eight specialist sites or all 91
+candidate websites for every product.
+
+Select the relevant specialist references according
+to the actual product and research objectives.
+
+If no suitable reference from the supplied library
+can be inspected or reused, explain the reason and
+identify any additional sources actually inspected.
+
+A domain list, search snippet or general familiarity
+does not establish actual page inspection.
+
+Missing required reference research must remain visible
+in the audit and final review.
+
+Continue with clearly labeled provisional content when
+supported by sufficient product evidence.
+
+Do not mark an unmet required reference assignment
+as completed or grant full editorial PASS.
+
+An explicit user decision to waive a particular
+reference requirement must be recorded.
+
+A waiver never establishes inspection or permits
+unsupported product claims.

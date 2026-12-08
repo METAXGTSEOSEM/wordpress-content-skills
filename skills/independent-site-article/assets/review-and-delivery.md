@@ -23,6 +23,10 @@ A total score cannot offset them.
 
 - Search intent evidence and measurement limits:
 - Benchmark research status and actual inspected pages:
+- Required user references and actual inspection attempts:
+- Supplied benchmark library coverage and selection reasons:
+- Required reference application or supported rejection:
+- Unmet reference requirements and approved exceptions:
 - Material method-to-article applications:
 - Authoritative source verification:
 - Contextual citations and public source summary:
@@ -60,7 +64,9 @@ A total score cannot offset them.
 ## Language editing
 
 - Output language:
-- Required editor: humanizer / humanizer-zh
+- Required editor or suitable language-specific method:
+  humanizer / humanizer-zh / other applicable language review
+- Language suitability and actual execution status:
 - Project, actual path, version or hash:
 - Coverage: full / partial / not executed
 - Before and after versions:

@@ -10,8 +10,7 @@ These sources explain policy and access. They are not evidence for an article's 
 - [Helpful, reliable, people-first content](https://developers.google.com/search/docs/fundamentals/creating-helpful-content): reader value, original help, and credible authorship.
 - [Generative AI content](https://developers.google.com/search/docs/fundamentals/using-gen-ai-content): verify accuracy and context before publication.
 - [Spam policies](https://developers.google.com/search/docs/essentials/spam-policies): avoid keyword stuffing and low-value scaled production.
-- [AI features and websites](https://developers.google.com/search/docs/appearance/ai-features): search eligibility and snippet access without a selection guarantee.
-- [AI optimization guide](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide): check current guidance before recommending special files, passage lengths, or AI-specific markup.
+- [AI optimization guide](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide): check current guidance on Search AI features, eligibility, snippet access and relevant optimization practices. Do not assume special files, passage lengths or AI-specific markup are required. Eligibility does not guarantee selection or citation.
 - [Search generative AI control](https://support.google.com/webmasters/answer/16908024): verify current documentation, effective account settings, inheritance, and the distinction from training controls. Do not assume a site's actual configuration.
 - [Technical requirements](https://developers.google.com/search/docs/essentials/technical): crawling, successful responses, and indexable content do not guarantee indexing.
 - [Title links](https://developers.google.com/search/docs/appearance/title-link) and [snippets](https://developers.google.com/search/docs/appearance/snippet): accurate wording; writing-length suggestions are not mandatory display limits.
@@ -30,7 +29,18 @@ Platforms and reports change. If current sources conflict, record the difference
 - English: [blader/humanizer](https://github.com/blader/humanizer), [Skill source](https://raw.githubusercontent.com/blader/humanizer/main/SKILL.md).
 - Explicit Chinese output: [op7418/Humanizer-zh](https://github.com/op7418/Humanizer-zh), [Skill source](https://raw.githubusercontent.com/op7418/Humanizer-zh/main/SKILL.md).
 
-Read the installed complete Skill and record its actual version. A link is not proof of installation or execution.
+For other requested languages, use an appropriate
+competent language-specific editing method and record
+its actual identity and suitability.
+
+Read the installed complete Skill when a specific
+editor is required and record its actual version.
+
+A link is not proof of installation or execution.
+
+Do not silently install or execute external code,
+or transfer private content to an external service
+without appropriate authorization.
 
 ## Editorial heuristics
 

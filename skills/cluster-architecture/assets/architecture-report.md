@@ -23,6 +23,10 @@
 ## Benchmark architecture research
 
 - Research objectives and selected reference methods:
+- Required user references and inspection attempts:
+- Supplied benchmark library coverage and selection reasons:
+- Required reference applications or supported rejection reasons:
+- Unmet reference requirements and approved exceptions:
 - Actual inspected pages or verified observations:
 - Inspection status and source dates:
 - Observed architecture relationships:
