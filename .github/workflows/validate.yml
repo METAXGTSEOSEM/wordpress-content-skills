@@ -26,3 +26,10 @@ jobs:
           python-version: "3.13"
       - name: Validate catalog and installable modules
         run: python scripts/validate.py
+      - name: Validate benchmark registry and snapshots
+        run: python scripts/sync_benchmarks.py --check
+      - name: Run product regression tests
+        run: |
+          python -m unittest discover \
+            -s skills/independent-site-product-page/tests \
+            -p 'test_*.py' -v
