@@ -30,3 +30,28 @@ For short descriptions prioritize PFlow, Southworth and Autoquip; for features T
 ## V3.2 project controls
 
 Record explicit buyer role, actual page type, acquisition/conversion route, market/language and unit system before drafting. Read [page classification](page-classification.md) and [private state](project-state.md). The eight fixed sites are industrial editorial references, not authoritative search policies; add relevant observed industry peers only when useful, identify their evidence role and never transfer their product facts. Benchmark cache reuse requires matching product type and checked date. Official guidance lives separately in the [policy registry](../assets/policy-source-registry.csv). Do not require all eight sites on every run. No default brand or target domain.
+
+## Objective-specific reference application
+
+Use [benchmark research execution](benchmark-research-execution.md)
+for substantive product production.
+
+The original eight websites retain their specialist roles.
+
+Module-specific reference priorities are research heuristics,
+not exclusive source lists or mandatory website selections.
+
+For transferable naming, editorial and presentation methods,
+follow the canonical objective-driven research criteria.
+
+A suitable observed method from another industry may take
+precedence over a less suitable specialist method.
+
+Preserve technical domain accuracy and original evidence rules.
+
+Cache applicability must reflect the research objective,
+original date, evidence context and target project.
+
+Domain-specific observations require compatible equipment
+and technical scope. General editorial methods may transfer
+across product types after contextual validation.

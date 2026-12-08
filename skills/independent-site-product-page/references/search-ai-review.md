@@ -7,3 +7,21 @@ Define the product first and connect verified brand, equipment, technology, work
 For existing published URLs check as authorized: HTTP, robots.txt, meta robots, X-Robots-Tag, canonical, sitemap, internal discoverability, readable rendered content, localized equivalents when relevant and existing Product/Organization/BreadcrumbList markup. A proposed URL remains a draft. Preserve existing URL and media paths unless a justified authorized migration is planned; include redirects, canonical, sitemap, internal links and localized mappings. Search access is distinct from model training. Spoofed User-Agent or HTTP 200 does not prove actual crawler access or indexing; use verified logs/platform tools where available. Keep policy verification separate from crawl or performance results.
 
 Use [structured data rules](structured-data-rules.md). No special AI schema or llms.txt requirement for Google generative search. Keep visible procurement FAQ without expecting retired Google FAQ rich results (see official 2026 updates). Do not automatically insert FAQPage or duplicate markup. No invented offers, price, availability, rating or identifiers. Site-wide WAF, schema, sitemap, crawler and multilingual audits are separate scopes, not obligatory per draft. Use [post-publish review](post-publish-review.md) only with observed authorized data.
+
+## Original information and semantic clarity
+
+Apply [content information gain](content-information-gain.md)
+to product definitions, technical attributes, buyer
+questions and relevant entity relationships.
+
+Do not produce near-duplicate copy by replacing keywords
+or mechanically expanding semantic terms.
+
+Use natural professional language and meaningful technical
+relationships rather than keyword coverage formulas.
+
+Keep SEO titles and meta descriptions product-specific
+without forcing artificial variation.
+
+No fixed semantic score, entity count or originality
+percentage establishes search quality.

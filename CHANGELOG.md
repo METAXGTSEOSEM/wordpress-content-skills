@@ -2,6 +2,23 @@
 
 ## Unreleased
 
+### Product Page Skill v0.6.0 / Workflow V3.3
+
+- Integrate benchmark research into the primary product workflow.
+- Require actual inspected pages or suitable verified observations for claimed benchmark research.
+- Connect observed reference methods to specific product content decisions.
+- Compare evidence-supported product naming approaches.
+- Add cross-product editorial originality and anti-template guidance.
+- Compare relevant sibling openings, sentence structures, paragraph logic and substantive content.
+- Strengthen product-specific information gain across material modules.
+- Adapt feature, application and FAQ depth to actual evidence and buyer decisions.
+- Preserve accurate technical terminology without forced synonym variation.
+- Review originality before and after language editing.
+- Preserve the original seven content modules and five delivery blocks.
+- Preserve keyword ownership, factual evidence and independent review requirements.
+- Preserve all shared benchmark resources and other Skills.
+- Actual host behavior and multi-product output comparison remain pending.
+
 - Upgrade Benchmark Intelligence to v1.2.0.
 - Introduce research record schema v1.0.0.
 - Add structured observation and method transfer identifiers.

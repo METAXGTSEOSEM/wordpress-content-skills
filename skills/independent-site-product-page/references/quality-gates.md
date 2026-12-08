@@ -30,3 +30,51 @@ A content PASS is not live technical, indexing or citation success. Policy recom
 - Private ledger delta proposed or authorized save verified; no implicit writes or data disclosure. Performance claims require actual scoped observations.
 
 Run [behavior scenarios](../tests/behavior-tests.md) in a real host before claiming behavior-tested release. [Deterministic tests](../tests/README.md) and repository validation are separate limited checks, not proof of agent reasoning, live access, language execution or ranking.
+
+## Benchmark and originality acceptance
+
+For substantive product tasks, verify the actual research
+status and material research-to-content applications under
+[benchmark research execution](benchmark-research-execution.md).
+
+Verify [editorial originality](editorial-originality.md)
+within the actual available comparison scope.
+
+Material unresolved template-like writing requires REWORK.
+
+A partial comparison cannot establish site-wide uniqueness.
+
+Do not mark benchmark research as completed merely because
+reference domains appear in the report.
+
+Do not mark originality as PASS from a language editor's
+execution status alone.
+
+Unavailable benchmark access or incomplete comparison
+does not require fabricated content or unnecessary blocking.
+
+Deliver safe provisional content where justified and retain
+the actual limitation.
+
+Preserve all original factual, language, independent review,
+URL protection and publication gates.
+
+## Product information gain acceptance
+
+Apply [content information gain](content-information-gain.md)
+to the final reviewed product content.
+
+Check that material claims contribute relevant technical
+or commercial information supported by current evidence.
+
+Reject generic filler, fabricated differentiation and
+unresolved interchangeable prose.
+
+Verify that feature topics, application explanations and
+FAQ answers serve the actual product and buyer.
+
+Do not require artificial diversity in specifications,
+necessary technical language or genuinely shared facts.
+
+Record material information gain and unresolved limitations
+within the existing final review.

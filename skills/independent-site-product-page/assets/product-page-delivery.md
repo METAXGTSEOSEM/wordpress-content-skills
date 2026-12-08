@@ -9,6 +9,10 @@ Available capabilities and access limits:
 Confirmed facts, rating basis, evidence IDs / missing or conflicting evidence:
 Relevant category and sibling URLs / meaningful differentiation:
 Benchmark and primary keyword rationale / candidate alternatives:
+Benchmark research status / actual inspected pages or verified cache:
+Material method-to-module applications / adaptation rationale:
+Naming decision / evidence-driven editorial direction:
+Relevant sibling comparison scope / product-specific information gain:
 Ownership conflicts (URL, intent, evidence, scope, risk, action):
 Relevant policy source IDs, checked dates and verification status:
 
@@ -73,6 +77,8 @@ Policy verification / technical live status / index and citation observation:
 Language editing method, version and actual status / independent reviewer:
 SEO/GEO/AEO/CRO findings and ownership scope:
 Evidence consistency / units / image completeness / FAQ / information gain:
+Originality status / repeated patterns found / material rewrites:
+Research application verification / remaining limitations:
 Missing information, unresolved findings and publishing recommendation:
 Existing page changes (original, proposed, reason):
 Private ledger update proposal or verified authorized save:
