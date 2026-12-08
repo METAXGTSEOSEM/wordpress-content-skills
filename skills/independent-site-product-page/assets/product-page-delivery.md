@@ -68,6 +68,14 @@ Applicable structured data and technical recommendations (not implemented):
 | Image No. | Original File Name | Recommended File Name | Role | ALT Text |
 |---|---|---|---|---|
 
+Include one row for every supplied image occurrence.
+
+Recommended File Name and ALT Text are required output
+fields. Do not omit them from the user-facing delivery.
+
+When the real extension is unknown, deliver the filename
+stem and mark the extension as unconfirmed.
+
 Mark genuinely empty ALT explicitly in working records; never confuse missing and intentionally empty. Record rights, asset comparison scope and existing URL protection in private ledger.
 
 ## 5. Final review (private)

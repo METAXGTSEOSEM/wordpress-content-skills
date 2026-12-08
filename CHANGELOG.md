@@ -2,6 +2,19 @@
 
 ## Unreleased
 
+### Product Page Skill v0.6.1 and Article Skill v1.6.1
+
+- Require individual recommended SEO filenames alongside
+  contextual ALT in user-facing image deliverables.
+- Preserve original image order, known filenames and extensions.
+- Explicitly distinguish unknown extensions and provisional
+  descriptions for planned article images.
+- Strengthen image completeness checks and final review.
+- Preserve existing published media URLs and authorization boundaries.
+- Preserve Product Workflow V3.3, Cluster Architecture,
+  shared benchmarks and existing CSV contracts.
+- Actual host image-delivery behavior remains unverified.
+
 ### Cluster Architecture v0.4.0
 
 - Add website and business entity intelligence before architecture planning.

@@ -159,7 +159,10 @@ Verify:
 - The anti-template fingerprint is recorded and the page is not a near-duplicate of a sibling.
 - The cluster role, cannibalization decision and internal links are consistent.
 - The keyword plan and SEO/GEO fields use one focus keyword and unique title/H1/URL/meta.
-- The image plan has purpose, caption, alt text and rights status.
+- The image plan includes purpose, placement, caption,
+  contextual ALT, recommended filename and rights status.
+  Unknown extensions and provisional image descriptions
+  are explicitly identified.
 - The length range was set before drafting; actual length and any variance are recorded.
 - Available historical content comparisons and the
   article's supported contribution establish meaningful
@@ -225,3 +228,36 @@ Publication, crawling, indexing, impressions, clicks, AI citations, and business
 For AI checks, record platform, time, language, question, cited URL, and evidence. One missing citation does not establish absence from an entire platform. Referral clicks do not measure all citations.
 
 Use qualified inquiries for B2B and appropriate order or margin measures for B2C. Record actual mistakes, corrections, and evidence before updating the workflow. Do not infer an algorithm rule from one traffic change or change dates merely to imply freshness.
+
+## Image filenames and ALT delivery
+
+For full article production or requested image planning,
+deliver individual image records with:
+
+- Image number and role.
+- Purpose and placement.
+- Original filename when supplied.
+- Recommended SEO filename.
+- Context-appropriate ALT.
+- Caption where useful.
+- Source, rights and asset status.
+
+Use readable lowercase hyphenated filename stems.
+
+Match actual image content and publication context.
+Do not invent visible details or keyword-heavy names.
+
+Preserve the existing file extension when known.
+
+For planned images or unknown formats, provide a
+recommended filename stem and mark the extension
+as unconfirmed.
+
+Label proposed ALT for images not yet available
+as provisional until the actual image is inspected.
+
+Keep existing published media URLs unchanged
+unless separately authorized.
+
+Do not imply that a planned image has already
+been created, inspected or uploaded.

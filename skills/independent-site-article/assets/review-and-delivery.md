@@ -75,7 +75,12 @@ A total score cannot offset them.
 - Range set before draft and rationale:
 - Actual length and variance reason:
 - Recommended image count and rationale:
-- Image plan: purpose, caption, alt text, source, rights, status
+- Image plan: number, purpose, placement, original filename
+  when available, recommended filename, caption, contextual
+  ALT, source, rights and status.
+- Filename and ALT completeness:
+- Unknown extensions and provisional image descriptions:
+- Existing published media URL protection:
 - Schema and plugin duplication:
 
 ## Decision and publishing package

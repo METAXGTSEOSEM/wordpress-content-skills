@@ -3,7 +3,7 @@ name: independent-site-product-page
 description: Create and optimize evidence-based industrial product pages with WordPress, Rank Math, SEO, AI search, buyer-focused content, keyword ownership, and image SEO. Use for new pages or existing product page audits and revisions.
 license: MIT
 metadata:
-  version: "0.6.0"
+  version: "0.6.1"
   workflow_version: "3.3"
   policy_baseline_checked_on: "2026-12-07"
 ---
@@ -83,6 +83,21 @@ Read [search and AI review](references/search-ai-review.md), [keyword decisions]
 ## 6. Every image
 
 Use [image asset management](references/image-asset-management.md) and [image ledger](assets/image-seo.csv). Map each supplied asset in original order, filename if known, role, rights, accurate publication-language ALT (empty only when genuinely decorative/redundant in context), detail caption when relevant, and proposed collision-safe filename preserving extension. Functional images describe their action; complex diagrams need equivalent text. Preserve existing published media URLs by default. Optional exact hash/near-image checks only when actual files and suitable tools are accessible; never claim a comparison that was not performed.
+
+For every supplied image, explicitly deliver its image number,
+original filename when available, recommended SEO filename
+and contextual ALT together in the user-facing image SEO block.
+
+Do not omit recommended filenames or leave them only
+in a private ledger.
+
+If the original filename or extension is unavailable,
+provide a recommended filename stem and explicitly
+mark the unknown information.
+
+For existing published images, distinguish a recommended
+name from the current live asset URL. Do not rename
+existing assets without authorization.
 
 ## 7. Edit, independently review and deliver
 

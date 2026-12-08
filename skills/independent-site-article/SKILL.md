@@ -9,7 +9,7 @@ description: >
   separate workflows.
 license: MIT
 metadata:
-  version: "1.6.0"
+  version: "1.6.1"
   policy_baseline_checked_on: "2026-11-17"
 ---
 
@@ -210,7 +210,10 @@ Check:
 - the cluster role, cannibalization decision and internal links;
 - one focus keyword, natural keyword use and unique title/H1/URL/meta;
 - the SEO/GEO delivery sheet, length rationale and image plan;
-- image rights, captions, alt text and visible-content/schema consistency.
+- image rights, captions, ALT, recommended filenames
+  and visible-content/schema consistency;
+- all supplied or planned images have individual filename
+  recommendations and contextual ALT where applicable.
 
 - `PASS`: independent final review completed; freeze that version.
 - `REWORK`: return specific findings to the responsible role.
