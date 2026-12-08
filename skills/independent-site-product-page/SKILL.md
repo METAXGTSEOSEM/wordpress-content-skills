@@ -3,7 +3,7 @@ name: independent-site-product-page
 description: Create and optimize evidence-based industrial product pages with WordPress, Rank Math, SEO, AI search, buyer-focused content, keyword ownership, and image SEO. Use for new pages or existing product page audits and revisions.
 license: MIT
 metadata:
-  version: "0.5.0"
+  version: "0.5.1"
   workflow_version: "3.2"
   policy_baseline_checked_on: "2026-12-07"
 ---
@@ -52,50 +52,36 @@ Use [language review](references/humanizer-review.md), [quality gates](reference
 
 Record proposed ledger updates and distinguish draft, approved and published records; commit to private workspace only with authorization. Reuse verified data for the same project and market only. Apply [post-publish review](references/post-publish-review.md) only to published pages with requested, authorized evidence. Do not set recurring tasks or change CMS implicitly. Continue unfinished steps when asked; start a new product record for each machine. No claim of indexing, AI citation, ranking, conversion or publishing success without observed evidence.
 
-## Shared benchmark research
-
-For benchmark-dependent work, read the
-[shared benchmark library](references/shared-benchmarks/README.md).
-Select references according to the current business model, industry,
-page type, buyer intent and research objective.
-
-Preserve all existing Skill-specific reference sites and specialist
-research priorities. Shared references supplement, never replace them.
-
-Prioritize B2B standard references for standard-product tasks,
-B2B custom references for custom-product tasks, and B2C ecommerce
-references for consumer ecommerce tasks.
-
-For heavy industrial equipment, retain the existing specialist
-reference strategy and supplement it with relevant custom references.
-
-Inspect relevant actual pages and record evidence limitations.
-Candidate membership does not prove SEO or conversion performance.
-
-The shared library does not change this Skill's original scope,
-evidence rules, required deliverables, review or publishing gates.
-
 ## Objective-driven benchmark intelligence
 
-For benchmark-dependent work, follow
+For benchmark-dependent work, start with the
+[shared benchmark library](references/shared-benchmarks/README.md)
+and follow its canonical
 [objective-driven routing](references/shared-benchmarks/objective-driven-routing.md).
 
-Select references separately for each research objective.
+Select references independently for each research objective.
 
-Preserve original specialist roles for domain research.
+Preserve original specialist references and roles for domain research.
 
-Allow relevant cross-industry and cross-business-model research
-for naming, editorial structure, layout and transferable methods.
+For naming, editorial structure, information architecture, layout
+and transferable experience methods, select according to objective
+relevance, observed methods and contextual suitability rather than
+a universal industry-first priority.
 
-Discover relevant sources beyond the shared registry.
+Allow cross-industry, cross-business-model and open discovery
+when they materially support the task.
 
-Apply [method transfer validation](references/shared-benchmarks/method-transfer-validation.md)
-before adopting material benchmark methods.
+Apply [method transfer validation](references/shared-benchmarks/method-transfer-validation.md).
 
-Include the [benchmark selection report](references/shared-benchmarks/benchmark-selection-report.md)
-inside the existing analysis or review deliverable.
+Resolve conflicts using
+[benchmark conflict resolution](references/shared-benchmarks/conflict-resolution.md).
 
-Disclose unavailable research without inventing evidence.
+Include the
+[benchmark selection report](references/shared-benchmarks/benchmark-selection-report.md)
+within the original analysis or review deliverable.
 
-Preserve all original scope boundaries, technical requirements,
-specialist references, deliverables and quality gates.
+Keep research proportional. Disclose unavailable evidence.
+
+Do not change the original Skill scope, project facts,
+keyword ownership, specialist roles, technical requirements,
+deliverables, independent review or publishing gates.

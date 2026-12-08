@@ -1,6 +1,6 @@
 # Global Benchmark Library
 
-Version: 1.1.0
+Version: 1.1.1
 
 **[Browse all benchmark websites](BENCHMARK-WEBSITES.md)** | [CSV registry](benchmark-registry.csv)
 
@@ -18,12 +18,18 @@ for their original specialist research roles.
 
 Read in order:
 
-1. [Business model routing](business-model-routing.md)
-2. [Page type routing](page-type-routing.md)
-3. [Benchmark selection](benchmark-selection.md)
-4. [Research dimensions](research-dimensions.md)
-5. [Source governance](source-governance.md)
-6. [Benchmark registry](benchmark-registry.csv)
+1. [Objective-driven routing](objective-driven-routing.md)
+2. [Business model routing](business-model-routing.md)
+3. [Page type routing](page-type-routing.md)
+4. [Benchmark selection](benchmark-selection.md)
+5. [Research dimensions](research-dimensions.md)
+6. [Source governance](source-governance.md)
+7. [Benchmark registry](benchmark-registry.csv)
+
+Objective-driven routing is the canonical benchmark decision entry.
+
+Business-model and industry classifications support that decision
+rather than imposing a universal industry-first reference order.
 
 Use the observation template only in an authorized private workspace.
 

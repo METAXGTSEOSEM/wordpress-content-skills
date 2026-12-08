@@ -18,7 +18,12 @@ classifications as independently verified facts.
 
 ## Objective-driven benchmark intelligence
 
-Use shared/benchmarks/objective-driven-routing.md.
+Use shared/benchmarks/objective-driven-routing.md as the canonical
+benchmark decision entry before business-model or reference selection.
+
+Choose references independently for each research objective.
+
+Do not impose a universal industry-first ordering on method research.
 
 Allow transferable cross-industry and cross-model methods.
 The registry is not a closed search universe.

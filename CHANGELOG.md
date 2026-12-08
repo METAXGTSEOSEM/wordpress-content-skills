@@ -2,6 +2,14 @@
 
 ## Unreleased
 
+- Upgrade Benchmark Intelligence to v1.1.1.
+- Establish one canonical objective-driven benchmark routing entry.
+- Remove ambiguous universal industry-first reference ordering.
+- Consolidate duplicate Skill benchmark instructions.
+- Upgrade Article to v1.5.1, Cluster to v0.3.1 and Product to v0.5.1.
+- Add eight unexecuted routing consistency test scenarios.
+- Preserve registry data, specialist roles and Product Workflow V3.2.
+
 - Upgrade Article Skill to v1.5.0.
 - Upgrade Cluster Architecture Skill to v0.3.0.
 - Upgrade Product Page Skill to v0.5.0.
