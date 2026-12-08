@@ -17,9 +17,9 @@
       "id": "cluster-architecture",
       "title": "Cluster architecture",
       "status": "available",
-      "version": "0.3.2",
+      "version": "0.4.0",
       "path": "skills/cluster-architecture",
-      "scope": "Site inventory, topic clusters, pillar roles, cannibalization, content gaps, priorities and internal-link plans before article production."
+      "scope": "Business-aware site architecture, benchmark research, adaptive topic clusters, intent ownership, cannibalization, content gaps, commercial priorities, internal links and article or industrial product workflow handoffs."
     },
     {
       "id": "independent-site-product-page",
