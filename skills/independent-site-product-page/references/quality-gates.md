@@ -24,7 +24,15 @@ A content PASS is not live technical, indexing or citation success. Policy recom
 - One coherent primary intent/owner, candidate rationale and conflict scope recorded; no invented metrics or forced unique synonyms; correct Rank Math field separation, stable existing URL, verified links or pending labels.
 - Seven supported modules, concise adaptive copy, buyer-relevant information gain, sibling substitution test, FAQ usefulness and qualification, no forced filler or retired rich-result target.
 - CTA route and purchase/quote inputs fit the real buyer; no fabricated offers or trust claims; entity relationships are grounded.
-- Every supplied image accounted for, context-appropriate ALT or explicit decorative rationale, rights and published media URL protected; actual duplicate checks only when performed.
+- Every supplied image accounted for in original order.
+- Every image has a user-facing recommended filename
+  and context-appropriate ALT or explicit decorative rationale.
+- Original filenames and extensions are recorded when
+  available; unknown information is not invented.
+- Missing recommended filenames or unresolved image
+  mapping require REWORK for the affected full-image delivery.
+- Rights and existing published media URLs are protected;
+  actual duplicate checks are reported only when performed.
 - Relevant official policy sources/date/status recorded; distinguish platform semantics from technical standards and observed data.
 - Required language method and independent reviewer actually executed; compare final text against evidence and keyword ownership, resolve issues and freeze reviewed version. Mark unavailable stages honestly.
 - Private ledger delta proposed or authorized save verified; no implicit writes or data disclosure. Performance claims require actual scoped observations.

@@ -9,3 +9,46 @@ For new uploads propose readable lowercase hyphenated filenames with real extens
 If actual bytes are available and authorized, compare SHA-256 for exact duplicates; use optional perceptual hashing only if a trusted tool is available, and treat matches as review candidates. Record exact/near/not checked separately, plus comparator and scope. Different files may depict the same image; same bytes do not prove improper reuse. Review context and rights before reuse or replacement. No invented hashes or visual duplicate findings.
 
 For performance, recommend appropriate dimensions, responsive sizes, compression and supported formats (such as WebP/AVIF) only as relevant; verify actual image quality and layout. Do not impose a universal size or rename existing assets for a trivial SEO score. Do not claim measured Core Web Vitals from copy review.
+
+## Mandatory filename and ALT delivery
+
+For full product-page production and complete image SEO
+assignments, deliver every supplied image in original order.
+
+Each user-facing image record must contain:
+
+- Image number.
+- Original filename, or unknown.
+- Recommended SEO filename.
+- Image role.
+- Context-appropriate ALT.
+- Detail title and description where relevant.
+
+Provide ALT and the recommended filename together.
+
+Use readable lowercase hyphen-separated filename stems
+that describe the actual visible or documented image content.
+
+Distinguish hero, detail, component, application, drawing
+and other meaningful image roles.
+
+Avoid repeated keyword-heavy filenames and arbitrary
+synonym variation.
+
+Preserve the real extension when known.
+
+When the extension is unknown, provide the recommended
+filename stem and mark the extension as unconfirmed.
+
+Do not invent an original filename, extension or file conversion.
+
+Existing published media URLs remain protected.
+
+A recommended filename is not authorization to rename,
+move, convert, replace or upload an asset.
+
+Use a complete per-image table or clearly labeled
+individual copy-ready records.
+
+The filename and ALT are mandatory delivery fields,
+not optional private research notes.

@@ -15,7 +15,11 @@ Original vs proposed SEO fields / existing URL and image URL protection:
 Verified internal links or pending targets:
 SEO / GEO / AEO / CRO findings and buyer route:
 Sibling differentiation / substitution test / actual information gain:
-Image count, per-image ALT, decorative reasons, rights and duplicate scope:
+Image count and complete per-image mapping:
+Original filename or unknown / recommended filename:
+Real extension or explicit unconfirmed extension:
+Per-image ALT / decorative reasons:
+Image rights / duplicate scope / existing media URL protection:
 FAQ buyer relevance, evidence, qualification and schema recommendation:
 Private ledger delta or verified save / revision and conflict notes:
 Behavior test status (if applicable):
