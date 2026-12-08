@@ -1,37 +1,50 @@
 # Business model routing
 
+Follow [objective-driven routing](objective-driven-routing.md).
+
 Classify the current task and page, not just the company.
 
-Use explicit user instructions first, then verified target-site evidence,
+Use explicit user instructions, verified target-site evidence,
 product type, buyer role, search intent, market and conversion path.
 
-- B2B_STANDARD: prioritize B2B_STANDARD for standard industrial products,
+Business-model groups provide contextual reference pools.
+They are not mandatory whitelists or universal priorities.
+
+## Domain and buyer-context routing
+
+- B2B_STANDARD: select relevant standard-product references for
   specifications, model selection, compatibility and procurement.
-- B2B_CUSTOM: prioritize B2B_CUSTOM for engineered products, manufacturing
-  services, project requirements and quotation decisions.
-- B2C_ECOMMERCE: prioritize B2C_ECOMMERCE for consumer products, variants,
+- B2B_CUSTOM: select relevant engineered-product and manufacturing
+  references for project requirements and quotation decisions.
+- B2C_ECOMMERCE: select relevant consumer references for variants,
   product education, customer decisions and purchase paths.
-- B2B_SERVICE: select relevant service and engineering references based
-  on the actual service and buyer decision.
-- HYBRID: choose groups according to the specific page and conversion path.
-- UNKNOWN: disclose uncertainty; clarify only when it materially affects
-  the research decision.
+- B2B_SERVICE: select service and engineering references according
+  to the actual service and buyer decision.
+- HYBRID: select references for the specific page and conversion path.
+- UNKNOWN: disclose uncertainty; clarify only when it materially
+  affects the research decision.
 
-For heavy industrial equipment, preserve the existing specialist
-benchmark priorities and supplement them with relevant B2B_CUSTOM sites.
+For heavy industrial equipment, preserve the original specialist
+roles for domain research and supplement with relevant references.
 
-Cross-group research is allowed when justified by transferable methods,
-such as accessibility, navigation, UX or information architecture.
+## Method routing
 
-Do not assume candidate classifications are independently verified.
-Do not infer the user's manufacturer identity, target domain or product
-facts from any benchmark.
+Select methods according to the current research objective.
 
-## Cross-industry and cross-model methods
+Naming, editorial structure, navigation, accessibility,
+information architecture and visual layout may use relevant
+cross-industry and cross-business-model references.
 
-Business-model routing is a starting point, not a whitelist.
+Do not import incompatible checkout, promotion, quotation,
+trust or purchase mechanisms without contextual validation.
 
-Apply [objective-driven routing](objective-driven-routing.md).
+## Evidence boundaries
 
-Allow transferable cross-industry and cross-model research while
-preserving actual buyer intent and conversion paths.
+Candidate classifications are not independently verified facts.
+
+Never infer the target brand, manufacturer identity, website
+or product facts from any benchmark.
+
+Apply [method transfer validation](method-transfer-validation.md).
+
+Preserve the actual buyer intent and conversion path.

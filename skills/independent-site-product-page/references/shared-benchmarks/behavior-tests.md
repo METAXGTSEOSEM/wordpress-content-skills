@@ -48,3 +48,18 @@ These scenarios remain unexecuted until tested in an actual host.
 | BI-22 | Unsupported scope | Preserve original Skill boundaries |
 | BI-23 | Reference report | Record pages, roles and decisions |
 | BI-24 | Specialist references | Preserve original research roles |
+
+## V1.1.1 routing consistency scenarios
+
+Unexecuted host test specifications.
+
+| ID | Scenario | Expected behavior |
+|---|---|---|
+| BR-01 | Industrial technical facts | Preserve verified evidence and specialist roles |
+| BR-02 | Cross-industry product naming | Select by observed naming method |
+| BR-03 | Consumer layout for industrial page | Adapt layout without importing checkout |
+| BR-04 | Stronger method outside the registry | Allow open discovery and validate transfer |
+| BR-05 | Conflicting old and new routing guidance | Follow canonical objective-driven routing |
+| BR-06 | Simple copy edit | Do not force benchmark research |
+| BR-07 | Unsupported product scope | Preserve original Skill boundaries |
+| BR-08 | Mixed technical and editorial objectives | Select references independently per objective |
