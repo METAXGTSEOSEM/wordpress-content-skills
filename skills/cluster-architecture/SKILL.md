@@ -7,7 +7,7 @@ description: >
   to independent-site-article.
 license: MIT
 metadata:
-  version: "0.1.0"
+  version: "0.2.0"
   policy_baseline_checked_on: "2026-11-21"
 ---
 
@@ -181,3 +181,26 @@ row, keyword source and link requirements to
 Do not ask the article workflow to invent the site architecture. Do not ask this
 workflow to write the article manuscript. After publication, update the page
 status and the rolling recent-article style ledger used by the article workflow.
+
+## Shared benchmark research
+
+For benchmark-dependent work, read the
+[shared benchmark library](references/shared-benchmarks/README.md).
+Select references according to the current business model, industry,
+page type, buyer intent and research objective.
+
+Preserve all existing Skill-specific reference sites and specialist
+research priorities. Shared references supplement, never replace them.
+
+Prioritize B2B standard references for standard-product tasks,
+B2B custom references for custom-product tasks, and B2C ecommerce
+references for consumer ecommerce tasks.
+
+For heavy industrial equipment, retain the existing specialist
+reference strategy and supplement it with relevant custom references.
+
+Inspect relevant actual pages and record evidence limitations.
+Candidate membership does not prove SEO or conversion performance.
+
+The shared library does not change this Skill's original scope,
+evidence rules, required deliverables, review or publishing gates.

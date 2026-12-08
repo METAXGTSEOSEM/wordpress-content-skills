@@ -2,6 +2,16 @@
 
 ## Unreleased
 
+- Introduce Global Benchmark Library v1.0.0.
+- Register 91 distinct candidate URLs across four reference groups.
+- Add business-model routing and 32 research dimensions.
+- Preserve all existing specialist reference websites.
+- Synchronize local benchmark snapshots for standalone Skills.
+- Upgrade article to v1.4.0, cluster to v0.2.0 and product to v0.4.0.
+- Preserve Product Workflow V3.2 and existing quality gates.
+- Add registry and snapshot integrity checks.
+- Document host behavior scenarios without claiming execution.
+
 - Upgrade independent-site-product-page to v0.3.0 preview (Workflow V3.2 Universal).
 - Add page classification, buyer roles, technical parameter and explicit unit rules, and evidence-aware conversion strategy.
 - Strengthen keyword selection, ownership and overlap decisions, Rank Math handoff, internal links and information gain.
