@@ -1,7 +1,7 @@
 # Content types and article frameworks
 
 Choose one primary content type before research or outlining. The type defines
-the reader's job, required sections, evidence priorities, CTA and review gates.
+the reader's job, required content coverage, evidence priorities, CTA and review gates.
 It does not set a fixed word count, keyword density, paragraph length or a
 promise of rankings.
 
@@ -9,9 +9,30 @@ If the brief names a type, use it. If it does not, infer from the reader's query
 and decision stage and state the assumption. If two types compete, choose the
 one the page must support first; treat the other as a link or a follow-up.
 
+## Adaptive content architecture
+
+The eight types define reader jobs, essential coverage,
+evidence requirements and appropriate next steps.
+
+They do not prescribe fixed H2 titles, section order,
+opening formulas, paragraph patterns or conclusion formats.
+
+A required topic may be addressed within a paragraph,
+comparison, table, diagram, example or dedicated section.
+
+Choose the structure that best explains the actual subject.
+
+Use all applicable coverage requirements without
+manufacturing content that lacks evidence or reader value.
+
+Do not reproduce the table's typical titles as default
+title formulas.
+
+Apply [editorial originality](editorial-originality.md).
+
 ## The eight types
 
-| Type | Reader question | Typical titles | Required sections | Evidence priorities | CTA | Main failure mode |
+| Type | Reader question | Typical titles | Required content coverage | Evidence priorities | CTA | Main failure mode |
 | --- | --- | --- | --- | --- | --- | --- |
 | **Awareness / education** | What is it? | What is X; X explained; types of X | Definition, why it matters, categories, how it works, who it fits, next step | Definitions, official explainers, standards, expert sources | Learn more or choose a next guide | Premature sales pitch or an unverified definition |
 | **Selection / buying guide** | How do I choose? | How to choose X; X buying guide | Reader task, criteria, trade-offs, shortlist method, evidence checklist, next step | Current specifications, tests, prices and approved claims | Quote, product page or comparison | A universal "best" without criteria or evidence |
@@ -79,3 +100,26 @@ type with clearly linked follow-ups.
 - Record the anti-template difference from sibling pages.
 - Do not turn one article into a complete site-wide topic-cluster plan.
 - Mark missing type-critical evidence as a blocker instead of writing around it.
+
+## Business-model adaptation
+
+Identify the actual business model and reader context
+before applying a content type.
+
+For B2B custom products, consider technical fit,
+engineering constraints, qualification and project decisions.
+
+For standard B2B products, consider specifications,
+compatibility, ordering and supplier evaluation.
+
+For B2C, consider consumer outcomes, product fit,
+use, price, availability, delivery and returns
+only where relevant and verified.
+
+For mixed business models, identify the primary
+reader and appropriate actual conversion route.
+
+Do not force every article into an industrial
+procurement or risk-management narrative.
+
+Preserve all original type-specific factual gates.

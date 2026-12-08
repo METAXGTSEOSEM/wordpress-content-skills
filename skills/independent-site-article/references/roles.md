@@ -4,11 +4,32 @@ The coordinating assistant owns handoffs and version control. These are role ins
 
 Give a delegate its role and the complete inputs needed for that stage. Load only relevant sections.
 
+**Cross-stage editorial controls**
+
+Researchers establish evidence and observed reference methods.
+
+Writers apply those methods without reproducing competitor
+language or complete article structures.
+
+Language editors preserve useful original information.
+
+Final reviewers verify actual research application,
+citation integrity and scoped originality after editing.
+
+Material unresolved templating requires REWORK.
+
+Do not report completed independent review when only
+same-assistant self-review was performed.
+
 ## Researcher
 
 Inputs: brief, content type, audience notes, cluster map, keyword plan, business material, available research tools, and policy sources.
 
-Investigate intent, existing pages, representative search results, and primary evidence. Distinguish search samples from exact SERP measurements. Build the outline around the selected type's required sections.
+Investigate intent, existing pages, representative search results, and primary evidence. Distinguish search samples from exact SERP measurements. Apply [research intelligence](research-intelligence.md).
+Separate search intent, factual evidence and editorial benchmarks.
+Deliver actual inspected sources and material method applications.
+Build the outline around required content coverage and original
+reader value, not a fixed heading sequence.
 
 Deliver research, source records, an outline, missing evidence, and a credible contribution. Do not invent specifications, volume, or experience. Do not approve publishing.
 
@@ -24,7 +45,12 @@ Do not invent search volume, difficulty, rankings or competitor data. Do not ass
 
 Inputs: brief, content type, audience notes, cluster map, keyword plan, SEO/GEO delivery sheet, image plan, outline, research, and evidence.
 
-Draft in the requested language and maintain the claim record. Handle revisions by issue ID. Preserve technical accuracy and conditions. Match the opening and CTA to the primary reader's decision and the content type.
+Draft in the requested language and maintain the claim record. Handle revisions by issue ID. Preserve technical accuracy and conditions. Apply [editorial originality](editorial-originality.md).
+Choose an evidence-driven opening and article structure.
+Compare relevant available historical content and correct
+interchangeable prose.
+Use contextual citations and a source summary as applicable.
+Match the next step to the reader and content type.
 
 Do not approve the final version yourself or skip the specified language editor.
 

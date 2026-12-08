@@ -19,17 +19,33 @@ Unsupported central claims, serious misinformation, missing essential evidence,
 incomplete required editing, and missing independent review block full approval.
 A total score cannot offset them.
 
+## Research and contribution check
+
+- Search intent evidence and measurement limits:
+- Benchmark research status and actual inspected pages:
+- Material method-to-article applications:
+- Authoritative source verification:
+- Contextual citations and public source summary:
+- Direct competitor reference handling:
+- Original contribution and supporting evidence:
+- Unresolved research limitations:
+
 ## Audience and template check
 
-- Opening decision and reader role:
+- Opening direction, actual reader question and reader role:
 - Training-manual or textbook tone found:
-- Technical/compliance material placed after the decision context:
+- Technical/compliance material placed according to actual reader needs:
 - Anti-template fingerprint compared with:
 - Differences in opening, H2 order, evidence and CTA:
 - Recent style ledger reviewed (last 5–10, especially last 2–3):
 - Signature detail unique to this article:
 - Similarity intentionally kept and why:
 - Near-duplicate or template fingerprint still present:
+- Actual comparison URLs or authorized records:
+- Repeated opening, sentence or paragraph patterns:
+- Material corrective rewrites:
+- Originality before and after language editing:
+- Scoped originality status: PASS / REWORK / PARTIAL / NOT_CHECKED
 
 ## Cluster and keyword check
 

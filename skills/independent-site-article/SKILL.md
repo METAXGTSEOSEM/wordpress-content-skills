@@ -9,7 +9,7 @@ description: >
   separate workflows.
 license: MIT
 metadata:
-  version: "1.5.2"
+  version: "1.6.0"
   policy_baseline_checked_on: "2026-11-17"
 ---
 
@@ -30,8 +30,11 @@ decision authority, competitor URL or brand if supplied, and requested scope.
 
 Write in English by default, including briefs, reports, and CMS fields. An
 explicit output-language request overrides this default. Preserve a fixed title
-unless the user agrees to change it. When asked to suggest topics, research
-before proposing a shortlist.
+unless the user agrees to change it. When asked to suggest topics, follow
+[research intelligence](references/research-intelligence.md)
+before proposing a shortlist. Evaluate reader value,
+business relevance, available evidence, existing site
+coverage and observed demand without inventing metrics.
 
 Read the [workflow](references/workflow.md), [content types](references/content-types.md),
 [audience and voice](references/audience-and-voice.md),
@@ -67,10 +70,13 @@ Build a cluster map before the outline. Record:
 - one primary intent and one focus keyword for the URL;
 - the cannibalization decision.
 
-Ask whether the owner already has a keyword list. If yes, use it and preserve the
-source and date. If not, offer DataForSEO or another authorized data source; if
-neither is available, AI hypotheses may be proposed only as unverified
-candidates. Never present generated guesses as measured volume, difficulty or
+Reuse an existing authorized keyword list or verified project keyword
+records when available. Ask about missing keyword assets only when the
+answer materially changes the assignment.
+
+If additional data is needed, use DataForSEO or another authorized data
+source when available. Without measured data, distinguish observed search
+terminology from unverified keyword hypotheses. Never present generated guesses as measured volume, difficulty or
 rankings.
 
 Use [cluster-map.csv](assets/cluster-map.csv) and
@@ -80,6 +86,28 @@ query.
 
 Do not put the owner's live product names, website, customer names or
 unpublished material into repository examples or public documentation.
+
+## 2A. Execute article research and editorial planning
+
+For new articles and substantial revisions, follow
+[research intelligence](references/research-intelligence.md)
+before finalizing the outline.
+
+Separate search intent, authoritative evidence and
+editorial benchmark research.
+
+Read relevant actual reference pages or use suitable
+verified observations. Apply observed methods to
+specific article decisions rather than copying outlines.
+
+Follow [editorial originality](references/editorial-originality.md)
+to compare relevant existing content, select an evidence-driven
+title and opening, and establish an independent article structure.
+
+Record research scope, source roles, editorial applications,
+original contribution and remaining limitations.
+
+Do not fabricate research, demand or historical comparisons.
 
 ## 3. Assign work and preserve evidence
 
@@ -101,9 +129,13 @@ Audience + cluster + keyword plan
 - Fact and search reviews may run in parallel against the same version. Reviewers submit findings; the author makes the edits.
 - Language editing and final review run sequentially.
 
-Keep each article's brief, cluster map, keyword plan, research, draft versions,
-[source record](assets/sources.csv), [claim record](assets/claims.csv), image
-plan and reports in its own project directory, outside the installed Skill.
+Maintain each article's brief, cluster map, keyword plan, research,
+draft versions, [source record](assets/sources.csv),
+[claim record](assets/claims.csv), image plan and reports.
+
+Use an authorized private project directory outside the installed Skill
+when persistence is available. Otherwise maintain working records in
+the current task and disclose that persistence was not performed.
 
 ## 4. Verify facts and search considerations
 
@@ -122,14 +154,23 @@ Use available `seo-content-brief`, `seo-content`, `seo-geo` and keyword-data
 capabilities as aids. Their scores, fixed lengths, formulas and estimates do not
 override verified official guidance, the keyword source or the evidence.
 
-Use the selected content type's required sections, evidence priorities, CTA and
-review gate. A type is not a word-count or keyword-density template.
+Use the selected content type's required coverage, evidence priorities,
+appropriate next step and review gate. Required coverage does not prescribe
+fixed headings, section sequence, paragraph structure or article length.
+
+Follow [research intelligence](references/research-intelligence.md)
+for factual source selection, contextual citations and the source summary.
+Keep private editorial benchmark notes separate from public citations.
 
 Record editorial quality, technical accessibility, indexing, and observed
 performance separately. Without page or account evidence, do not pass robots,
 canonical, WAF, AI-appearance controls, or structured-data checks.
 
 ## 5. Apply the specified language editor
+
+Apply [editorial originality](references/editorial-originality.md)
+before language editing. Correct material templating,
+interchangeable prose and unsupported generic claims.
 
 After factual and structural revisions, read and execute the required installed
 Skill:
@@ -157,8 +198,13 @@ issue closure. Use the [review and delivery record](assets/review-and-delivery.m
 
 Check:
 
-- the primary reader is visible in the opening and the page is not written like
-  an internal training manual;
+- the opening serves the actual reader and topic without a fixed
+  decision-led formula or inappropriate training-manual tone;
+- actual benchmark research and method application are reported;
+- factual citations, public source summary and claim relationships are accurate;
+- original contribution is supported and material templating is resolved;
+- originality is rechecked after language editing against the actual
+  available comparison scope;
 - the selected type's failure mode and gate in [content types](references/content-types.md);
 - the anti-template fingerprint in [audience and voice](references/audience-and-voice.md);
 - the cluster role, cannibalization decision and internal links;

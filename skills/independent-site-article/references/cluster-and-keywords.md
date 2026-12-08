@@ -43,12 +43,15 @@ Do not solve cannibalization by adding more keywords to both pages.
 
 ## Keyword sources
 
-Ask the owner first:
+Check available authorized project keyword records and
+user-supplied keyword lists first.
 
-> Do you already have a keyword list with search volume, intent and target URLs?
+Reuse relevant existing data, preserving source, date,
+market and language. Check that the intent still matches
+the page.
 
-If yes, use it and preserve the source and date. Check that the intent still
-matches the page.
+Ask about missing keyword assets only when necessary.
+Do not repeat an intake question already answered.
 
 If no, offer two explicit paths:
 
@@ -117,3 +120,31 @@ When producing more than one article:
 
 A batch can share standards and evidence, but not an identical template
 fingerprint.
+
+## Search intent and editorial contribution
+
+Use [research intelligence](research-intelligence.md)
+to assess actual reader questions, topic opportunity
+and available evidence.
+
+Do not create another article merely because a related
+keyword has a different wording.
+
+Distinguish shared terminology from competing primary intent.
+
+Evaluate meaningful differences in reader task,
+page role, evidence and original contribution.
+
+Use [editorial originality](editorial-originality.md)
+to avoid repeated title, metadata and heading formulas.
+
+Preserve accurate established terminology instead of
+forcing synonyms to make titles appear unique.
+
+When keyword or inventory evidence is incomplete,
+disclose the limitation and retain the existing
+ownership and approval requirements.
+
+All proposed merges, canonicals, noindex changes,
+retirements and URL migrations require separate
+authorization before implementation.

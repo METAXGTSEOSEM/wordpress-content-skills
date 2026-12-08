@@ -63,7 +63,7 @@ The latest tagged release is still `v1.5.0`.
 
 **Repository:** [METAXGTSEOSEM/wordpress-content-skills](https://github.com/METAXGTSEOSEM/wordpress-content-skills).
 The article Skill keeps its existing ID, `independent-site-article`, and is now
-version `1.5.2`.
+version `1.6.0`.
 
 The workflow produces a manuscript, cluster and keyword plans, an SEO/GEO
 delivery sheet, an image plan and WordPress publishing fields. It runs in a
@@ -174,7 +174,7 @@ invocation. On other compatible hosts, use the Skill name directly.
 
 **Skill:** `independent-site-article`
 
-**Version:** `1.5.2`
+**Version:** `1.6.0`
 
 **Use when:** Creating a new article or optimizing an existing WordPress article.
 
@@ -407,7 +407,7 @@ underlying files.
 
 | Workflow | Status | Installable Skill | Scope |
 | :--- | :--- | :--- | :--- |
-| **Articles** | **Available · v1.5.2** | [`independent-site-article`](skills/independent-site-article/SKILL.md) | Type-aware articles with audience calibration, cluster and keyword planning, cannibalization checks, SEO / GEO delivery, image planning, evidence checks, language editing, and final review. |
+| **Articles** | **Available · v1.6.0** | [`independent-site-article`](skills/independent-site-article/SKILL.md) | Type-aware articles with audience calibration, cluster and keyword planning, cannibalization checks, SEO / GEO delivery, image planning, evidence checks, language editing, and final review. |
 | **Cluster architecture** | **Available · v0.3.2 preview** | [`cluster-architecture`](skills/cluster-architecture/SKILL.md) | Site inventory, topic clusters, pillar roles, cannibalization, content gaps, priorities and internal-link plans. |
 | **Product pages** | **Available · v0.6.0 preview** | [`independent-site-product-page`](skills/independent-site-product-page/SKILL.md) | Industrial product research, evidence-driven naming, benchmark application, editorial originality, product-specific information gain, SEO and AI search, keyword ownership, CRO, image SEO and independent review. |
 | **Case studies** | Planned | Not released | Customer permission, project evidence, measured outcomes, narrative, and attribution review. |
