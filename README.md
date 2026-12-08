@@ -54,6 +54,9 @@ Case studies and UI/UX improvements remain planned as separate modules.
 
 **Current release:** `1.5.0` · **Available modules:** `3` · **License:** MIT
 
+**Global Benchmark Library:** [Browse all benchmark websites](shared/benchmarks/BENCHMARK-WEBSITES.md) | [CSV registry](shared/benchmarks/benchmark-registry.csv)
+
+
 The `cluster-architecture` module is available on `main` as a `0.2.0` preview.
 The `independent-site-product-page` module is available on `main` as a `0.4.0` preview, based on Product Page Workflow V3.2.
 The latest tagged release is still `v1.5.0`.
@@ -599,6 +602,8 @@ sources and [LICENSE](LICENSE) for the license covering this repository.
 
 
 ## Global Benchmark Library
+
+**[Browse benchmark websites by business model](shared/benchmarks/BENCHMARK-WEBSITES.md)**
 
 The [shared benchmark library](shared/benchmarks/README.md) provides
 business-adaptive research for all available and future content Skills.
