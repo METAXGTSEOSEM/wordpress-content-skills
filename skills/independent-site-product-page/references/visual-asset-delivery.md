@@ -440,35 +440,124 @@ independent-review and publishing requirements.
 
 ## Product-specific integration
 
-Preserve all supplied-image occurrences
-and their original order.
+The following Product-specific activation rules
+govern when the common visual planning and prompt
+requirements apply to product-page assignments.
+
+They do not change the Article workflow.
+
+### Mode 1: Original assets first — default
+
+Prioritize actual user-supplied product photographs,
+technical drawings and verified application images.
+
+Preserve every supplied-image occurrence and its
+original order.
 
 Continue to provide the mandatory per-image
 filename, contextual ALT and applicable detail
-title and description for real supplied images.
+title and description.
 
-For newly needed hero, gallery, detail or
-application images, provide direct asset
-instructions and copy-ready Markdown prompts
-or an appropriate real-production brief.
+Use suitable existing assets directly.
 
-For existing suitable photos, record reuse
-without forcing regeneration.
+Do not automatically generate additional visual
+concepts or AI image prompts for routine product
+creation, optimization or image SEO work.
 
-For proposed AI-assisted edits, identify the
-source photograph and protected geometry.
+Do not add prompts merely to satisfy a checklist.
 
-Do not generate unsupported alternative
-equipment designs as if they were actual
-views of the same product.
+### Mode 2: Material visual gap analysis
 
-Keep generated visual descriptions separate
-from actual product evidence.
+Identify missing visuals only when they materially
+affect technical understanding, buyer decisions
+or the requested page quality.
 
-Do not alter the seven product content
-modules or five delivery blocks.
+Recommend the actual asset needed, its intended
+placement, purpose, suitable viewpoint and
+important visible details.
 
-Place detailed visual prompts and summary
-records in Block 4: All image SEO.
+Prioritize real photography or verified technical
+material when actual equipment evidence is needed.
+
+Keep default gap recommendations concise.
+
+A missing photo does not automatically activate
+AI generation or detailed prompt delivery.
+
+If the available assets are sufficient, do not
+invent additional visual requirements.
+
+### Mode 3: Original asset enhancement
+
+Activate when the user requests image editing,
+enhancement, background replacement, authorized
+extension or another relevant visual modification.
+
+Provide an individually copyable Markdown editing
+prompt when prompt delivery is requested or forms
+part of the authorized visual production scope.
+
+Identify the actual source asset and protected
+equipment geometry, visible components, markings
+and other relevant attributes.
+
+Distinguish prompt delivery from actual editing.
+
+Do not claim that editing has occurred when only
+an editing instruction has been delivered.
+
+### Mode 4: AI-assisted visual production
+
+Activate detailed generation prompts only when:
+
+- The user explicitly requests generation prompts.
+- The user requests a synthetic or illustrative visual.
+- The user authorizes AI-assisted asset production.
+
+Apply the complete common visual standard when
+this mode is active.
+
+Provide the direct asset instruction, individually
+copyable Markdown prompt, relevant camera and
+composition guidance, visual constraints,
+recommended ratio and dimensions, filename and ALT.
+
+Use a real-production brief instead of synthetic
+generation when authentic evidence is required.
+
+Do not invent unsupported alternative equipment
+designs as actual views of the same product.
+
+Keep synthetic illustrations separate from actual
+product evidence.
+
+### Activation and scope protection
+
+A recommendation to acquire additional real
+photographs is not generation authorization.
+
+The absence of AI-generation prompts is not
+an omission or review failure when prompt
+delivery has not been activated.
+
+The Product-specific activation rules take
+precedence over the common prompt requirements
+for routine product-page assignments.
+
+Once detailed prompt delivery is activated,
+all applicable common visual quality and
+verification requirements remain mandatory.
+
+Preserve actual product identity, geometry,
+evidence, rights and existing media URLs.
+
+Do not alter the seven product content modules
+or five delivery blocks.
+
+Keep gap recommendations and activated visual
+prompts inside Block 4: All image SEO.
 
 Preserve existing image-seo.csv fields.
+
+Do not infer authorization to generate, edit,
+rename, convert, upload or publish assets.

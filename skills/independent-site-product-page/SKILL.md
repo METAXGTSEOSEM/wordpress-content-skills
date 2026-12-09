@@ -3,7 +3,7 @@ name: independent-site-product-page
 description: Create and optimize evidence-based industrial product pages with WordPress, Rank Math, SEO, AI search, buyer-focused content, keyword ownership, and image SEO. Use for new pages or existing product page audits and revisions.
 license: MIT
 metadata:
-  version: "0.7.0"
+  version: "0.7.1"
   workflow_version: "3.3"
   policy_baseline_checked_on: "2026-12-07"
 ---
@@ -115,19 +115,35 @@ For existing published images, distinguish a recommended
 name from the current live asset URL. Do not rename
 existing assets without authorization.
 
-For required new or replacement images, apply
+Apply an original-asset-first strategy by default.
+
+Prioritize suitable user-supplied photographs,
+drawings and verified product imagery.
+
+Do not automatically produce AI image-generation
+prompts during routine product-page production,
+optimization or image SEO work.
+
+Identify material visual gaps only when they affect
+technical understanding, buyer decisions or page quality.
+
+For such gaps, provide concise real-asset acquisition
+or photography recommendations without automatically
+expanding them into generation prompts.
+
+Activate detailed generation or editing prompts only
+when the user explicitly requests them or authorizes
+the relevant AI-assisted visual production.
+
+Follow the Product-specific activation rules in
 [visual asset delivery](references/visual-asset-delivery.md).
 
-Provide direct asset instructions and individual
-copy-ready Markdown prompts or appropriate
-real-production briefs.
+When activated, retain the full visual quality,
+camera, composition, ratio, resolution, filename,
+ALT and actual-product fidelity requirements.
 
-Include relevant camera and composition guidance,
-visual constraints, recommended ratio and pixel
-dimensions, filenames and contextual ALT.
-
-Preserve actual-product fidelity and distinguish
-planned or generated illustrations from real evidence.
+Never substitute synthetic imagery for required
+authentic product evidence.
 
 Place the visual planning records inside the existing
 image SEO delivery block.

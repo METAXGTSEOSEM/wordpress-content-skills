@@ -53,23 +53,35 @@ individual copy-ready records.
 The filename and ALT are mandatory delivery fields,
 not optional private research notes.
 
-## Detailed visual asset delivery
+## Conditional visual asset delivery
 
-Apply [visual asset delivery](visual-asset-delivery.md)
-for required new, replacement or edited visuals.
+Use the Product-specific activation rules in
+[visual asset delivery](visual-asset-delivery.md).
 
-Provide a direct asset instruction and an individually
-copyable Markdown generation or editing prompt when
-appropriate.
+Default to actual supplied product assets and
+their mandatory image SEO records.
 
-For imagery that requires authentic evidence,
-provide a suitable real-production brief instead.
+When a material visual gap exists, provide a
+concise real-asset or photography recommendation.
 
-Do not force generation for an existing usable
-product photograph.
+Do not automatically expand missing-image
+recommendations into AI-generation prompts.
 
-Keep supplemental Markdown image records associated
-with the existing image IDs and preserve image-seo.csv.
+Provide individually copyable Markdown generation
+or editing prompts only within the explicitly
+requested or authorized visual production scope.
+
+When prompt delivery is activated, apply the
+complete relevant visual quality requirements.
+
+For imagery requiring authentic evidence,
+recommend appropriate real-production methods.
+
+Existing usable photographs do not require
+regeneration.
+
+Keep supplemental records associated with the
+existing image IDs and preserve image-seo.csv.
 
 Check actual produced visuals before claiming
 visual verification.

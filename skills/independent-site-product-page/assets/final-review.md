@@ -23,11 +23,14 @@ Original filename or unknown / recommended filename:
 Real extension or explicit unconfirmed extension:
 Per-image ALT / decorative reasons:
 Image rights / duplicate scope / existing media URL protection:
-Required new assets / direct instructions / Markdown prompts or briefs:
-Camera, composition, visual constraints and reference fidelity:
-Recommended aspect ratios / pixel dimensions:
+Original-asset-first strategy and supplied-image suitability:
+Material visual gaps / concise real-asset recommendations (if applicable):
+Visual prompt activation / actual user request or authorization:
+Activated direct instructions / Markdown prompts or briefs (if applicable):
+Applicable camera, composition, visual constraints and reference fidelity:
+Recommended aspect ratios / pixel dimensions (if applicable):
 Planned, generated, reused and actually verified asset status:
-Supplemental visual records and image-ID mapping:
+Supplemental visual records and image-ID mapping (if applicable):
 FAQ buyer relevance, evidence, qualification and schema recommendation:
 Private ledger delta or verified save / revision and conflict notes:
 Behavior test status (if applicable):
