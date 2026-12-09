@@ -32,3 +32,21 @@ or repetitive quotation paragraph.
 
 The conversion route must fit the actual product,
 buyer and existing site.
+
+## Existing-page customer decision audit
+
+Apply [existing page optimization](existing-page-optimization.md).
+
+Map actual buyer questions to current answers,
+evidence, gaps and proposed improvements.
+
+Inspect relevant rendered layout and conversion paths.
+
+Distinguish observed CTA placement from tested
+interaction and measured commercial outcomes.
+
+Do not submit live inquiry forms without
+separate authorization.
+
+Preserve actual engineering evidence and
+business-model-specific decision requirements.

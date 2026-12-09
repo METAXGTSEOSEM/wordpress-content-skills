@@ -9,7 +9,7 @@ description: >
   separate workflows.
 license: MIT
 metadata:
-  version: "1.7.0"
+  version: "1.8.0"
   policy_baseline_checked_on: "2026-11-17"
 ---
 
@@ -91,6 +91,23 @@ or publishing QA.
 Apply the editorial stage gates to the current
 assignment and never expand a title-only or outline-only
 request into full manuscript production.
+
+## Existing article optimization
+
+For substantive existing-article audits and revisions,
+apply [existing page optimization](references/existing-page-optimization.md).
+
+Inspect the actual page and relevant related content.
+
+Evaluate headings, keyword placement, reader questions,
+information gain, page experience and decision support.
+
+Deliver evidence-based findings, scoped replacement copy,
+before-and-after changes and implementation guidance.
+
+Retain the requested audit or revision scope.
+
+Do not automatically restart new-article title selection.
 
 ## 2. Plan the cluster, audience and keywords
 
@@ -185,9 +202,10 @@ Audience + cluster + keyword plan
 ```
 
 - Delegates must respect the active editorial stage.
-  Do not assign manuscript drafting before the user
-  approves the outline or explicitly authorizes
-  one-shot production.
+  For interactive new-article production, require outline
+  approval or explicit one-shot authorization before drafting.
+  For existing-article revisions, respect the actual
+  authorized revision scope.
 - Use available subagents; this Skill does not register them automatically.
 - If named roles are absent, give role instructions to a general-purpose subagent.
 - Without delegation, complete drafting and self-review if useful, but mark independent final review as pending. Do not label self-review as an independent pass.

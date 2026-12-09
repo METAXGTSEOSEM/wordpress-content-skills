@@ -3,7 +3,7 @@ name: independent-site-product-page
 description: Create and optimize evidence-based industrial product pages with WordPress, Rank Math, SEO, AI search, buyer-focused content, keyword ownership, and image SEO. Use for new pages or existing product page audits and revisions.
 license: MIT
 metadata:
-  version: "0.7.1"
+  version: "0.8.0"
   workflow_version: "3.3"
   policy_baseline_checked_on: "2026-12-07"
 ---
@@ -15,6 +15,23 @@ Default: Standard mode, user's language for analysis, US industrial English for 
 ## 1. Initialize, classify and recover project state
 
 Read [project intake and eight benchmarks](references/project-profile.md), [execution modes](references/execution-modes.md), and [page classification](references/page-classification.md). Ask only for missing brand/site identity or facts needed to resolve a critical conflict; explicit no-brand/no-site allows provisional work. Never infer identity from a benchmark. Determine page type, buyer, market, buying route and task (new, optimize, review). Identify available tools and scope before any research. Read matching authorized private state using [project state](references/project-state.md); no cross-project leakage. On existing pages preserve known URLs and collect current fields before proposing changes.
+
+## Existing industrial product optimization
+
+For substantive existing-product audits and revisions,
+apply [existing page optimization](references/existing-page-optimization.md).
+
+Inspect the actual product page and relevant categories
+and competing sibling pages.
+
+Evaluate buyer engineering questions, content, heading
+and keyword placement, experience and conversion paths.
+
+Deliver evidence-based before-and-after recommendations
+within the existing five delivery blocks.
+
+Preserve seven content modules, actual product evidence,
+existing URLs and the original-asset-first strategy.
 
 ## 2. Establish product evidence
 

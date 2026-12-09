@@ -132,3 +132,19 @@ editorial or factual blockers. Template options are not actual findings.
 
 Without data access or a follow-up assignment, leave observations unknown and do
 not imply monitoring.
+
+## Existing article optimization (if applicable)
+
+- Actual page URL, checked date and evidence scope:
+- Current metadata and unknown backend settings:
+- Current and proposed heading tree:
+- Keyword placement and ownership:
+- Reader questions, answers and material gaps:
+- Preserved content and proposed replacements:
+- Desktop and mobile evidence:
+- Unverified visual and interaction dimensions:
+- Conversion or reader next-step findings:
+- Benchmark methods and target locations:
+- Before-and-after recommendations:
+- Implementation locations and priorities:
+- Verification requirements and measured outcome limits:

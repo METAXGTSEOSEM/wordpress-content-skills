@@ -150,3 +150,18 @@ When access is incomplete, deliver a scoped audit or
 clearly labeled proposed architecture.
 
 Never present a hypothetical site structure as observed.
+
+## Existing-page experience and category inspection
+
+Apply [existing page optimization](existing-page-optimization.md).
+
+Use actual rendered evidence for visual findings.
+
+Separate desktop and mobile coverage and record
+tested versus untested interactions.
+
+Map reader questions to category content,
+discovery paths and decision support.
+
+Do not present sampled inspection as a
+complete website experience audit.

@@ -36,3 +36,13 @@ Private ledger delta or verified save / revision and conflict notes:
 Behavior test status (if applicable):
 Unresolved issues and next action:
 Publishing recommendation and authorization (separate):
+
+Existing-page optimization scope (if applicable):
+Actual page and rendering evidence / checked date:
+Buyer-question coverage and material gaps:
+Current and proposed headings / keyword placement:
+Observed experience and unverified dimensions:
+Conversion path / interaction evidence:
+Before-and-after recommendations:
+Implementation locations / dependencies / risks:
+Proposed versus verified changes and observed outcomes:

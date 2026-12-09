@@ -33,6 +33,25 @@ Material unresolved templating requires REWORK.
 Do not report completed independent review when only
 same-assistant self-review was performed.
 
+
+**Existing-page optimization responsibilities**
+
+Apply [existing page optimization](existing-page-optimization.md).
+
+Researchers capture actual page evidence and scope.
+
+Writers preserve useful existing material and
+respect the authorized revision scope.
+
+Search reviewers inspect heading and keyword placement.
+
+Final reviewers check reader-question coverage,
+supported findings and actionable replacement content.
+
+Visual, interaction and conversion findings must
+remain within the available evidence scope.
+
+
 ## Researcher
 
 Inputs: brief, content type, audience notes, cluster map, keyword plan, business material, available research tools, and policy sources.

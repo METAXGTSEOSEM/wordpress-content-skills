@@ -25,3 +25,19 @@ without forcing artificial variation.
 
 No fixed semantic score, entity count or originality
 percentage establishes search quality.
+
+## Existing-page heading and keyword placement
+
+Apply [existing page optimization](existing-page-optimization.md).
+
+Capture observed headings and metadata.
+
+Provide exact proposed replacements and keyword
+placement at actual page locations.
+
+Distinguish public metadata from CMS settings.
+
+Preserve existing URLs and supported ownership.
+
+Do not treat focus-keyword plugin scores
+or keyword repetition as ranking requirements.

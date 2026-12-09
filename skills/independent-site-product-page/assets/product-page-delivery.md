@@ -20,6 +20,16 @@ Relevant sibling comparison scope / product-specific information gain:
 Ownership conflicts (URL, intent, evidence, scope, risk, action):
 Relevant policy source IDs, checked dates and verification status:
 
+### Existing-page findings (when applicable)
+
+Actual page inspection / checked date / scope:
+Current headings and metadata / unknown backend fields:
+Customer questions / current answers / material gaps:
+Observed experience / viewport / evidence limitations:
+Actual conversion route / tested or untested interactions:
+Benchmark methods and target locations:
+Priority findings and affected page sections:
+
 ## 2. WordPress content (publication language)
 
 ### Product Title
@@ -130,6 +140,10 @@ Originality status / repeated patterns found / material rewrites:
 Research application verification / remaining limitations:
 Missing information, unresolved findings and publishing recommendation:
 Existing page changes (original, proposed, reason):
+Current-versus-proposed heading and keyword placement:
+Implementation locations / shared-template risk:
+Priorities / dependencies / verification requirements:
+Actual implementation and measured outcome status:
 Private ledger update proposal or verified authorized save:
 
 Keep audit and final review concise; detailed records stay in private workspace. No separate public review text, fabricated checks or implied publishing permission.

@@ -1,4 +1,4 @@
 interface:
   display_name: "Independent-site articles"
-  short_description: "Evidence-based articles with editing and independent review."
-  default_prompt: "Use $independent-site-article to research, write, edit, and independently review an English article for my website and target market."
+  short_description: "Article production and existing-page optimization."
+  default_prompt: "Use $independent-site-article to create or optimize an article. Follow interactive approval stages for new articles, or inspect existing pages and deliver scoped evidence-based improvements."

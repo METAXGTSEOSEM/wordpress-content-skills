@@ -99,3 +99,16 @@ one.
 - Every image has a purpose, caption, alt text and rights status.
 - Length, image count and actual length have a recorded basis and variance note.
 - Schema matches visible content and does not duplicate plugin output.
+
+## Existing-page SEO and headings
+
+Apply [existing page optimization](existing-page-optimization.md)
+for substantive existing-article optimization.
+
+Separate observed metadata from unknown backend settings.
+
+Deliver current-versus-proposed heading trees,
+SEO fields and exact keyword placement.
+
+Preserve supported ownership, existing URL value
+and valid citations.

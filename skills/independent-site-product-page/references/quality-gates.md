@@ -160,3 +160,23 @@ Do not grant visual verification to an asset
 that has not been produced or inspected.
 
 Preserve all existing editorial and publishing gates.
+
+## Existing-page optimization acceptance
+
+Apply [existing page optimization](existing-page-optimization.md)
+to substantive existing-product assignments.
+
+Verify applicable page evidence, customer-question
+coverage, heading and keyword placement, supported
+content revisions and experience recommendations.
+
+Check concrete before-and-after changes, locations,
+priority and verification methods.
+
+Keep observed findings separate from hypotheses.
+
+Distinguish recommendation delivery from
+actual implementation and measured outcomes.
+
+Preserve original evidence, image, language,
+independent-review and publishing requirements.
