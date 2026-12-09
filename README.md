@@ -58,7 +58,7 @@ Case studies and UI/UX improvements remain planned as separate modules.
 
 
 The `cluster-architecture` module is available on `main` as a `0.4.1` preview.
-The `independent-site-product-page` module is available on `main` as a `0.7.0` preview, based on Product Page Workflow V3.3.
+The `independent-site-product-page` module is available on `main` as a `0.7.1` preview, based on Product Page Workflow V3.3.
 The latest tagged release is still `v1.5.0`.
 
 **Repository:** [METAXGTSEOSEM/wordpress-content-skills](https://github.com/METAXGTSEOSEM/wordpress-content-skills).
@@ -318,7 +318,7 @@ or explore the
 
 **Skill:** `independent-site-product-page`
 
-**Version:** `0.7.0 preview`
+**Version:** `0.7.1 preview`
 
 **Workflow:** `V3.3 Universal`
 
@@ -383,8 +383,20 @@ outside the distributed Skill.
 
 Retain all supplied-image SEO records in their original order.
 
-For required new or edited visuals, deliver direct
-asset instructions and separate copy-ready Markdown
+Use an original-asset-first strategy by default.
+
+Prioritize suitable supplied photographs and
+verified technical material.
+
+Recommend additional real assets only for material
+visual gaps.
+
+Do not automatically provide AI image prompts during
+routine product-page production.
+
+When generation or editing prompts are explicitly
+requested or authorized, deliver direct asset
+instructions and separate copy-ready Markdown
 prompts or appropriate real-production briefs.
 
 Preserve actual equipment geometry and documented
@@ -466,7 +478,7 @@ underlying files.
 | :--- | :--- | :--- | :--- |
 | **Articles** | **Available · v1.7.0** | [`independent-site-article`](skills/independent-site-article/SKILL.md) | Type-aware articles with audience calibration, cluster and keyword planning, cannibalization checks, SEO / GEO delivery, image planning, evidence checks, language editing, and final review. |
 | **Cluster architecture** | **Available · v0.4.1 preview** | [`cluster-architecture`](skills/cluster-architecture/SKILL.md) | Site inventory, topic clusters, pillar roles, cannibalization, content gaps, priorities and internal-link plans. |
-| **Product pages** | **Available · v0.7.0 preview** | [`independent-site-product-page`](skills/independent-site-product-page/SKILL.md) | Industrial product research, evidence-driven naming, benchmark application, editorial originality, product-specific information gain, SEO and AI search, keyword ownership, CRO, image SEO and independent review. |
+| **Product pages** | **Available · v0.7.1 preview** | [`independent-site-product-page`](skills/independent-site-product-page/SKILL.md) | Industrial product research, evidence-driven naming, benchmark application, editorial originality, product-specific information gain, SEO and AI search, keyword ownership, CRO, image SEO and independent review. |
 | **Case studies** | Planned | Not released | Customer permission, project evidence, measured outcomes, narrative, and attribution review. |
 | **UI/UX improvements** | Planned | Not released | Existing-site audit, page structure, design handoff, responsive behavior, and implementation QA. |
 

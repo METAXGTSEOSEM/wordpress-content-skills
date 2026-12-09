@@ -2,6 +2,26 @@
 
 ## Unreleased
 
+### Product Page Skill v0.7.1
+
+- Adopt an original-asset-first default strategy.
+- Preserve all mandatory supplied-image filenames,
+  contextual ALT and applicable detail descriptions.
+- Limit additional visual recommendations to material
+  technical, buyer-information or page-quality gaps.
+- Require explicit activation for AI generation
+  and detailed editing prompt delivery.
+- Prevent inactive optional prompts from causing
+  unnecessary REWORK or lengthy output.
+- Preserve full visual quality requirements when
+  prompt delivery is activated.
+- Preserve the common visual rules, Article v1.7.0,
+  Cluster Architecture v0.4.1, Product Workflow V3.3,
+  seven content modules and five delivery blocks.
+- Preserve all 91 benchmark URLs, existing CSV schemas,
+  repository release v1.5.0 and existing automation.
+- Actual host behavior remains NOT_RUN.
+
 ### Interactive editorial and visual asset delivery
 
 - Upgrade Article Skill to v1.7.0.

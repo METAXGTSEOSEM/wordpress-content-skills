@@ -117,29 +117,46 @@ reported scope to hide an unmet user requirement.
 Preserve independent review, factual evidence and
 original publication gates.
 
-## Detailed visual asset acceptance
+## Conditional visual asset acceptance
 
-Apply [visual asset delivery](visual-asset-delivery.md)
-to required new, replacement and edited image plans.
+Apply the Product-specific activation rules in
+[visual asset delivery](visual-asset-delivery.md).
 
-Verify direct instructions and per-image copy-ready
-Markdown prompts or appropriate real-production briefs.
+For routine product-page work, verify all mandatory
+supplied-image SEO records, including recommended
+filenames, contextual ALT and applicable detail
+titles and descriptions.
 
-Verify relevant visual constraints, recommended
-ratios, dimensions, filenames and ALT.
+Confirm suitable original assets were prioritized.
 
-Preserve actual-product identity and authentic
-product evidence requirements.
+Review material visual gaps and concise acquisition
+or photography recommendations when applicable.
 
-Use REWORK for missing required visual planning
-deliverables.
+Do not require AI-generation or editing prompts
+when the user has not activated prompt delivery.
 
-Do not require unnecessary regeneration of
-existing suitable product photographs.
+The absence of non-requested prompts is not REWORK.
+
+When prompt delivery is activated, verify the
+required direct instructions, individually
+copyable Markdown prompts or appropriate
+real-production briefs.
+
+Verify applicable camera, composition, visual
+constraints, ratios, dimensions, filenames and ALT.
+
+Use REWORK for incomplete activated visual
+deliverables, not for intentionally inactive
+prompt generation.
+
+Never waive existing factual, authentic-evidence,
+rights, image mapping or independent-review
+requirements.
+
+Keep actual visual verification separate from
+image-plan completeness.
 
 Do not grant visual verification to an asset
 that has not been produced or inspected.
 
-Keep actual image verification separate from
-image-plan completeness and preserve the existing
-editorial and publishing gates.
+Preserve all existing editorial and publishing gates.

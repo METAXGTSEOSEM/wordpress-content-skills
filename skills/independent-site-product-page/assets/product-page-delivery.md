@@ -82,10 +82,24 @@ stem and mark the extension as unconfirmed.
 
 Mark genuinely empty ALT explicitly in working records; never confuse missing and intentionally empty. Record rights, asset comparison scope and existing URL protection in private ledger.
 
-### Required new visual assets
+### Optional material visual gaps
 
-For required new, replacement or edited assets,
-provide individual records under visual-asset-delivery.md.
+Include this subsection only when additional
+assets materially improve the requested page.
+
+For each gap, state the required real asset,
+purpose, placement, preferred viewpoint and
+important visible details.
+
+Do not automatically provide generation prompts.
+
+### Activated visual prompt delivery
+
+Include only when generation or editing prompts
+are explicitly requested or authorized under
+visual-asset-delivery.md.
+
+For each applicable asset, provide:
 
 - Image ID, placement, purpose and status.
 - Direct asset instruction.
@@ -96,9 +110,11 @@ provide individual records under visual-asset-delivery.md.
 - Actual or unconfirmed extension.
 - Contextual ALT and verification status.
 
-Provide a compact summary within Block 4.
+Provide a compact summary when this scope applies.
 
-Preserve all supplied-image SEO records above.
+Omit inactive optional visual subsections.
+
+Preserve all mandatory supplied-image SEO records above.
 
 Do not present planned or generated imagery
 as authenticated product evidence.
