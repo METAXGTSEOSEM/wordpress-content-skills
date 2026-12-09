@@ -3,6 +3,11 @@
 ## Version
 
 - Article ID and mode:
+- Editorial stage and actual approval history:
+- Selected title and outline revision:
+- Explicit one-shot authorization, if applicable:
+- Final manuscript consistency with approved direction:
+- Material changes and reconciliation status:
 - Content type and selection rationale:
 - Primary reader and decision authority:
 - Draft path, version, and available hash:
@@ -84,6 +89,13 @@ A total score cannot offset them.
 - Image plan: number, purpose, placement, original filename
   when available, recommended filename, caption, contextual
   ALT, source, rights and status.
+- Direct asset instruction completeness:
+- Per-image Markdown prompt or production brief:
+- Camera/viewpoint/composition suitability:
+- Visual constraints and technical fidelity:
+- Recommended ratio and resolution:
+- Actual asset status and verification limits:
+- Supplemental Markdown records and image-ID mapping:
 - Filename and ALT completeness:
 - Unknown extensions and provisional image descriptions:
 - Existing published media URL protection:

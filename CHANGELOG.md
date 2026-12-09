@@ -2,6 +2,41 @@
 
 ## Unreleased
 
+### Interactive editorial and visual asset delivery
+
+- Upgrade Article Skill to v1.7.0.
+- Upgrade Product Page Skill to v0.7.0.
+- Make new-article production interactive by default:
+  researched title options, user selection, tree outline,
+  outline approval and authorized manuscript production.
+- Include target reader, decision task, search intent,
+  editorial angle and candidate keyword for each title.
+- Preserve fixed-title, outline-only, targeted revision,
+  review-only and explicit one-shot workflows.
+- Track actual editorial approvals and material changes.
+- Align researcher, writer and independent reviewer roles
+  with the current authorized editorial stage.
+- Add two-layer visual asset delivery to Article and Product:
+  direct asset instructions and individual copy-ready
+  Markdown prompts or suitable production briefs.
+- Include applicable camera, perspective, composition,
+  detail, lighting, visual quality and typography guidance.
+- Add adaptive aspect ratios and recommended pixel dimensions.
+- Preserve actual equipment identity and technical fidelity.
+- Preserve per-image filenames, contextual ALT, rights,
+  original asset order and existing published media URLs.
+- Distinguish complete image planning from actual image
+  production and visual verification.
+- Keep both visual asset references standalone-installable,
+  with matching common rules and workflow-specific guidance.
+- Preserve existing image CSV schemas, Product Workflow
+  V3.3, seven Product modules, five Product delivery blocks,
+  Cluster Architecture v0.4.1, all 91 benchmark URLs,
+  shared resources and existing automation.
+- Keep repository release v1.5.0 unchanged.
+- Actual host behavior and image-generation quality
+  testing remain NOT_RUN.
+
 ### Three-Skill reliability maintenance
 
 - Upgrade Product Page Skill to v0.6.2.

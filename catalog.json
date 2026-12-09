@@ -9,9 +9,9 @@
       "id": "independent-site-article",
       "title": "Articles",
       "status": "available",
-      "version": "1.6.2",
+      "version": "1.7.0",
       "path": "skills/independent-site-article",
-      "scope": "Blog articles, buying guides, educational content, and existing-article review."
+      "scope": "Interactive title selection, tree-outline approval, evidence-based articles, buying guides, educational content, visual asset planning and existing-article review."
     },
     {
       "id": "cluster-architecture",
@@ -25,9 +25,9 @@
       "id": "independent-site-product-page",
       "title": "Product pages",
       "status": "available",
-      "version": "0.6.2",
+      "version": "0.7.0",
       "path": "skills/independent-site-product-page",
-      "scope": "Evidence-based industrial product pages, official search and AI policies, keyword ownership, technical specifications, buyer conversion, internal links, image SEO and language review."
+      "scope": "Evidence-based industrial product pages, official search and AI policies, keyword ownership, technical specifications, buyer conversion, internal links, image SEO, visual asset planning and language review."
     },
     {
       "id": "independent-site-case-study",

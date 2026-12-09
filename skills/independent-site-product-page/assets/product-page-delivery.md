@@ -82,6 +82,27 @@ stem and mark the extension as unconfirmed.
 
 Mark genuinely empty ALT explicitly in working records; never confuse missing and intentionally empty. Record rights, asset comparison scope and existing URL protection in private ledger.
 
+### Required new visual assets
+
+For required new, replacement or edited assets,
+provide individual records under visual-asset-delivery.md.
+
+- Image ID, placement, purpose and status.
+- Direct asset instruction.
+- Individual copy-ready Markdown prompt or
+  appropriate real-production brief.
+- Recommended ratio and pixel dimensions.
+- Original and recommended filename.
+- Actual or unconfirmed extension.
+- Contextual ALT and verification status.
+
+Provide a compact summary within Block 4.
+
+Preserve all supplied-image SEO records above.
+
+Do not present planned or generated imagery
+as authenticated product evidence.
+
 ## 5. Final review (private)
 
 Editorial decision / evidence decision:

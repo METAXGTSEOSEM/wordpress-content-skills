@@ -52,3 +52,24 @@ individual copy-ready records.
 
 The filename and ALT are mandatory delivery fields,
 not optional private research notes.
+
+## Detailed visual asset delivery
+
+Apply [visual asset delivery](visual-asset-delivery.md)
+for required new, replacement or edited visuals.
+
+Provide a direct asset instruction and an individually
+copyable Markdown generation or editing prompt when
+appropriate.
+
+For imagery that requires authentic evidence,
+provide a suitable real-production brief instead.
+
+Do not force generation for an existing usable
+product photograph.
+
+Keep supplemental Markdown image records associated
+with the existing image IDs and preserve image-seo.csv.
+
+Check actual produced visuals before claiming
+visual verification.
