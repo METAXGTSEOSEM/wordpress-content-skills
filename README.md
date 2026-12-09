@@ -50,20 +50,23 @@ fact-checking, SEO content review, and generative engine optimization (GEO) /
 AI search considerations.
 
 Product pages are available as a standalone preview module on main.
-Case studies and UI/UX improvements remain planned as separate modules.
+Case studies and full UI/UX implementation remain planned
+as separate modules. Existing-page experience review and
+category optimization are supported within the current
+three installable Skills.
 
 **Current release:** `1.5.0` · **Available modules:** `3` · **License:** MIT
 
 **Global Benchmark Library:** [Browse all benchmark websites](shared/benchmarks/BENCHMARK-WEBSITES.md) | [CSV registry](shared/benchmarks/benchmark-registry.csv)
 
 
-The `cluster-architecture` module is available on `main` as a `0.4.1` preview.
-The `independent-site-product-page` module is available on `main` as a `0.7.1` preview, based on Product Page Workflow V3.3.
+The `cluster-architecture` module is available on `main` as a `0.5.0` preview.
+The `independent-site-product-page` module is available on `main` as a `0.8.0` preview, based on Product Page Workflow V3.3.
 The latest tagged release is still `v1.5.0`.
 
 **Repository:** [METAXGTSEOSEM/wordpress-content-skills](https://github.com/METAXGTSEOSEM/wordpress-content-skills).
 The article Skill keeps its existing ID, `independent-site-article`, and is now
-version `1.7.0`.
+version `1.8.0`.
 
 The workflow produces a manuscript, cluster and keyword plans, an SEO/GEO
 delivery sheet, an image plan and WordPress publishing fields. It runs in a
@@ -174,7 +177,7 @@ invocation. On other compatible hosts, use the Skill name directly.
 
 **Skill:** `independent-site-article`
 
-**Version:** `1.7.0`
+**Version:** `1.8.0`
 
 **Use when:** Creating a new article or optimizing an existing WordPress article.
 
@@ -264,10 +267,10 @@ or explore the
 
 **Skill:** `cluster-architecture`
 
-**Version:** `0.4.1 preview`
+**Version:** `0.5.0 preview`
 
-**Use when:** Planning site architecture, topic clusters, content priorities
-or internal links before producing individual pages.
+**Use when:** Planning site architecture, topic clusters, content priorities,
+internal links or optimizing existing category pages.
 
 ```text
 Use $cluster-architecture to audit and optimize my website's
@@ -310,6 +313,18 @@ Do not invent URLs, search metrics, rankings or traffic data.
 Do not write the article manuscript or modify the live website.
 ```
 
+### Existing category-page optimization
+
+Inspect actual categories and related pages.
+
+Deliver applicable category SEO fields, heading trees,
+keyword placement, customer questions, requested copy,
+navigation, experience and conversion recommendations.
+
+Preserve actual taxonomy and URL value.
+
+See [category optimization rules](skills/cluster-architecture/references/existing-page-optimization.md).
+
 Read the [Cluster Architecture Skill](skills/cluster-architecture/SKILL.md)
 or explore the
 [synthetic cluster example](examples/cluster-architecture-small-site/README.md).
@@ -318,7 +333,7 @@ or explore the
 
 **Skill:** `independent-site-product-page`
 
-**Version:** `0.7.1 preview`
+**Version:** `0.8.0 preview`
 
 **Workflow:** `V3.3 Universal`
 
@@ -476,9 +491,9 @@ underlying files.
 
 | Workflow | Status | Installable Skill | Scope |
 | :--- | :--- | :--- | :--- |
-| **Articles** | **Available · v1.7.0** | [`independent-site-article`](skills/independent-site-article/SKILL.md) | Type-aware articles with audience calibration, cluster and keyword planning, cannibalization checks, SEO / GEO delivery, image planning, evidence checks, language editing, and final review. |
-| **Cluster architecture** | **Available · v0.4.1 preview** | [`cluster-architecture`](skills/cluster-architecture/SKILL.md) | Site inventory, topic clusters, pillar roles, cannibalization, content gaps, priorities and internal-link plans. |
-| **Product pages** | **Available · v0.7.1 preview** | [`independent-site-product-page`](skills/independent-site-product-page/SKILL.md) | Industrial product research, evidence-driven naming, benchmark application, editorial originality, product-specific information gain, SEO and AI search, keyword ownership, CRO, image SEO and independent review. |
+| **Articles** | **Available · v1.8.0** | [`independent-site-article`](skills/independent-site-article/SKILL.md) | Type-aware articles with audience calibration, cluster and keyword planning, cannibalization checks, SEO / GEO delivery, image planning, evidence checks, language editing, and final review. |
+| **Cluster architecture** | **Available · v0.5.0 preview** | [`cluster-architecture`](skills/cluster-architecture/SKILL.md) | Site inventory, topic clusters, pillar roles, cannibalization, content gaps, priorities and internal-link plans. |
+| **Product pages** | **Available · v0.8.0 preview** | [`independent-site-product-page`](skills/independent-site-product-page/SKILL.md) | Industrial product research, evidence-driven naming, benchmark application, editorial originality, product-specific information gain, SEO and AI search, keyword ownership, CRO, image SEO and independent review. |
 | **Case studies** | Planned | Not released | Customer permission, project evidence, measured outcomes, narrative, and attribution review. |
 | **UI/UX improvements** | Planned | Not released | Existing-site audit, page structure, design handoff, responsive behavior, and implementation QA. |
 
@@ -705,3 +720,35 @@ python3 scripts/sync_benchmarks.py --check
 
 Candidate registration is not a verified website audit or proof of
 search ranking, traffic, conversion or AI citation performance.
+
+## Existing-page optimization intelligence
+
+The three available Skills support existing-page
+improvement within their respective responsibilities.
+
+- Article: existing articles and reader decisions.
+- Product: industrial product pages and buyer decisions.
+- Cluster: architecture and existing category optimization.
+
+Substantive work starts with actual page inspection.
+
+Deliver applicable current-versus-proposed SEO fields,
+headings, keyword placement, customer-question coverage,
+content improvements, page experience, conversion
+recommendations and implementation guidance.
+
+Use relevant methods from the existing benchmark library.
+
+Distinguish actual observations, measured findings,
+proposed changes and verified implementation.
+
+Preserve existing Article approval stages, Product
+original-asset-first rules and publishing authorization.
+
+Standalone references:
+
+- [Article optimization](skills/independent-site-article/references/existing-page-optimization.md)
+- [Product optimization](skills/independent-site-product-page/references/existing-page-optimization.md)
+- [Cluster and category optimization](skills/cluster-architecture/references/existing-page-optimization.md)
+
+No independent UI/UX implementation module is added.

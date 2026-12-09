@@ -44,9 +44,19 @@ The Product Skill remains an industrial product workflow.
 Do not assume it supports general consumer-commerce
 product production.
 
-For category pages, service pages, case studies,
-navigation changes and unsupported product types,
-record the appropriate planning task and evidence needs.
+For supported category-page optimization, retain
+the assignment within cluster-architecture and apply
+[existing page optimization](existing-page-optimization.md).
+
+Deliver applicable category SEO fields, heading structure,
+keyword placement and requested category copy.
+
+For standalone service pages, case studies, full UI/UX
+implementation and unsupported product types,
+record planning tasks and evidence needs.
+
+Navigation recommendations remain architecture work
+unless separately authorized for implementation.
 
 Do not claim an unavailable Skill has been executed.
 

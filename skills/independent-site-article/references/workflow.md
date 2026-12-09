@@ -28,6 +28,8 @@ Choose the requested mode:
 - Explicit one-shot production: complete the requested
   stages without interactive pauses.
 - Revision: read the existing article and preserve useful material.
+  Apply [existing page optimization](existing-page-optimization.md)
+  to substantive existing-page optimization.
 - Review only: report findings without rewriting unless requested.
 - Outline only: deliver an outline and evidence, not a full manuscript.
 
@@ -126,9 +128,12 @@ generation as drafting authorization.
 
 ## Draft v1
 
-Verify the recorded outline approval, supplied
-approved outline or explicit one-shot authorization
-before assigning manuscript production.
+For interactive new-article production, verify
+outline approval, supplied approved outline with
+drafting authorization, or explicit one-shot authorization.
+
+For existing-article revisions, verify the authorized
+revision scope without imposing new-article approval gates.
 
 The writer uses the brief, content type, audience notes, cluster map, keyword plan, outline, and evidence. Put important figures, specifications, standards, comparisons, cases, captions, and commercial claims in the claim record. Match the CTA to the type, reader authority and business model.
 

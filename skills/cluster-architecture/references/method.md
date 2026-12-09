@@ -284,3 +284,21 @@ traffic projections, conversion forecasts or ROI.
 
 Preserve the existing high, medium, low and unknown
 priority values with explicit reasons.
+
+## Category optimization and architecture boundaries
+
+Apply [existing page optimization](existing-page-optimization.md)
+for requested category-page optimization.
+
+Preserve existing inventory and keyword ownership.
+
+Assess relevant page overlap before changing targets.
+
+Deliver scoped proposed category fields, copy,
+headings, keyword placement and implementation guidance.
+
+Preserve all controlled CSV values and schemas.
+
+Architecture approval and proposed category copy
+do not establish live implementation, technical success
+or independent editorial approval.

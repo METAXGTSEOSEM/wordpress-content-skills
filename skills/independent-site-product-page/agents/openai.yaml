@@ -1,4 +1,4 @@
 interface:
   display_name: "Product pages"
   short_description: "Industrial product pages, evidence, search and image SEO."
-  default_prompt: "Use $independent-site-product-page to execute Product Page Workflow V3.2 for my brand and website. Ask only for missing project inputs, classify and audit the product, and deliver seven sections including FAQ, copy-ready SEO fields, internal links, all image ALT and an honest final review."
+  default_prompt: "Use $independent-site-product-page to execute Product Page Workflow V3.3 for my brand and website. Ask only for missing project inputs, classify the product, inspect existing pages when applicable, and deliver seven sections including FAQ, copy-ready SEO fields, internal links, all image ALT and an honest final review."

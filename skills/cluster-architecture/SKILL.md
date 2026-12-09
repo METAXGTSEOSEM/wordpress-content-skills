@@ -5,9 +5,11 @@ description: >
   pages, page roles, cannibalization decisions, content gaps, internal links and
   next-page priorities. Use before content production and hand supported
   assignments to the appropriate article or industrial product workflow.
+  Also audit and optimize existing category pages with keyword placement,
+  reader decision support and evidence-based layout recommendations.
 license: MIT
 metadata:
-  version: "0.4.1"
+  version: "0.5.0"
   policy_baseline_checked_on: "2026-11-21"
 ---
 
@@ -73,6 +75,25 @@ Distinguish business taxonomy, navigation hierarchy,
 URL hierarchy, content clusters and internal-link relationships.
 
 Reuse authorized project context and disclose access limits.
+
+## Existing-page and category optimization
+
+Apply [existing page optimization](references/existing-page-optimization.md)
+to substantive existing-page and category assignments.
+
+Keep site-wide inspection proportionate and
+distinguish sampled findings from complete coverage.
+
+For category optimization, inspect the actual
+category and relevant related pages.
+
+Deliver applicable category SEO fields, headings,
+keyword placement, customer-question coverage,
+requested copy, layout and conversion recommendations,
+before-and-after changes and verification guidance.
+
+Do not write full article manuscripts or industrial
+product detail copy in this workflow.
 
 ## 2. Build the inventory
 
@@ -335,6 +356,12 @@ Review gate:
 - Proposed downstream assignments fit actual page roles
   and supported Skill capabilities.
 - The report does not claim ranking, traffic, AI citation or publishing results.
+- Applicable existing-page and category deliverables
+  follow existing-page-optimization.md.
+- Proposed category copy, design recommendations and
+  actual implementation remain distinct.
+- Customer-question, visual and conversion findings
+  stay within the actual evidence scope.
 
 Decision:
 
@@ -376,8 +403,15 @@ Route supported article assignments to
 Route supported industrial product detail assignments to
 `independent-site-product-page`.
 
-Keep category, service, case-study, navigation and other
-unsupported assignments as explicit planning tasks.
+Handle supported category-page optimization directly
+under existing-page-optimization.md.
+
+Keep standalone service, case-study, full UI/UX
+implementation and other unsupported production
+assignments as explicit planning tasks.
+
+Navigation recommendations remain within the
+existing architecture planning scope.
 
 Provide the relevant project context, page role, intent,
 keyword ownership, evidence, benchmark observations,

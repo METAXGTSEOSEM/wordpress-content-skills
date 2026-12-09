@@ -130,3 +130,24 @@ Use `link-plan.csv`. Record verified links, pending links and missing targets.
 - Proposed URLs are not live pages:
 - Missing metadata stays unknown:
 - No traffic, ranking, volume or AI-citation result is claimed:
+
+## Existing category optimization (if applicable)
+
+- Actual URL / page role / checked date:
+- Page evidence and access limits:
+- Current metadata / unknown backend settings:
+- Actual category membership and relationships:
+- Primary intent / focus keyword / ownership:
+- Current and proposed heading tree:
+- Exact keyword placement:
+- Customer questions / answers / gaps:
+- Proposed category copy and SEO fields:
+- Listing / navigation / selection findings:
+- Desktop and mobile evidence:
+- Actual conversion or reader next-step path:
+- Benchmark methods / intended target locations:
+- Before-and-after recommendations:
+- Implementation priorities / dependencies / risks:
+- Factual and language review scope:
+- Proposed versus verified implementation:
+- Post-change verification and outcome limits:

@@ -2,6 +2,36 @@
 
 ## Unreleased
 
+### Existing-page optimization intelligence
+
+- Upgrade Article to v1.8.0.
+- Upgrade Product Page to v0.8.0.
+- Upgrade Cluster Architecture to v0.5.0.
+- Add standalone existing-page optimization references
+  with consistent common evidence requirements.
+- Require actual page inspection for substantive work.
+- Add customer-question and decision-support audits.
+- Add current-versus-proposed headings, SEO fields
+  and exact keyword placement.
+- Distinguish public metadata from CMS backend settings.
+- Add scoped page experience and conversion review.
+- Support existing category optimization within Cluster.
+- Add actionable before-and-after recommendations
+  and post-change verification methods.
+- Apply the existing benchmark library to content,
+  architecture, visual and commercial objectives.
+- Preserve Article new-content approval stages.
+- Clarify existing-article revision authorization.
+- Preserve Product original-asset-first strategy.
+- Correct Product interface reference from V3.2 to V3.3.
+- Preserve seven Product modules and five delivery blocks.
+- Preserve all 91 benchmark URLs, shared resources,
+  existing CSV contracts and automation.
+- Preserve repository release v1.5.0 and the three
+  existing installable Skills.
+- Actual host behavior, live visual audits and
+  conversion-effect testing remain NOT_RUN.
+
 ### Product Page Skill v0.7.1
 
 - Adopt an original-asset-first default strategy.
