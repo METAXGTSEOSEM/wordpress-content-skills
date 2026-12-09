@@ -116,3 +116,30 @@ reported scope to hide an unmet user requirement.
 
 Preserve independent review, factual evidence and
 original publication gates.
+
+## Detailed visual asset acceptance
+
+Apply [visual asset delivery](visual-asset-delivery.md)
+to required new, replacement and edited image plans.
+
+Verify direct instructions and per-image copy-ready
+Markdown prompts or appropriate real-production briefs.
+
+Verify relevant visual constraints, recommended
+ratios, dimensions, filenames and ALT.
+
+Preserve actual-product identity and authentic
+product evidence requirements.
+
+Use REWORK for missing required visual planning
+deliverables.
+
+Do not require unnecessary regeneration of
+existing suitable product photographs.
+
+Do not grant visual verification to an asset
+that has not been produced or inspected.
+
+Keep actual image verification separate from
+image-plan completeness and preserve the existing
+editorial and publishing gates.

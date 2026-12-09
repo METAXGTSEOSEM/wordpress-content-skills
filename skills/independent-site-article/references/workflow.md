@@ -20,17 +20,42 @@ in the installed Skill.
 
 Choose the requested mode:
 
-- New article: research the topic, agree on direction, then write.
+- New article: research, present multiple title options,
+  await title selection, deliver a tree outline, await
+  outline approval, then write.
+- Title selection only: deliver researched title options
+  and target-reader information.
+- Explicit one-shot production: complete the requested
+  stages without interactive pauses.
 - Revision: read the existing article and preserve useful material.
 - Review only: report findings without rewriting unless requested.
 - Outline only: deliver an outline and evidence, not a full manuscript.
 
-Select one primary content type from `content-types.md` and record it in the brief. The type determines the reader's job, required content
-coverage, evidence and appropriate next step, not a fixed outline. Do not use a fixed word count as the framework.
+Evaluate relevant candidate content types from
+`content-types.md` during title research.
+
+After the title is selected or explicitly fixed, record
+one primary content type in the brief before finalizing
+the selected article's outline.
+
+The type determines the reader's job, required content
+coverage, evidence and appropriate next step, not a
+fixed outline.
+
+Do not use a fixed word count as the framework.
 
 Confirm the primary reader role and decision authority, competitor URL or brand if supplied, existing pages or sitemap, keyword assets, and image assets. Read `audience-and-voice.md` and `cluster-and-keywords.md`.
 
 English is the default for content and working documents. An explicit language request overrides it. Ask about missing context when it would change the work; do not require every optional brief field.
+
+Apply [editorial stage gates](editorial-stage-gates.md).
+
+Keep candidate title plans provisional until the
+user selects the direction.
+
+Complete the selected article's intent, keyword
+ownership, evidence and content-type decisions
+before finalizing its outline.
 
 ## Cluster and keyword plan
 
@@ -90,7 +115,20 @@ role without imposing fixed headings or section order. Verify internal-link targ
 
 After the outline, set a provisional content-length range and image-count plan before Draft v1. Use English words for English output and Chinese characters only for Chinese output. Record the basis. Do not set the range after drafting to fit the finished article.
 
+Deliver the selected article outline as a hierarchical
+tree under editorial-stage-gates.md.
+
+In interactive mode, stop after outline delivery
+and await explicit user approval.
+
+Do not treat completion of research or outline
+generation as drafting authorization.
+
 ## Draft v1
+
+Verify the recorded outline approval, supplied
+approved outline or explicit one-shot authorization
+before assigning manuscript production.
 
 The writer uses the brief, content type, audience notes, cluster map, keyword plan, outline, and evidence. Put important figures, specifications, standards, comparisons, cases, captions, and commercial claims in the claim record. Match the CTA to the type, reader authority and business model.
 
@@ -164,6 +202,17 @@ Inputs: v3, v2, the brief, evidence, claim records, and prior findings. Recheck 
 Verify:
 
 - The reader's task is answered and the promised value is present.
+- Applicable title and outline approvals or valid scope
+  exceptions are recorded.
+- Material changes to the approved editorial direction
+  have been reconciled.
+- Each required new visual asset has a direct instruction
+  and an individual Markdown prompt or suitable
+  real-production brief.
+- Recommended ratio, dimensions, filename and contextual
+  ALT are complete for the applicable image plan.
+- Actual visual verification is distinguished from
+  planned or uninspected asset status.
 - The selected content type's gate is met; a generic article is not substituted for the chosen type.
 - The opening serves the actual reader and article type
   without a fixed decision-led formula.
@@ -317,3 +366,22 @@ decorative or redundant-image rationale.
 
 A planned image must not be described as already
 inspected, created or uploaded.
+
+## Detailed visual asset delivery
+
+Apply [visual asset delivery](visual-asset-delivery.md).
+
+Provide two-layer asset instructions and separate
+copy-ready Markdown prompts for required new images
+during approved article production or requested
+image planning.
+
+Associate these supplemental Markdown records
+with the existing image-plan.csv image IDs.
+
+Preserve the current image-plan.csv schema.
+
+Check the produced image when actually available.
+
+Record pending production and visual verification
+without claiming the asset has been inspected.

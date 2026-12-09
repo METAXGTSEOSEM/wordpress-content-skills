@@ -3,7 +3,7 @@ name: independent-site-product-page
 description: Create and optimize evidence-based industrial product pages with WordPress, Rank Math, SEO, AI search, buyer-focused content, keyword ownership, and image SEO. Use for new pages or existing product page audits and revisions.
 license: MIT
 metadata:
-  version: "0.6.2"
+  version: "0.7.0"
   workflow_version: "3.3"
   policy_baseline_checked_on: "2026-12-07"
 ---
@@ -114,6 +114,25 @@ mark the unknown information.
 For existing published images, distinguish a recommended
 name from the current live asset URL. Do not rename
 existing assets without authorization.
+
+For required new or replacement images, apply
+[visual asset delivery](references/visual-asset-delivery.md).
+
+Provide direct asset instructions and individual
+copy-ready Markdown prompts or appropriate
+real-production briefs.
+
+Include relevant camera and composition guidance,
+visual constraints, recommended ratio and pixel
+dimensions, filenames and contextual ALT.
+
+Preserve actual-product fidelity and distinguish
+planned or generated illustrations from real evidence.
+
+Place the visual planning records inside the existing
+image SEO delivery block.
+
+Do not add another standalone product content module.
 
 ## 7. Edit, independently review and deliver
 

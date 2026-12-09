@@ -4,7 +4,15 @@
 
 - Article ID:
 - Website and business:
-- Mode: new article / revision / review only / outline only
+- Mode: interactive new article / title selection /
+  explicit one-shot production / revision / review only /
+  outline only
+- Current editorial stage:
+- Title candidates and reader profiles:
+- Selected title and actual user approval:
+- Outline version and actual user approval:
+- Explicit one-shot authorization, if applicable:
+- Pending decisions and invalidated approvals:
 - Content type: awareness / selection / comparison / specification / application / troubleshooting / certification / procurement
 - Primary reader question:
 - Original text or URL:
@@ -44,6 +52,8 @@
 - Source and citation limitations:
 - Proposed original contribution:
 - Title alternatives and selection rationale:
+- Selected title's primary reader and decision task:
+- Approved outline and material change history:
 - Evidence-driven opening and article organization:
 
 ## Recent-article differentiation

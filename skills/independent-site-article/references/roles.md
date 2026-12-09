@@ -6,6 +6,18 @@ Give a delegate its role and the complete inputs needed for that stage. Load onl
 
 **Cross-stage editorial controls**
 
+Apply [editorial stage gates](editorial-stage-gates.md).
+
+The coordinating assistant owns the current stage,
+title selection record and outline approval record.
+
+Delegation does not authorize a later production stage.
+
+Do not interpret a research assignment, proposed title,
+or internal outline as permission to draft the article.
+
+Do not claim user approval that has not been given.
+
 Researchers establish evidence and observed reference methods.
 
 Writers apply those methods without reproducing competitor
@@ -31,7 +43,21 @@ Deliver actual inspected sources and material method applications.
 Build the outline around required content coverage and original
 reader value, not a fixed heading sequence.
 
-Deliver research, source records, an outline, missing evidence, and a credible contribution. Do not invent specifications, volume, or experience. Do not approve publishing.
+During title selection, deliver research, meaningful
+title options, candidate reader profiles, source records
+and relevant evidence limitations.
+
+Develop the detailed outline only for the selected or
+explicitly fixed title, unless one-shot production or
+outline-only work is authorized.
+
+Do not deliver complete outlines for every title option
+unless specifically requested.
+
+Deliver evidence needs and a credible original contribution.
+
+Do not invent specifications, volume, or experience.
+Do not approve publishing.
 
 ## Cluster and keyword planner
 
@@ -47,6 +73,26 @@ Apply cluster-and-keywords.md before recommending
 canonicalization, noindex, consolidation or retirement. Do not treat a competitor's page as a template to copy.
 
 ## Writer
+
+For interactive new-article production, verify the
+selected title and approved outline before drafting.
+
+An explicit one-shot request or a supplied outline
+with drafting authorization may bypass the interactive
+pauses.
+
+Retain the approved audience, intent and editorial
+direction.
+
+Refer material structural changes to the coordinator
+for reconciliation before proceeding.
+
+Do not begin the full manuscript merely because a
+title has been selected.
+
+Apply [visual asset delivery](visual-asset-delivery.md)
+to the required new visual assets during authorized
+production.
 
 Inputs: brief, content type, audience notes, cluster map, keyword plan, SEO/GEO delivery sheet, image plan, outline, research, and evidence.
 
@@ -102,6 +148,22 @@ If the required editor is unavailable, report the blocker. Do not disguise a sub
 Inputs: complete v3, v2, brief, evidence, claim record, and previous findings.
 
 Recheck important evidence and compare meaning before and after editing. Check issue closure and consistency across title, metadata, captions, tables, CTA, and body. Check the selected type's gate, audience fit, anti-template fingerprint, cannibalization decision and image plan; a technically polished article that misses the reader's decision job is not a pass.
+
+Verify the actual editorial stage and approval history
+where interactive production applies.
+
+Check the final manuscript against the approved title,
+audience, primary intent and outline.
+
+Do not confuse approval of a title or outline with
+independent editorial approval.
+
+Check direct image instructions, individual Markdown
+prompts or appropriate production briefs, visual
+constraints, recommended dimensions, filenames and ALT.
+
+Keep planned-image status separate from actual visual
+verification.
 
 Return `PASS`, `REWORK`, or `BLOCKED` with specific findings. Record whether review was independent. Same-assistant self-review remains pending independent review.
 

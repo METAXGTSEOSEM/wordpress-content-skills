@@ -58,12 +58,12 @@ Case studies and UI/UX improvements remain planned as separate modules.
 
 
 The `cluster-architecture` module is available on `main` as a `0.4.1` preview.
-The `independent-site-product-page` module is available on `main` as a `0.6.2` preview, based on Product Page Workflow V3.3.
+The `independent-site-product-page` module is available on `main` as a `0.7.0` preview, based on Product Page Workflow V3.3.
 The latest tagged release is still `v1.5.0`.
 
 **Repository:** [METAXGTSEOSEM/wordpress-content-skills](https://github.com/METAXGTSEOSEM/wordpress-content-skills).
 The article Skill keeps its existing ID, `independent-site-article`, and is now
-version `1.6.2`.
+version `1.7.0`.
 
 The workflow produces a manuscript, cluster and keyword plans, an SEO/GEO
 delivery sheet, an image plan and WordPress publishing fields. It runs in a
@@ -174,9 +174,46 @@ invocation. On other compatible hosts, use the Skill name directly.
 
 **Skill:** `independent-site-article`
 
-**Version:** `1.6.2`
+**Version:** `1.7.0`
 
 **Use when:** Creating a new article or optimizing an existing WordPress article.
+
+### Interactive new-article production
+
+New articles use a staged editorial workflow by default:
+
+1. Research the topic and present meaningful title options,
+   each with its intended audience, reader task, search intent,
+   editorial angle and candidate keyword.
+2. Wait for the user to select a title.
+3. Deliver the selected article outline as a copy-ready
+   H1/H2/H3 tree with a provisional image plan.
+4. Wait for outline approval.
+5. Draft, verify, edit and independently review the article.
+6. Deliver the manuscript and applicable SEO/GEO,
+   source, keyword and visual asset records.
+
+A fixed title can skip title selection. An explicitly
+requested one-shot assignment can bypass the interactive
+pauses without waiving research or review requirements.
+
+Targeted revisions, title-only work, outline-only work
+and reviews retain their requested scope.
+
+See [editorial stage gates](skills/independent-site-article/references/editorial-stage-gates.md).
+
+### Article visual asset delivery
+
+Required new visuals include direct human-readable
+asset instructions and individually copyable Markdown
+generation prompts or suitable production briefs.
+
+The image package includes relevant composition,
+camera and perspective guidance, visual constraints,
+aspect ratios, recommended pixel dimensions, filenames,
+contextual ALT and actual asset status.
+
+See [Article visual asset delivery](skills/independent-site-article/references/visual-asset-delivery.md).
 
 ```text
 Use $independent-site-article to create or optimize a WordPress article.
@@ -281,7 +318,7 @@ or explore the
 
 **Skill:** `independent-site-product-page`
 
-**Version:** `0.6.2 preview`
+**Version:** `0.7.0 preview`
 
 **Workflow:** `V3.3 Universal`
 
@@ -341,6 +378,26 @@ Brand and target website are supplied at runtime; benchmark sites are
 research references, not project identities or technical evidence.
 Official policies are checked as relevant, and private project records stay
 outside the distributed Skill.
+
+### Product visual asset delivery
+
+Retain all supplied-image SEO records in their original order.
+
+For required new or edited visuals, deliver direct
+asset instructions and separate copy-ready Markdown
+prompts or appropriate real-production briefs.
+
+Preserve actual equipment geometry and documented
+components. Do not present synthetic imagery as
+authentic product, factory or customer evidence.
+
+Existing suitable photographs do not require
+regeneration.
+
+Keep all visual planning records within the existing
+image SEO delivery block.
+
+See [Product visual asset delivery](skills/independent-site-product-page/references/visual-asset-delivery.md).
 
 Read the [Product Page Skill](skills/independent-site-product-page/SKILL.md)
 and the [official policy registry](skills/independent-site-product-page/assets/policy-source-registry.csv).
@@ -407,9 +464,9 @@ underlying files.
 
 | Workflow | Status | Installable Skill | Scope |
 | :--- | :--- | :--- | :--- |
-| **Articles** | **Available · v1.6.2** | [`independent-site-article`](skills/independent-site-article/SKILL.md) | Type-aware articles with audience calibration, cluster and keyword planning, cannibalization checks, SEO / GEO delivery, image planning, evidence checks, language editing, and final review. |
+| **Articles** | **Available · v1.7.0** | [`independent-site-article`](skills/independent-site-article/SKILL.md) | Type-aware articles with audience calibration, cluster and keyword planning, cannibalization checks, SEO / GEO delivery, image planning, evidence checks, language editing, and final review. |
 | **Cluster architecture** | **Available · v0.4.1 preview** | [`cluster-architecture`](skills/cluster-architecture/SKILL.md) | Site inventory, topic clusters, pillar roles, cannibalization, content gaps, priorities and internal-link plans. |
-| **Product pages** | **Available · v0.6.2 preview** | [`independent-site-product-page`](skills/independent-site-product-page/SKILL.md) | Industrial product research, evidence-driven naming, benchmark application, editorial originality, product-specific information gain, SEO and AI search, keyword ownership, CRO, image SEO and independent review. |
+| **Product pages** | **Available · v0.7.0 preview** | [`independent-site-product-page`](skills/independent-site-product-page/SKILL.md) | Industrial product research, evidence-driven naming, benchmark application, editorial originality, product-specific information gain, SEO and AI search, keyword ownership, CRO, image SEO and independent review. |
 | **Case studies** | Planned | Not released | Customer permission, project evidence, measured outcomes, narrative, and attribution review. |
 | **UI/UX improvements** | Planned | Not released | Existing-site audit, page structure, design handoff, responsive behavior, and implementation QA. |
 
