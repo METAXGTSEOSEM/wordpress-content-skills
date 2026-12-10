@@ -7,6 +7,8 @@
 - Selected title and outline revision:
 - Explicit one-shot authorization, if applicable:
 - Final manuscript consistency with approved direction:
+- Unicode outline formatting, where applicable:
+- Publishable manuscript checked for planning-only markers:
 - Material changes and reconciliation status:
 - Content type and selection rationale:
 - Primary reader and decision authority:

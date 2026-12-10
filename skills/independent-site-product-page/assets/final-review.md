@@ -41,6 +41,9 @@ Existing-page optimization scope (if applicable):
 Actual page and rendering evidence / checked date:
 Buyer-question coverage and material gaps:
 Current and proposed headings / keyword placement:
+Applicable Unicode tree formatting:
+Publishable modules checked for planning-only markers:
+Original five delivery blocks preserved:
 Observed experience and unverified dimensions:
 Conversion path / interaction evidence:
 Before-and-after recommendations:

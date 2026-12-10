@@ -117,8 +117,9 @@ role without imposing fixed headings or section order. Verify internal-link targ
 
 After the outline, set a provisional content-length range and image-count plan before Draft v1. Use English words for English output and Chinese characters only for Chinese output. Record the basis. Do not set the range after drafting to fit the finished article.
 
-Deliver the selected article outline as a hierarchical
-tree under editorial-stage-gates.md.
+Deliver the selected article outline under
+editorial-stage-gates.md using the
+[Unicode tree output standard](unicode-tree-output.md).
 
 In interactive mode, stop after outline delivery
 and await explicit user approval.
@@ -261,6 +262,11 @@ Return `REWORK` to the relevant role. Recheck affected stages after revision. St
 Record the accepted file, version, reviewer, time, and available hash. Substantive changes invalidate the earlier final decision.
 
 Deliver the manuscript, cluster map, keyword plan, SEO/GEO delivery sheet, image plan, source and claim records, and review results separately.
+
+Verify that the publishable manuscript contains no
+planning-only tree notation, numbering, heading labels
+or editorial annotations. Preserve legitimate headings,
+numbers, links, citations and source summaries.
 
 Include a length rationale, actual length, variance note, recent-article differentiation note, and an image-count/placement rationale for the specific article.
 

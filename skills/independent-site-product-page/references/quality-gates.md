@@ -180,3 +180,18 @@ actual implementation and measured outcomes.
 
 Preserve original evidence, image, language,
 independent-review and publishing requirements.
+
+## Tree formatting and publishable content
+
+Apply [Unicode tree output](unicode-tree-output.md)
+to applicable planning and structural audit outputs.
+
+Verify that the seven publishable content modules
+contain no planning-only tree notation, numbering
+or literal heading-level labels.
+
+Keep planning trees within the original analysis
+or review blocks. Preserve all five delivery blocks.
+
+An unresolved applicable formatting failure
+requires REWORK for the affected deliverable.

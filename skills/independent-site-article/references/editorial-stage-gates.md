@@ -67,11 +67,16 @@ authorizes a change.
 After selection, refine the relevant research,
 content type, keyword plan and evidence requirements.
 
-Provide the outline using a copy-ready fenced text
-block with a hierarchical tree.
+Provide the outline in a separate fenced text block
+using [Unicode tree output](unicode-tree-output.md).
 
-Show the actual H1, H2 and H3 relationships.
+Preserve semantic heading labels, first-level
+numbering and complete branch connections.
+
+Show the applicable H1, H2 and H3 relationships.
 Use H4 only when editorially justified.
+
+The tree is for editorial approval, not publication.
 
 Represent introductions, conclusions, tables,
 diagrams and proposed asset placements according
@@ -110,6 +115,14 @@ fact checking, search review, language editing,
 independent review and final delivery.
 
 Preserve the approved title and editorial structure.
+
+Convert the approved outline into normal publishable
+headings and paragraphs. Remove planning-only tree
+characters, numbering, literal heading labels and
+editorial annotations.
+
+Do not require the user to clean the manuscript
+before copying it into WordPress.
 
 Necessary minor editorial improvements may be made
 without another approval round.

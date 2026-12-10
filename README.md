@@ -103,9 +103,9 @@ ecommerce product-copy generator.
 
 | Workflow | Current main version | Installable Skill | Primary use |
 | --- | --- | --- | --- |
-| Article | v1.8.0 | [`independent-site-article`](skills/independent-site-article/SKILL.md) | New articles, existing-article optimization and editorial review |
-| Product | v0.8.0 preview | [`independent-site-product-page`](skills/independent-site-product-page/SKILL.md) | Industrial product creation, optimization and buyer decision support |
-| Cluster | v0.5.0 preview | [`cluster-architecture`](skills/cluster-architecture/SKILL.md) | Site architecture, topic clusters and category-page optimization |
+| Article | v1.8.1 | [`independent-site-article`](skills/independent-site-article/SKILL.md) | New articles, existing-article optimization and editorial review |
+| Product | v0.8.1 preview | [`independent-site-product-page`](skills/independent-site-product-page/SKILL.md) | Industrial product creation, optimization and buyer decision support |
+| Cluster | v0.5.1 preview | [`cluster-architecture`](skills/cluster-architecture/SKILL.md) | Site architecture, topic clusters and category-page optimization |
 
 Product uses Workflow V3.3.
 
@@ -376,6 +376,34 @@ appropriate Article or Product Skill.
 A page URL and a clear request are often enough to begin.
 Supply additional facts or access when they materially
 affect the task.
+
+## Outline and publishing format
+
+Applicable outlines and heading-tree comparisons
+use Unicode Tree Diagrams in fenced text blocks.
+
+```text
+📂 H1: Article Title
+┃
+┣━ 01 H2: Selection Requirements
+┃  ┣━ H3: Capacity
+┃  ┗━ H3: Dimensions
+┃
+┗━ 02 H2: Installation Options
+   ┣━ H3: Floor-Mounted Installation
+   ┗━ H3: Pit-Mounted Installation
+```
+
+Tree notation, planning numbers and literal heading
+labels are for editorial review only.
+
+Publishable content retains normal semantic headings
+without planning markers or editorial annotations.
+
+See the standalone standards for
+[Article](skills/independent-site-article/references/unicode-tree-output.md),
+[Product](skills/independent-site-product-page/references/unicode-tree-output.md)
+and [Cluster](skills/cluster-architecture/references/unicode-tree-output.md).
 
 ## Skill Workflows
 
@@ -1198,9 +1226,9 @@ visual audit quality or commercial outcomes.
 catalog.json                     Module discovery and status
 
 skills/
-  independent-site-article/      Article v1.8.0
-  independent-site-product-page/ Product v0.8.0 / Workflow V3.3
-  cluster-architecture/          Cluster v0.5.0
+  independent-site-article/      Article v1.8.1
+  independent-site-product-page/ Product v0.8.1 / Workflow V3.3
+  cluster-architecture/          Cluster v0.5.1
 
 shared/
   benchmarks/                    Canonical benchmark resources

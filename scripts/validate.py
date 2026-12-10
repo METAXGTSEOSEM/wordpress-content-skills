@@ -255,6 +255,88 @@ def validate_cluster_templates(root):
     return errors
 
 
+def validate_unicode_tree_output(root):
+    errors = []
+    modules = (
+        "independent-site-article",
+        "independent-site-product-page",
+        "cluster-architecture",
+    )
+    copies = []
+
+    for module in modules:
+        folder = root / "skills" / module
+        reference = folder / "references/unicode-tree-output.md"
+
+        if not reference.is_file():
+            errors.append(f"{module}: missing Unicode tree standard.")
+            continue
+
+        content = reference.read_bytes()
+        copies.append(content)
+        standard = content.decode("utf-8")
+
+        required = (
+            "📂",
+            "┃",
+            "┣━",
+            "┗━",
+            "## HTML heading semantics",
+            "## Publishable content separation",
+            "## Acceptance check",
+            "REWORK",
+        )
+
+        for marker in required:
+            if marker not in standard:
+                errors.append(
+                    f"{module}: missing tree standard marker {marker}."
+                )
+
+        skill = (folder / "SKILL.md").read_text(encoding="utf-8")
+
+        if "references/unicode-tree-output.md" not in skill:
+            errors.append(
+                f"{module}: Unicode tree standard is not activated."
+            )
+
+        existing = (
+            folder / "references/existing-page-optimization.md"
+        ).read_text(encoding="utf-8")
+
+        if "(unicode-tree-output.md)" not in existing:
+            errors.append(
+                f"{module}: existing-page tree rule is not activated."
+            )
+
+    if len(copies) != len(modules) or len(set(copies)) != 1:
+        errors.append("Unicode tree standard copies must match exactly.")
+
+    example = root / "examples/project-management-tool-article/final.md"
+
+    if example.is_file():
+        for number, line in enumerate(
+            example.read_text(encoding="utf-8").splitlines(), 1
+        ):
+            if re.match(r"^\\s*[📂┃┣┗]", line):
+                errors.append(
+                    f"{example.relative_to(root)}:{number}: "
+                    "planning tree marker in article example."
+                )
+
+            if re.match(
+                r"^#{1,6}\\s+(?:\\d{2}\\s+)?H[1-6]:\\s*",
+                line,
+                re.I,
+            ):
+                errors.append(
+                    f"{example.relative_to(root)}:{number}: "
+                    "literal planning heading label in article example."
+                )
+
+    return errors
+
+
 def validate(root):
     errors = []
     catalog_file = root / "catalog.json"
@@ -340,6 +422,7 @@ def validate(root):
         if "**Available modules:** `" + str(len(available_entries)) + "`" not in readme_text:
             errors.append("README available-module count does not match the catalog.")
     errors.extend(validate_examples(root))
+    errors.extend(validate_unicode_tree_output(root))
     errors.extend(validate_role_docs(root))
     errors.extend(validate_cluster_templates(root))
     for path in root.rglob("*"):
