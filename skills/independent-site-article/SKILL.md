@@ -9,7 +9,7 @@ description: >
   separate workflows.
 license: MIT
 metadata:
-  version: "1.8.0"
+  version: "1.8.1"
   policy_baseline_checked_on: "2026-11-17"
 ---
 
@@ -412,3 +412,17 @@ Keep research proportional. Disclose unavailable evidence.
 Do not change the original Skill scope, project facts,
 keyword ownership, specialist roles, technical requirements,
 deliverables, independent review or publishing gates.
+
+## Unicode tree output and clean publishing content
+
+Apply [Unicode tree output](references/unicode-tree-output.md)
+whenever the authorized deliverable includes a hierarchy,
+outline or heading-tree comparison.
+
+Keep tree diagrams outside publishable copy.
+
+Check the exact final content for planning-only symbols,
+numbering, heading labels and editorial annotations.
+
+Preserve the original workflow, semantic headings,
+delivery structure and approval requirements.

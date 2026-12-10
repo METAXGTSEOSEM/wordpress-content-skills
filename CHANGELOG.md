@@ -2,6 +2,26 @@
 
 ## Unreleased
 
+### Unicode tree output and publishable content separation
+
+- Upgrade Article to v1.8.1.
+- Upgrade Product Page to v0.8.1.
+- Upgrade Cluster Architecture to v0.5.1.
+- Standardize applicable outlines, heading trees and
+  hierarchical architecture plans using Unicode diagrams.
+- Preserve actual HTML heading semantics and observed
+  heading irregularities.
+- Use two-digit first-level planning numbers and
+  consistent branch indentation.
+- Separate editorial trees and planning annotations
+  from publishable content.
+- Check final copy for planning-only markers.
+- Preserve all original approval stages, Product modules,
+  delivery blocks, benchmark resources and CSV contracts.
+- Preserve repository release v1.5.0 and Product
+  Workflow V3.3.
+- Actual host behavior remains NOT_RUN.
+
 ### Existing-page optimization intelligence
 
 - Upgrade Article to v1.8.0.

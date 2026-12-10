@@ -172,6 +172,12 @@ Do not force every heading level into every page.
 For substantive structural changes, provide current
 and proposed copy-ready heading trees.
 
+Apply [Unicode tree output](unicode-tree-output.md).
+Use separate text code blocks for current and proposed
+structures. Preserve observed heading irregularities.
+
+Keep these analysis trees outside all publishable copy.
+
 Distinguish:
 
 - SEO title.

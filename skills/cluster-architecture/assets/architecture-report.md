@@ -139,6 +139,8 @@ Use `link-plan.csv`. Record verified links, pending links and missing targets.
 - Actual category membership and relationships:
 - Primary intent / focus keyword / ownership:
 - Current and proposed heading tree:
+- Applicable Unicode tree formatting:
+- Category copy checked for planning-only markers:
 - Exact keyword placement:
 - Customer questions / answers / gaps:
 - Proposed category copy and SEO fields:
