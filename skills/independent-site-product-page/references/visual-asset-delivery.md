@@ -460,17 +460,25 @@ title and description.
 
 Use suitable existing assets directly.
 
-Do not automatically generate additional visual
-concepts or AI image prompts for routine product
-creation, optimization or image SEO work.
+Apply [adaptive image coverage](adaptive-image-coverage.md)
+for full product-page production and complete image SEO.
+
+Plan suitable real-asset coverage beyond supplied
+reference images when the page requires it.
+
+Do not automatically generate AI image prompts for
+routine product creation, optimization or image SEO.
 
 Do not add prompts merely to satisfy a checklist.
 
 ### Mode 2: Material visual gap analysis
 
-Identify missing visuals only when they materially
-affect technical understanding, buyer decisions
-or the requested page quality.
+Assess the intended page's full image coverage
+during routine full-page production.
+
+Identify additional visual subjects when they improve
+technical understanding, buyer decisions or page quality.
+Do not impose a fixed number of additional images.
 
 Recommend the actual asset needed, its intended
 placement, purpose, suitable viewpoint and
@@ -480,6 +488,13 @@ Prioritize real photography or verified technical
 material when actual equipment evidence is needed.
 
 Keep default gap recommendations concise.
+
+Deliver a recommended filename and provisional ALT
+for every planned visual, including real photographs
+that the user may already have in an offline library.
+
+Record intended placement and verification status.
+Do not treat an unseen asset as inspected.
 
 A missing photo does not automatically activate
 AI generation or detailed prompt delivery.

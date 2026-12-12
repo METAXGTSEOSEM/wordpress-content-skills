@@ -79,10 +79,29 @@ Applicable structured data and technical recommendations (not implemented):
 
 ## 4. All image SEO
 
-| Image No. | Original File Name | Recommended File Name | Role | ALT Text |
-|---|---|---|---|---|
+Supplied reference-image count:
+Recommended publication-image count:
+Quantity and visual coverage rationale:
+Complete asset inventory confirmed or unknown:
 
-Include one row for every supplied image occurrence.
+| Image ID | Original File Name | Recommended File Name | Extension Status | Role / Subject | Placement | ALT Text | Asset / ALT Status |
+|---|---|---|---|---|---|---|---|
+
+Include every supplied image occurrence in original
+order, followed by additional planned image records.
+
+Use stable image IDs and identify reference-only,
+unsuitable, planned and conditional assets.
+
+### Recommended publication sequence
+
+| Display Order | Image ID | Intended Placement | Purpose |
+|---|---|---|---|
+
+Reuse the existing image IDs. Exclude unsuitable
+and reference-only assets from the publication count.
+
+Do not use a fixed image count or numerical range.
 
 Recommended File Name and ALT Text are required output
 fields. Do not omit them from the user-facing delivery.
@@ -92,14 +111,21 @@ stem and mark the extension as unconfirmed.
 
 Mark genuinely empty ALT explicitly in working records; never confuse missing and intentionally empty. Record rights, asset comparison scope and existing URL protection in private ledger.
 
-### Optional material visual gaps
+### Additional planned real assets
 
-Include this subsection only when additional
-assets materially improve the requested page.
+Include this subsection when additional assets
+serve a distinct buyer or technical information need.
 
-For each gap, state the required real asset,
-purpose, placement, preferred viewpoint and
-important visible details.
+For each planned asset, provide its image ID,
+subject, purpose, placement, preferred viewpoint
+and relevant verification requirements.
+
+Include the recommended filename and provisional ALT
+in the main image SEO records.
+
+Provide provisional detail titles and descriptions
+where supported. Keep these outside Block 2 until
+the actual asset is matched or verified.
 
 Do not automatically provide generation prompts.
 
@@ -124,7 +150,7 @@ Provide a compact summary when this scope applies.
 
 Omit inactive optional visual subsections.
 
-Preserve all mandatory supplied-image SEO records above.
+Preserve all mandatory supplied and planned image SEO records above.
 
 Do not present planned or generated imagery
 as authenticated product evidence.

@@ -3,7 +3,7 @@ name: independent-site-product-page
 description: Create and optimize evidence-based industrial product pages with WordPress, Rank Math, SEO, AI search, buyer-focused content, keyword ownership, and image SEO. Use for new pages or existing product page audits and revisions.
 license: MIT
 metadata:
-  version: "0.8.1"
+  version: "0.8.2"
   workflow_version: "3.3"
   policy_baseline_checked_on: "2026-12-07"
 ---
@@ -115,9 +115,27 @@ Read [search and AI review](references/search-ai-review.md), [keyword decisions]
 
 ## 6. Every image
 
+For full product-page production and complete image SEO,
+apply [adaptive image coverage](references/adaptive-image-coverage.md).
+
+Plan the entire intended product page's imagery.
+Supplied reference images do not define the available
+asset inventory or limit the recommended image count.
+
+Choose the count according to actual product
+characteristics, technical information and buyer needs.
+Do not impose fixed quantities or numerical ranges.
+
+Deliver individual filenames and ALT for all supplied
+and additional planned images in Block 4.
+
+Distinguish inspected assets, planned assets and
+conditional subjects. Keep unverified image details
+outside publishable content.
+
 Use [image asset management](references/image-asset-management.md) and [image ledger](assets/image-seo.csv). Map each supplied asset in original order, filename if known, role, rights, accurate publication-language ALT (empty only when genuinely decorative/redundant in context), detail caption when relevant, and proposed collision-safe filename preserving extension. Functional images describe their action; complex diagrams need equivalent text. Preserve existing published media URLs by default. Optional exact hash/near-image checks only when actual files and suitable tools are accessible; never claim a comparison that was not performed.
 
-For every supplied image, explicitly deliver its image number,
+For every supplied or planned image, explicitly deliver its image number,
 original filename when available, recommended SEO filename
 and contextual ALT together in the user-facing image SEO block.
 
@@ -141,12 +159,12 @@ Do not automatically produce AI image-generation
 prompts during routine product-page production,
 optimization or image SEO work.
 
-Identify material visual gaps only when they affect
-technical understanding, buyer decisions or page quality.
+Assess visual coverage for the entire intended page.
 
-For such gaps, provide concise real-asset acquisition
-or photography recommendations without automatically
-expanding them into generation prompts.
+For each additional recommended asset, provide its
+subject, placement, purpose, filename and provisional
+ALT. Use concise real-asset matching or photography
+instructions without automatically producing prompts.
 
 Activate detailed generation or editing prompts only
 when the user explicitly requests them or authorizes

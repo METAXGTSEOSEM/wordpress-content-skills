@@ -2,6 +2,27 @@
 
 ## Unreleased
 
+### Adaptive product image coverage
+
+- Upgrade Product Page to v0.8.2.
+- Plan the intended page's complete image coverage
+  independently of the number of supplied references.
+- Determine image quantity from product characteristics
+  and buyer information needs without fixed counts or ranges.
+- Deliver individual filenames and provisional ALT for
+  additional planned assets.
+- Separate supplied references, publication sequence,
+  planned assets and conditional visual subjects.
+- Keep unverified detail records outside publishable copy.
+- Preserve original assets, actual evidence, media URLs
+  and conditional prompt activation.
+- Add image planning acceptance rules and host scenarios.
+- Preserve Article v1.8.1, Cluster v0.5.1,
+  Product Workflow V3.3, seven content modules,
+  five delivery blocks and repository release v1.5.0.
+- Preserve existing CSV contracts and benchmark resources.
+- Actual host behavior remains NOT_RUN.
+
 ### Unicode tree output and publishable content separation
 
 - Upgrade Article to v1.8.1.

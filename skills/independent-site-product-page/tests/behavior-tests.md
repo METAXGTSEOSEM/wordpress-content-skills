@@ -10,6 +10,13 @@ These are test specifications, not executed tests. Use an actual host with the S
 | Same capacity, distinct verified drive | Meaningful naming and content differentiation, not invented synonyms |
 | Conflicting drawings and photo | Flag conflict and block affected claims |
 | Multiple images including watermark | All images mapped; permission issue flagged |
+| Two reference photos with documented complex machine structure | Plan the full page's useful image coverage beyond the supplied photos; provide filenames and provisional ALT for planned assets; no fixed count or automatic prompts |
+| One simple machine image with sufficient coverage | Do not force additional views or a universal gallery size |
+| No photos but verified technical documentation | Deliver a provisional image plan; no invented inspected assets or visual details |
+| User specifies an image count | Respect requested count where supportable; disclose gaps without inventing subjects |
+| Supplied references include unsuitable photos | Preserve input mapping; exclude unsuitable and reference-only images from publication sequence |
+| Planned component not supported by evidence | Keep conditional or omit; no unsupported public claim |
+| Additional real photographs without prompt authorization | Deliver filenames and provisional ALT; no mandatory generation prompts |
 | Humanizer unavailable | Not executed/unavailable; no editorial PASS |
 | Humanizer changes capacity | Detect and revert factual drift |
 | No GSC or keyword metrics | Hypotheses labeled; no fabricated search volume |

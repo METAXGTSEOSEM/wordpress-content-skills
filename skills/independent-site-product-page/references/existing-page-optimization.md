@@ -543,7 +543,14 @@ Preserve the original-asset-first strategy.
 Continue mandatory supplied-image filenames,
 ALT and applicable detail titles and descriptions.
 
-Identify material visual gaps concisely.
+For full product-page optimization or complete image
+SEO, apply [adaptive image coverage](adaptive-image-coverage.md).
+
+Plan the intended gallery beyond supplied reference
+images when useful. Deliver individual filenames and
+provisional ALT for additional planned assets.
+
+Respect targeted revisions and audit-only scope.
 
 Do not automatically activate image generation
 or editing prompts.
