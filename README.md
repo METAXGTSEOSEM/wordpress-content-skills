@@ -104,7 +104,7 @@ ecommerce product-copy generator.
 | Workflow | Current main version | Installable Skill | Primary use |
 | --- | --- | --- | --- |
 | Article | v1.8.1 | [`independent-site-article`](skills/independent-site-article/SKILL.md) | New articles, existing-article optimization and editorial review |
-| Product | v0.8.1 preview | [`independent-site-product-page`](skills/independent-site-product-page/SKILL.md) | Industrial product creation, optimization and buyer decision support |
+| Product | v0.8.2 preview | [`independent-site-product-page`](skills/independent-site-product-page/SKILL.md) | Industrial product creation, optimization and buyer decision support |
 | Cluster | v0.5.1 preview | [`cluster-architecture`](skills/cluster-architecture/SKILL.md) | Site architecture, topic clusters and category-page optimization |
 
 Product uses Workflow V3.3.
@@ -288,7 +288,7 @@ Buyer role:
 Follow Product Page Workflow V3.3.
 Research suitable references and use verified product evidence.
 Deliver the seven product content modules, SEO fields,
-internal links, supplied-image filenames and ALT,
+internal links, complete adaptive image filenames and ALT,
 and the applicable final review.
 
 Prioritize original product assets.
@@ -563,7 +563,7 @@ flowchart TD
     C --> D[Buyer decision and content planning]
     D --> E[Seven product modules]
     E --> F[SEO fields and conversion guidance]
-    F --> G[Supplied-image SEO]
+    F --> G[Adaptive image coverage and SEO]
     G --> H[Language and independent review]
     H --> I[Delivery]
 ```
@@ -612,8 +612,16 @@ Provide individual SEO filename recommendations,
 contextual ALT and applicable detail titles
 and descriptions.
 
-Recommend additional real assets only for material
-technical or decision-support gaps.
+Plan the full intended product gallery from actual
+product characteristics and buyer information needs.
+
+Supplied reference images do not limit the recommended
+image count. Do not impose fixed counts or ranges.
+
+Deliver filenames and provisional ALT for each additional
+planned real asset. Verify the actual image before use.
+
+See [adaptive image coverage](skills/independent-site-product-page/references/adaptive-image-coverage.md).
 
 Do not automatically produce AI generation or
 editing prompts during routine product-page work.
@@ -984,7 +992,7 @@ Product Detail Images, and Frequently Asked Questions.
 
 Provide copy-ready Rank Math fields, keyword placement, verified internal
 links, appropriate structured data recommendations, buyer-fit and inquiry
-or purchase guidance, and individual filenames and ALT for supplied images.
+or purchase guidance, and individual filenames and ALT for supplied and planned images.
 Preserve existing URLs and media URLs unless a migration is justified.
 
 Use the required language editor for the publication language and a real
@@ -1227,7 +1235,7 @@ catalog.json                     Module discovery and status
 
 skills/
   independent-site-article/      Article v1.8.1
-  independent-site-product-page/ Product v0.8.1 / Workflow V3.3
+  independent-site-product-page/ Product v0.8.2 / Workflow V3.3
   cluster-architecture/          Cluster v0.5.1
 
 shared/

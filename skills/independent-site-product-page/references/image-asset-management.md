@@ -12,8 +12,14 @@ For performance, recommend appropriate dimensions, responsive sizes, compression
 
 ## Mandatory filename and ALT delivery
 
-For full product-page production and complete image SEO
-assignments, deliver every supplied image in original order.
+For full product-page production and complete image SEO,
+apply [adaptive image coverage](adaptive-image-coverage.md).
+
+Map every supplied image in original order and plan the
+complete intended page's image coverage.
+
+Deliver filename and ALT records for additional planned
+assets as well as supplied images.
 
 Each user-facing image record must contain:
 
@@ -58,11 +64,12 @@ not optional private research notes.
 Use the Product-specific activation rules in
 [visual asset delivery](visual-asset-delivery.md).
 
-Default to actual supplied product assets and
-their mandatory image SEO records.
+Prioritize suitable original product assets.
 
-When a material visual gap exists, provide a
-concise real-asset or photography recommendation.
+Plan additional real images when they serve a distinct
+page or buyer information need. Include the recommended
+filename, provisional ALT, intended placement and
+matching requirements for each planned asset.
 
 Do not automatically expand missing-image
 recommendations into AI-generation prompts.
@@ -85,3 +92,16 @@ existing image IDs and preserve image-seo.csv.
 
 Check actual produced visuals before claiming
 visual verification.
+
+## Planning and actual asset status
+
+Keep supplied-image counts separate from recommended
+publication-image counts. Do not impose a fixed gallery
+size or treat the input count as a planning ceiling.
+
+Record provisional filenames and ALT for planned assets.
+Verify or revise them against the actual image before
+publication.
+
+Use supplemental records linked by the existing image IDs.
+Preserve the image-seo.csv schema.

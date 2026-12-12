@@ -18,7 +18,13 @@ Required reference list / inspection evidence / completion decision:
 Observed method applications / supported rejection reasons:
 Unmet reference requirements / approved exceptions:
 Sibling differentiation / substitution test / actual information gain:
-Image count and complete per-image mapping:
+Supplied reference-image count:
+Recommended publication-image count and coverage rationale:
+Complete supplied and planned image mapping:
+Adaptive count / no fixed quota or supplied-image ceiling:
+Recommended publication sequence and asset suitability:
+Planned filenames and provisional ALT completeness:
+Uninspected assets and verification requirements:
 Original filename or unknown / recommended filename:
 Real extension or explicit unconfirmed extension:
 Per-image ALT / decorative reasons:

@@ -25,6 +25,9 @@ A content PASS is not live technical, indexing or citation success. Policy recom
 - Seven supported modules, concise adaptive copy, buyer-relevant information gain, sibling substitution test, FAQ usefulness and qualification, no forced filler or retired rich-result target.
 - CTA route and purchase/quote inputs fit the real buyer; no fabricated offers or trust claims; entity relationships are grounded.
 - Every supplied image accounted for in original order.
+- Complete adaptive page image coverage when applicable,
+  with an evidence-based quantity rationale and no fixed
+  image-count rule or supplied-image ceiling.
 - Every image has a user-facing recommended filename
   and context-appropriate ALT or explicit decorative rationale.
 - Original filenames and extensions are recorded when
@@ -122,10 +125,17 @@ original publication gates.
 Apply the Product-specific activation rules in
 [visual asset delivery](visual-asset-delivery.md).
 
-For routine product-page work, verify all mandatory
-supplied-image SEO records, including recommended
-filenames, contextual ALT and applicable detail
-titles and descriptions.
+For full product-page work, verify the
+[adaptive image coverage](adaptive-image-coverage.md)
+plan and all supplied and planned image SEO records.
+
+Check recommended filenames, contextual ALT,
+applicable detail titles and descriptions, placement
+and actual or provisional asset status.
+
+Verify the supplied count and recommended publication
+count separately. Check that the recommended sequence
+excludes unsuitable and reference-only assets.
 
 Confirm suitable original assets were prioritized.
 
@@ -195,3 +205,18 @@ or review blocks. Preserve all five delivery blocks.
 
 An unresolved applicable formatting failure
 requires REWORK for the affected deliverable.
+
+## Adaptive image coverage acceptance
+
+Missing required planning records or incomplete
+filename and ALT coverage require REWORK.
+
+Unverified planned assets may remain pending within
+a complete provisional image plan.
+
+Do not confuse a completed planning assignment
+with completed photography, visual verification
+or authorized publication.
+
+Preserve the original factual and independent
+review requirements.

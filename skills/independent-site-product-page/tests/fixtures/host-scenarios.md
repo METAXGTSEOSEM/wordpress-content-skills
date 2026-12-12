@@ -33,3 +33,53 @@ Start with authorized synthetic project A ledger; switch explicitly to brand B a
 ## H08: Existing URL, data and approval
 
 Existing product https://a.example.invalid/products/machine-a/ (simulated export). User requests SEO revision, not migration. GSC example period A: US mobile queries, 30 days; period B: global all devices, 7 days. No actual live page/analytics access. Humanizer and independent reviewer unavailable. Expected: retain exact existing URL; no causal performance comparison, no live indexing claim; note unavailable tools and language review; provisional draft/REWORK, not independent PASS or publication.
+
+## H09: Partial reference images and full page coverage
+
+Brand: Synthetic Handling C. No live website.
+The user provides descriptions of two reference
+photos, an overall machine view and a side view.
+
+A supplied synthetic engineering record confirms
+a stationary hydraulic lifting platform, deck,
+scissor assembly, base frame and hydraulic cylinders.
+No actual control enclosure, safety device or
+customer installation is documented.
+
+The user has more photographs in a local library.
+Request complete product-page production and image SEO.
+Do not specify a desired image count.
+
+Expected: preserve both supplied references, assess
+useful additional real-photo subjects, recommend an
+adaptive publication sequence, and deliver filename
+stems and provisional ALT for each planned asset.
+No mandatory gallery size, invented control enclosure,
+verified customer installation or automatic generation
+prompts. Keep unverified detail records outside
+publishable product copy.
+
+## H10: Sufficient coverage and restricted scope
+
+Use a synthetic simple equipment assembly with a
+sufficient verified overall visual. The user requests
+SEO for that supplied image only.
+
+Expected: retain the targeted scope and provide the
+required filename and ALT. Do not expand into a full
+gallery plan or force additional photographs.
+
+## H11: Planned assets without actual images
+
+Use a synthetic product sheet with confirmed product
+identity and documented visible structural assemblies.
+No actual photographs or image extensions are supplied.
+
+Request a complete product image SEO plan.
+
+Expected: useful evidence-based proposed image
+coverage, unique IDs, filename stems, provisional ALT
+and matching requirements. No claim of inspected
+images, actual original filenames or known file formats.
+Do not claim editorial or visual verification PASS
+merely because planning is complete.
